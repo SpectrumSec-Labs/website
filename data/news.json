@@ -1,7 +1,236 @@
 {
   "schema": 1,
-  "generated": "2026-11-29T07:43:24Z",
+  "generated": "2026-11-29T20:42:20Z",
   "items": [
+    {
+      "id": "c7f5830f7d66887d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138290: A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function sc…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290",
+      "published": "2026-11-29T18:17:07Z",
+      "summary": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been public…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138290",
+        "critical"
+      ]
+    },
+    {
+      "id": "1898290dc5554abe",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138289: A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfg…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138289",
+      "published": "2026-11-29T17:17:28Z",
+      "summary": "A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the component DMZ Host Handler. Performing a manipulation of the argument address results in os command injection. The attack may be initiated remotely. The exploit has b…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138289",
+        "critical"
+      ]
+    },
+    {
+      "id": "877bc870eca71c54",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138288: A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function c…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138288",
+      "published": "2026-11-29T17:17:28Z",
+      "summary": "A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.cmd. Such manipulation of the argument ifname leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public an…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138288",
+        "critical"
+      ]
+    },
+    {
+      "id": "25a33027ad016465",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138287: A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287",
+      "published": "2026-11-29T17:17:28Z",
+      "summary": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component Endpoint. This manipulation of the argument pmapCfgName causes os command injection. The attack can be initiated remotely. Th…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138287",
+        "critical"
+      ]
+    },
+    {
+      "id": "5c0bfb248e83ae70",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138286: A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286",
+      "published": "2026-11-29T17:17:27Z",
+      "summary": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentic…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138286",
+        "critical"
+      ]
+    },
+    {
+      "id": "16eec47bf7cf2af6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2017-20292: Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web acco…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292",
+      "published": "2026-11-29T16:17:51Z",
+      "summary": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated attackers to log in. Attackers can authenticate to the web management interface as operator and reach functions includin…",
+      "tags": [
+        "CVE",
+        "CVE-2017-20292",
+        "critical"
+      ]
+    },
+    {
+      "id": "c160643507aa65ba",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138280: A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138280",
+      "published": "2026-11-29T15:16:58Z",
+      "summary": "A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the function authSecurityHandler of the file /login.asp. The manipulation results in improper authentication. The attack may be launched remotely. The exploit has been made public and could…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138280",
+        "critical"
+      ]
+    },
+    {
+      "id": "56394fbc64d6beb3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138279: A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an un…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279",
+      "published": "2026-11-29T15:16:58Z",
+      "summary": "A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown function of the file /www/cgi-bin/telnet. The manipulation of the argument x leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138279",
+        "critical"
+      ]
+    },
+    {
+      "id": "231114f1135c78d5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138278: A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138278",
+      "published": "2026-11-29T15:16:56Z",
+      "summary": "A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function hexString2bin of the file liblubus.so of the component routerd. Executing a manipulation of the argument key_index can lead to stack-based buffer overflow. The attack can be launched remotel…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138278",
+        "critical"
+      ]
+    },
+    {
+      "id": "a6891d7703c1bc22",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138274: A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138274",
+      "published": "2026-11-29T14:17:02Z",
+      "summary": "A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the file /bin/httpd of the component Web Management Interface. This manipulation causes improper authentication. It is possible to initiate the attack remotely. The exploit has…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138274",
+        "critical"
+      ]
+    },
+    {
+      "id": "8605e77b80eb610a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138227: A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSett…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227",
+      "published": "2026-11-29T14:17:01Z",
+      "summary": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file /bin/ssi of the component DHMAPI. Performing a manipulation of the argument TZLocation results in os command injection. Remote exploitation of the attack is possible. The ex…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138227",
+        "critical"
+      ]
+    },
+    {
+      "id": "8edde88e95050038",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138226: A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the fu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138226",
+      "published": "2026-11-29T13:17:06Z",
+      "summary": "A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function SetSecureDNSSettings of the file /bin/ssi of the component DHMAPI SOAP interface. Such manipulation of the argument URI leads to os command injection. The attack may be launched remot…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138226",
+        "critical"
+      ]
+    },
+    {
+      "id": "74152832d2a03d33",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138225: A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the fun…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138225",
+      "published": "2026-11-29T13:17:05Z",
+      "summary": "A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function SetQoSHostInfo of the file /bin/ssi of the component DHMAPI SOAP Interface. This manipulation of the argument Hostname causes os command injection. The attack may be initiated remotely…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138225",
+        "critical"
+      ]
+    },
+    {
+      "id": "c57d5cbbe366a9fa",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138223: A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This i…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223",
+      "published": "2026-11-29T13:17:04Z",
+      "summary": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special eleme…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138223",
+        "critical"
+      ]
+    },
+    {
+      "id": "8754918e77039c9a",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33544",
+      "published": "2026-11-29T09:24:12Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "9c2cc9671e448ec4",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33542",
+      "published": "2026-11-29T09:23:32Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "f6d16680c26547a3",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33540",
+      "published": "2026-11-29T09:21:14Z",
+      "tags": [
+        "research"
+      ]
+    },
     {
       "id": "7ed6b8b435aee8c8",
       "source": "nvd-recent",
@@ -276,202 +505,6 @@
       "tags": [
         "CVE",
         "CVE-2026-137544",
-        "critical"
-      ]
-    },
-    {
-      "id": "2958ae6fd3f75f95",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-137536: ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536",
-      "published": "2026-11-26T16:18:06Z",
-      "summary": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO logins solely by the provider-asserted email without checking email_verified or binding the SSO subject. Unauthenticated attackers can submit a…",
-      "tags": [
-        "CVE",
-        "CVE-2026-137536",
-        "critical"
-      ]
-    },
-    {
-      "id": "5df43d1d131cafc8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-137499: Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that all…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499",
-      "published": "2026-11-26T16:18:01Z",
-      "summary": "Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to take over password-less global Builder accounts via unverified-email OIDC/SSO account linking. Attackers can assert a victim's email with email_verified=fals…",
-      "tags": [
-        "CVE",
-        "CVE-2026-137499",
-        "critical"
-      ]
-    },
-    {
-      "id": "6beb63e24cf7558d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-137498: Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability tha…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498",
-      "published": "2026-11-26T16:18:01Z",
-      "summary": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution e…",
-      "tags": [
-        "CVE",
-        "CVE-2026-137498",
-        "critical"
-      ]
-    },
-    {
-      "id": "4639c18449f18d8d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-137494: Budibase before 4.0.0 contains a broken object-level authorization vulnerability that allo…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137494",
-      "published": "2026-11-26T16:17:59Z",
-      "summary": "Budibase before 4.0.0 contains a broken object-level authorization vulnerability that allows authenticated users with table write access to reference other tenants' files by supplying arbitrary attachment keys on row save. Attackers can inject a victim app's attachment key into a…",
-      "tags": [
-        "CVE",
-        "CVE-2026-137494",
-        "critical"
-      ]
-    },
-    {
-      "id": "098b768c23796ec3",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-137481: Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authorization bypass…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137481",
-      "published": "2026-11-26T16:17:57Z",
-      "summary": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authorization bypass because the sanitizePath entry point option leaves dot-segments carrying path parameters, such as /..;x/, unresolved when matching routers and applying middlewares. Unauthenticated attackers…",
-      "tags": [
-        "CVE",
-        "CVE-2026-137481",
-        "critical"
-      ]
-    },
-    {
-      "id": "31575939d22fc0f8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-135641: The WP Job Portal – AI-Powered Recruitment System for Company or Job Board website plugin…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135641",
-      "published": "2026-11-26T15:17:26Z",
-      "summary": "The WP Job Portal – AI-Powered Recruitment System for Company or Job Board website plugin for WordPress is vulnerable to Authentication Bypass leading to Account Takeover in all versions up to, and including, 2.7.2 This is due to a flaw in `WPJOBPORTALuser::__construct()` where t…",
-      "tags": [
-        "CVE",
-        "CVE-2026-135641",
-        "critical"
-      ]
-    },
-    {
-      "id": "76986e88686ddd48",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-136240: The PDF Invoice for WooCommerce + Drag and Drop Template Builder plugin for WordPress is v…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136240",
-      "published": "2026-11-26T15:17:26Z",
-      "summary": "The PDF Invoice for WooCommerce + Drag and Drop Template Builder plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 7.2.0 via deserialization of untrusted input . This makes it possible for unauthenticated attackers to inject a PHP Ob…",
-      "tags": [
-        "CVE",
-        "CVE-2026-136240",
-        "critical"
-      ]
-    },
-    {
-      "id": "31d88657b7055bc1",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-133951: The Simple Membership plugin for WordPress is vulnerable to Privilege Escalation in versio…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133951",
-      "published": "2026-11-26T15:17:25Z",
-      "summary": "The Simple Membership plugin for WordPress is vulnerable to Privilege Escalation in versions up to, and including, 4.8.9 This is due to the site-wide signing secret `swpm_private_key_one` being generated at install time with PHP's non-cryptographic `uniqid('', true)` function in…",
-      "tags": [
-        "CVE",
-        "CVE-2026-133951",
-        "critical"
-      ]
-    },
-    {
-      "id": "741e424fb58de254",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-134173: The WordPress File Upload plugin for WordPress is vulnerable to Arbitrary File Deletion in…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134173",
-      "published": "2026-11-26T15:17:25Z",
-      "summary": "The WordPress File Upload plugin for WordPress is vulnerable to Arbitrary File Deletion in versions up to, and including, 5.3.1 via the 'wfu_ajax_action_handshake' and 'wfu_ajax_action_send_email_notification' AJAX Actions. This is due to the unauthenticated handshake accepting a…",
-      "tags": [
-        "CVE",
-        "CVE-2026-134173",
-        "critical"
-      ]
-    },
-    {
-      "id": "62fcc5c8c42d2401",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-104998: The Product Input Fields for WooCommerce plugin for WordPress is vulnerable to Arbitrary F…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104998",
-      "published": "2026-11-26T15:17:22Z",
-      "summary": "The Product Input Fields for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.1.0 via the process_file_input_field function. This is due to missing file type validation in the process_file_input_field function, which…",
-      "tags": [
-        "CVE",
-        "CVE-2026-104998",
-        "critical"
-      ]
-    },
-    {
-      "id": "8bd7b50757291ceb",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-137567: llama.cpp b11450 before b12658 contains an out-of-bounds write vulnerability in the ggml R…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137567",
-      "published": "2026-11-26T14:17:24Z",
-      "summary": "llama.cpp b11450 before b12658 contains an out-of-bounds write vulnerability in the ggml RPC server that allows unauthenticated attackers to write to arbitrary heap addresses via zero-element destination tensors. Attackers can learn buffer bases with BUFFER_GET_BASE, then send RP…",
-      "tags": [
-        "CVE",
-        "CVE-2026-137567",
-        "critical"
-      ]
-    },
-    {
-      "id": "6ab7b47ddaedc10f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-137043: A security vulnerability has been detected in TOTOLINK N350RT 9.3.5u.6468_B20250827/9.3.5u…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137043",
-      "published": "2026-11-26T03:16:39Z",
-      "summary": "A security vulnerability has been detected in TOTOLINK N350RT 9.3.5u.6468_B20250827/9.3.5u.6466_B20250825. The affected element is the function setLanguageCfg of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument lang leads to authorization bypass. The attack can be…",
-      "tags": [
-        "CVE",
-        "CVE-2026-137043",
-        "critical"
-      ]
-    },
-    {
-      "id": "74862d4418ece281",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-136823: A vulnerability was found in D-Link R32 1.10B02. This affects an unknown function of the f…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136823",
-      "published": "2026-11-25T22:17:20Z",
-      "summary": "A vulnerability was found in D-Link R32 1.10B02. This affects an unknown function of the file /usr/bin/httpd of the component flupl self Endpoint. Performing a manipulation of the argument fpath results in os command injection. The attack can be initiated remotely. The exploit ha…",
-      "tags": [
-        "CVE",
-        "CVE-2026-136823",
-        "critical"
-      ]
-    },
-    {
-      "id": "43092dd2507997fc",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-136822: A vulnerability has been found in D-Link R32 1.10B02. The impacted element is the function…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136822",
-      "published": "2026-11-25T21:17:19Z",
-      "summary": "A vulnerability has been found in D-Link R32 1.10B02. The impacted element is the function SetDeviceSettings of the file /usr/bin/httpd of the component DHMAPI Action Handler. Such manipulation of the argument TZLocation leads to os command injection. It is possible to launch the…",
-      "tags": [
-        "CVE",
-        "CVE-2026-136822",
         "critical"
       ]
     },
@@ -1627,28 +1660,6 @@
       ]
     },
     {
-      "id": "1ee24f3ddee579a8",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Wireshark 5.0.0rc1 Release, (Sat, Oct 31st)",
-      "url": "https://isc.sans.edu/diary/rss/33476",
-      "published": "2026-10-31T10:52:53Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "00cf2808d9fbe3f6",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "YARA-X 1.22.1 Release, (Sat, Oct 31st)",
-      "url": "https://isc.sans.edu/diary/rss/33474",
-      "published": "2026-10-31T10:48:17Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
       "id": "550e95ef6ab5f80b",
       "source": "cisa-ics",
       "source_name": "CISA ICS Advisories",
@@ -1682,17 +1693,6 @@
       "summary": "View CSAF Summary Hitachi Energy is aware of OS command injection and Dirty Frag vulnerabilities that affect CoreTec product versions listed in this document. Successful exploitation of these vulnerabilities could result in impact on confidentiality, integrity and availability of…",
       "tags": [
         "ics"
-      ]
-    },
-    {
-      "id": "9cc4b6c5e4fbe3cb",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Deploying a Local Ghidra Server for Your Malware Analysis Lab, (Thu, Oct 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33470",
-      "published": "2026-10-29T06:17:41Z",
-      "tags": [
-        "research"
       ]
     },
     {
