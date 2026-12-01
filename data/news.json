@@ -1,7 +1,173 @@
 {
   "schema": 1,
-  "generated": "2026-11-30T08:43:56Z",
+  "generated": "2026-12-01T02:40:16Z",
   "items": [
+    {
+      "id": "fa4f950e19f37c0e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-140094: A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateIn…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
+      "published": "2026-12-01T02:18:04Z",
+      "summary": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as…",
+      "tags": [
+        "CVE",
+        "CVE-2026-140094",
+        "critical"
+      ]
+    },
+    {
+      "id": "0fb9ec7c55437314",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-90958: A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90958",
+      "published": "2026-11-30T23:17:27Z",
+      "summary": "A flaw was found in FreeIPA. When AD-trust/SMB support is enabled, SMB/NTLM authentication does not increment the account-lockout failure counter used by Kerberos authentication, allowing an attacker to make unlimited password-guessing attempts against an account over SMB without…",
+      "tags": [
+        "CVE",
+        "CVE-2026-90958",
+        "critical"
+      ]
+    },
+    {
+      "id": "1289546d16c13124",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-115422: A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list const…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422",
+      "published": "2026-11-30T23:17:22Z",
+      "summary": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV r…",
+      "tags": [
+        "CVE",
+        "CVE-2026-115422",
+        "critical"
+      ]
+    },
+    {
+      "id": "00c286d469b8f6dc",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-108122: A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribut…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108122",
+      "published": "2026-11-30T23:17:22Z",
+      "summary": "A flaw was found in FreeIPA. When NT hash generation is disabled, the `ipaNTHash` attribute written on the next password change is a predictable all-zero value instead of being left unset. FreeIPA's Samba passdb backend accepts this value without validating its contents, allowing…",
+      "tags": [
+        "CVE",
+        "CVE-2026-108122",
+        "critical"
+      ]
+    },
+    {
+      "id": "b7c52b6bf18854a8",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-107934: A privilege escalation from host to domain admin vulnerability was found in the FreeIPA pr…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107934",
+      "published": "2026-11-30T23:17:22Z",
+      "summary": "A privilege escalation from host to domain admin vulnerability was found in the FreeIPA project. The krbPrincipalMatch matching rule used to enforce Kerberos principal name uniqueness does not perform RFC 4517 insignificant-space normalization, allowing a user who controls a serv…",
+      "tags": [
+        "CVE",
+        "CVE-2026-107934",
+        "critical"
+      ]
+    },
+    {
+      "id": "c4b017d354b78a4d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2023-54425: Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54425",
+      "published": "2026-11-30T19:17:42Z",
+      "summary": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L contains an unrestricted file upload vulnerability in the /pmc-bin/upload_fcgi endpoint that allows unauthenticated attackers to write arbitrary files outside the intended upload directory. Attackers…",
+      "tags": [
+        "CVE",
+        "CVE-2023-54425",
+        "critical"
+      ]
+    },
+    {
+      "id": "0bacea9838c67146",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138670: A weakness has been identified in TOTOLINK X6000R up to 9.4.0cu.1458_B20250708. The impact…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138670",
+      "published": "2026-11-30T18:18:56Z",
+      "summary": "A weakness has been identified in TOTOLINK X6000R up to 9.4.0cu.1458_B20250708. The impacted element is the function setStaticDhcpRules/arp_bind of the file /usr/sbin/shttpd. Executing a manipulation of the argument ip can lead to authentication bypass using alternate channel. Th…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138670",
+        "critical"
+      ]
+    },
+    {
+      "id": "26d3967ff2ee8bb9",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-137903: Improper neutralization of special elements used in an SQL command ('SQL injection') vulne…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137903",
+      "published": "2026-11-30T14:17:31Z",
+      "summary": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Yirmibeş Yazılım ve Danışmanlık MY ERP allows SQL Injection. This issue affects MY ERP: before 1.204.",
+      "tags": [
+        "CVE",
+        "CVE-2026-137903",
+        "critical"
+      ]
+    },
+    {
+      "id": "0b0740aaeb421a03",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "published": "2026-11-30T12:00:00Z",
+      "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (…",
+      "tags": [
+        "advisory"
+      ]
+    },
+    {
+      "id": "1a4a41cfd9dea6d0",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "published": "2026-11-30T12:00:00Z",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160…",
+      "tags": [
+        "CVE-2026-125160",
+        "CVE-2026-61500",
+        "advisory"
+      ]
+    },
+    {
+      "id": "906553e2150f9512",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138407: A vulnerability has been found in Beetel 777VR1 Broadband Router 01.00.09/01.00.09_55. Thi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138407",
+      "published": "2026-11-30T09:17:23Z",
+      "summary": "A vulnerability has been found in Beetel 777VR1 Broadband Router 01.00.09/01.00.09_55. This issue affects some unknown processing of the component Router Management Console. The manipulation leads to improper authentication. It is possible to initiate the attack remotely. The exp…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138407",
+        "critical"
+      ]
+    },
+    {
+      "id": "57ebac00251fbe84",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-127148: The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime syst…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
+      "published": "2026-11-30T09:17:19Z",
+      "summary": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can…",
+      "tags": [
+        "CVE",
+        "CVE-2026-127148",
+        "critical"
+      ]
+    },
     {
       "id": "f3eb516fb9a838dd",
       "source": "nvd-recent",
@@ -101,20 +267,6 @@
       ]
     },
     {
-      "id": "e0e0a9a07bba3c75",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138357: A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138357",
-      "published": "2026-11-30T02:17:48Z",
-      "summary": "A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this vulnerability is an unknown functionality of the file 898_ssl_global.lua of the component SSL Certificate Import Endpoint. This manipulation of the argument file_name causes os command inje…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138357",
-        "critical"
-      ]
-    },
-    {
       "id": "9a997b605b163134",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -125,6 +277,20 @@
       "tags": [
         "CVE",
         "CVE-2026-138356",
+        "critical"
+      ]
+    },
+    {
+      "id": "e0e0a9a07bba3c75",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138357: A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138357",
+      "published": "2026-11-30T02:17:48Z",
+      "summary": "A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this vulnerability is an unknown functionality of the file 898_ssl_global.lua of the component SSL Certificate Import Endpoint. This manipulation of the argument file_name causes os command inje…",
+      "tags": [
+        "CVE",
+        "CVE-2026-138357",
         "critical"
       ]
     },
@@ -154,6 +320,32 @@
         "CVE",
         "CVE-2026-138354",
         "critical"
+      ]
+    },
+    {
+      "id": "3605ef4d6bb8fe7a",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "published": "2026-11-30T00:00:00Z",
+      "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session…",
+      "tags": [
+        "KEV",
+        "CVE-2026-61500"
+      ]
+    },
+    {
+      "id": "d70cd51ca148e781",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-125160 — TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "published": "2026-11-30T00:00:00Z",
+      "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting…",
+      "tags": [
+        "KEV",
+        "CVE-2026-125160"
       ]
     },
     {
@@ -294,90 +486,6 @@
       ]
     },
     {
-      "id": "231114f1135c78d5",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138278: A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138278",
-      "published": "2026-11-29T15:16:56Z",
-      "summary": "A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function hexString2bin of the file liblubus.so of the component routerd. Executing a manipulation of the argument key_index can lead to stack-based buffer overflow. The attack can be launched remotel…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138278",
-        "critical"
-      ]
-    },
-    {
-      "id": "a6891d7703c1bc22",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138274: A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138274",
-      "published": "2026-11-29T14:17:02Z",
-      "summary": "A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the file /bin/httpd of the component Web Management Interface. This manipulation causes improper authentication. It is possible to initiate the attack remotely. The exploit has…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138274",
-        "critical"
-      ]
-    },
-    {
-      "id": "8605e77b80eb610a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138227: A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSett…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227",
-      "published": "2026-11-29T14:17:01Z",
-      "summary": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file /bin/ssi of the component DHMAPI. Performing a manipulation of the argument TZLocation results in os command injection. Remote exploitation of the attack is possible. The ex…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138227",
-        "critical"
-      ]
-    },
-    {
-      "id": "8edde88e95050038",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138226: A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the fu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138226",
-      "published": "2026-11-29T13:17:06Z",
-      "summary": "A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function SetSecureDNSSettings of the file /bin/ssi of the component DHMAPI SOAP interface. Such manipulation of the argument URI leads to os command injection. The attack may be launched remot…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138226",
-        "critical"
-      ]
-    },
-    {
-      "id": "74152832d2a03d33",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138225: A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the fun…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138225",
-      "published": "2026-11-29T13:17:05Z",
-      "summary": "A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function SetQoSHostInfo of the file /bin/ssi of the component DHMAPI SOAP Interface. This manipulation of the argument Hostname causes os command injection. The attack may be initiated remotely…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138225",
-        "critical"
-      ]
-    },
-    {
-      "id": "c57d5cbbe366a9fa",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138223: A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This i…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223",
-      "published": "2026-11-29T13:17:04Z",
-      "summary": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special eleme…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138223",
-        "critical"
-      ]
-    },
-    {
       "id": "8754918e77039c9a",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -408,62 +516,6 @@
       "published": "2026-11-29T09:21:14Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "7ed6b8b435aee8c8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138201: A vulnerability was identified in D-Link DIR-629 1.03.B01_CN. Affected is an unknown funct…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138201",
-      "published": "2026-11-29T07:17:59Z",
-      "summary": "A vulnerability was identified in D-Link DIR-629 1.03.B01_CN. Affected is an unknown function of the file /etc/services/DEVICE.TIME.php of the component NTP Time Service. Such manipulation of the argument server leads to os command injection. It is possible to launch the attack r…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138201",
-        "critical"
-      ]
-    },
-    {
-      "id": "e2cd017b4c48f142",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138199: A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4s…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138199",
-      "published": "2026-11-29T06:17:52Z",
-      "summary": "A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/services/DHCPS/dhcpserver.php of the component DHCP Server. The manipulation of the argument domain results in os command injection. The attack may be performed from re…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138199",
-        "critical"
-      ]
-    },
-    {
-      "id": "4832ce50707fb42d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138165: A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the fil…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138165",
-      "published": "2026-11-29T05:18:07Z",
-      "summary": "A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command injection. The attack may be performed from remote. The exploit has…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138165",
-        "critical"
-      ]
-    },
-    {
-      "id": "6ca3101cc6c6648c",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138102: A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability af…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138102",
-      "published": "2026-11-29T02:18:08Z",
-      "summary": "A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the file /usr/sbin/anweb of the component Diagnostic Handler. The manipulation of the argument I leads to os command injection. It is possible to initiate the attack re…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138102",
-        "critical"
       ]
     },
     {
@@ -1227,32 +1279,6 @@
       ]
     },
     {
-      "id": "f61efca8f592b87c",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens Mendix Studio Pro",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data ac…",
-      "tags": [
-        "advisory",
-        "ics"
-      ]
-    },
-    {
-      "id": "fae4ec42780a6b53",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens meta-iot2050",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Sie…",
-      "tags": [
-        "advisory",
-        "ics"
-      ]
-    },
-    {
       "id": "e56d2b7cb05958b9",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -1335,6 +1361,32 @@
       "tags": [
         "KEV",
         "CVE-2026-123039"
+      ]
+    },
+    {
+      "id": "057c02b04cc39ce1",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens RUGGEDCOM APE1808",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05",
+      "published": "2026-11-12T12:00:00Z",
+      "summary": "View CSAF Summary Palo Alto Networks has published information on vulnerabilities in PAN-OS related to PHP2Shell vulnerabilities. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the work…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
+      "id": "89146ff5418730c2",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens Building Automation and Energy Products",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01",
+      "published": "2026-11-12T12:00:00Z",
+      "summary": "View CSAF Summary On October 21, 2026, the PHP project and security researchers disclosed two critical, unauthenticated remote code execution vulnerabilities in the core PHP language runtime known as \"php2shell\" (tracked as CVE-2026-109618 and CVE-2026-109619). This advisory cove…",
+      "tags": [
+        "CVE-2026-109618",
+        "CVE-2026-109619",
+        "ics"
       ]
     },
     {
@@ -1525,19 +1577,6 @@
       ]
     },
     {
-      "id": "ebb517ce7bf386d6",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-102895 — GPUStack GPUStack: GPUStack Improper Authentication Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102895",
-      "published": "2026-11-09T00:00:00Z",
-      "summary": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/in…",
-      "tags": [
-        "KEV",
-        "CVE-2026-102895"
-      ]
-    },
-    {
       "id": "4b7df559b706314d",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -1559,19 +1598,6 @@
       "summary": "Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any i…",
       "tags": [
         "threat-intel"
-      ]
-    },
-    {
-      "id": "953902135b609ed3",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-19868 — SonicWall SonicOS SSLVPN: SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868",
-      "published": "2026-11-06T00:00:00Z",
-      "summary": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor aut…",
-      "tags": [
-        "KEV",
-        "CVE-2026-19868"
       ]
     },
     {
@@ -1803,30 +1829,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-12",
       "published": "2026-10-22T12:00:00Z",
       "summary": "View CSAF Summary RUGGEDCOM CROSSBOW contains multiple vulnerabilities that could allow an attacker to execute arbitrary SQL commands on the underlying database, retrieve sensitive administrative credentials, escalate privileges, and perform unauthorized operations such as modify…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "d0a00ec0797d3bcb",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens SENTRON 3NA COM Fuse",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-05",
-      "published": "2026-10-22T12:00:00Z",
-      "summary": "View CSAF Summary SENTRON 3NA COM Fuse contains a Denial-of-Service vulnerability. Improper handling of a network management message could allow an attacker to trigger a denial-of-service (DoS) condition. Successful exploitation may require the affected network to be re-establish…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "e80b70f1619682f2",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens Industrial Edge App Publisher",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-02",
-      "published": "2026-10-22T12:00:00Z",
-      "summary": "View CSAF Summary The Industrial Edge App Publisher contains a vulnerability chain involving improper certificate validation and the rendering of unescaped data from backend responses. These issues can be combined to allow an attacker on the network to impersonate the management…",
       "tags": [
         "ics"
       ]
@@ -2160,34 +2162,6 @@
       "summary": "Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any i…",
       "tags": [
         "threat-intel"
-      ]
-    },
-    {
-      "id": "07502649e465cd57",
-      "source": "cert-fr-alerte",
-      "source_name": "CERT-FR Alertes",
-      "title": "Multiples vulnérabilités dans SonicWall Secure Mobile Access (02 septembre 2026)",
-      "url": "https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-009/",
-      "published": "2026-09-02T00:00:00Z",
-      "summary": "Le 01 septembre 2026, SonicWall a publié un avis de sécurité concernant deux vulnérabilités affectant les Secure Mobile Access (SMA) 1000. La vulnérabilité critique CVE-2026-83548 permet une falsification de requêtes côté serveur (SSRF) de la part d'un attaquant non authentifié…",
-      "tags": [
-        "CVE-2026-83548",
-        "FR",
-        "alert"
-      ]
-    },
-    {
-      "id": "de67ce3183d98717",
-      "source": "cert-fr-alerte",
-      "source_name": "CERT-FR Alertes",
-      "title": "Multiples vulnérabilités dans SonicWall Secure Mobile Access (02 septembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-009/",
-      "published": "2026-09-02T00:00:00Z",
-      "summary": "Le 01 septembre 2026, SonicWall a publié un avis de sécurité concernant deux vulnérabilités affectant les Secure Mobile Access (SMA) 1000. La vulnérabilité critique CVE-2026-83548 permet une falsification de requêtes côté serveur (SSRF) de la part d'un attaquant non authentifié…",
-      "tags": [
-        "CVE-2026-83548",
-        "FR",
-        "alert"
       ]
     }
   ]
