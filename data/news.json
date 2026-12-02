@@ -1,7 +1,116 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T02:40:16Z",
+  "generated": "2026-12-02T03:06:48Z",
   "items": [
+    {
+      "id": "75b2eafe7b9eedd9",
+      "source": "cert-eu",
+      "source_name": "CERT-EU",
+      "title": "Cyber Brief 26-12 - November 2026",
+      "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/",
+      "published": "2026-12-01T15:10:00Z",
+      "summary": "Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any i…",
+      "tags": [
+        "threat-intel"
+      ]
+    },
+    {
+      "id": "5afb0e976e6843f0",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33564",
+      "published": "2026-12-01T13:13:06Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "461d139653d3040a",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "published": "2026-12-01T12:00:00Z",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are…",
+      "tags": [
+        "advisory"
+      ]
+    },
+    {
+      "id": "4ddf5e4bc844d142",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "WAGO OS Linux",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "published": "2026-12-01T12:00:00Z",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WA…",
+      "tags": [
+        "advisory",
+        "ics"
+      ]
+    },
+    {
+      "id": "5db06554fb6511d5",
+      "source": "ncsc-uk",
+      "source_name": "NCSC UK",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "published": "2026-12-01T12:00:00Z",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "tags": [
+        "guidance"
+      ]
+    },
+    {
+      "id": "ce5999cec858f09e",
+      "source": "ncsc-uk",
+      "source_name": "NCSC UK",
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "published": "2026-12-01T12:00:00Z",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "tags": [
+        "guidance"
+      ]
+    },
+    {
+      "id": "e0b15f17e88bdd76",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "published": "2026-12-01T12:00:00Z",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (…",
+      "tags": [
+        "advisory"
+      ]
+    },
+    {
+      "id": "3d1f18cef876323b",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33562",
+      "published": "2026-12-01T08:46:04Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "1b99dc9e6b5b1c00",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-140042: A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the f…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140042",
+      "published": "2026-12-01T05:18:40Z",
+      "summary": "A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94c of the file /protocol.csp of the component ioos. The manipulation of the argument device_name leads to stack-based buffer overflow. The attack is possible to be carried…",
+      "tags": [
+        "CVE",
+        "CVE-2026-140042",
+        "critical"
+      ]
+    },
     {
       "id": "fa4f950e19f37c0e",
       "source": "nvd-recent",
@@ -31,20 +140,6 @@
       ]
     },
     {
-      "id": "1289546d16c13124",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-115422: A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list const…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422",
-      "published": "2026-11-30T23:17:22Z",
-      "summary": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV r…",
-      "tags": [
-        "CVE",
-        "CVE-2026-115422",
-        "critical"
-      ]
-    },
-    {
       "id": "00c286d469b8f6dc",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -55,6 +150,20 @@
       "tags": [
         "CVE",
         "CVE-2026-108122",
+        "critical"
+      ]
+    },
+    {
+      "id": "1289546d16c13124",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-115422: A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list const…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115422",
+      "published": "2026-11-30T23:17:22Z",
+      "summary": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV r…",
+      "tags": [
+        "CVE",
+        "CVE-2026-115422",
         "critical"
       ]
     },
@@ -468,20 +577,6 @@
       "tags": [
         "CVE",
         "CVE-2026-138279",
-        "critical"
-      ]
-    },
-    {
-      "id": "c160643507aa65ba",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138280: A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138280",
-      "published": "2026-11-29T15:16:58Z",
-      "summary": "A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the function authSecurityHandler of the file /login.asp. The manipulation results in improper authentication. The attack may be launched remotely. The exploit has been made public and could…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138280",
         "critical"
       ]
     },
@@ -1227,33 +1322,6 @@
       ]
     },
     {
-      "id": "91475641f52fb30d",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens Industrial Software Products",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that…",
-      "tags": [
-        "CVE-2026-111497",
-        "advisory",
-        "ics"
-      ]
-    },
-    {
-      "id": "986d782997068f3c",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Dorsett Controls InfoScan",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versio…",
-      "tags": [
-        "advisory",
-        "ics"
-      ]
-    },
-    {
       "id": "a6652e59ebd5f8cc",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -1263,19 +1331,6 @@
       "summary": "Monitoring alone cannot detect every threat. Proactive threat hunting can expose gaps in defences and help organisations learn from others facing common threats.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "b408794a3196e1df",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contac…",
-      "tags": [
-        "advisory",
-        "ics"
       ]
     },
     {
@@ -1376,6 +1431,18 @@
       ]
     },
     {
+      "id": "652c8f30b0994d6c",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens RUGGEDCOM APE1808",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04",
+      "published": "2026-11-12T12:00:00Z",
+      "summary": "View CSAF Summary Palo Alto Networks has published information on a vulnerability in PAN-OS related to the Node2Shell vulnerability. This advisory lists the related Siemens Industrial products affected by this vulnerability. Customers are advised to consult and implement the work…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
       "id": "89146ff5418730c2",
       "source": "cisa-ics",
       "source_name": "CISA ICS Advisories",
@@ -1386,6 +1453,19 @@
       "tags": [
         "CVE-2026-109618",
         "CVE-2026-109619",
+        "ics"
+      ]
+    },
+    {
+      "id": "f45d3069b40c902e",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens Desigo, Gridscale",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
+      "published": "2026-11-12T12:00:00Z",
+      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that…",
+      "tags": [
+        "CVE-2026-111497",
         "ics"
       ]
     },
@@ -1626,18 +1706,6 @@
       ]
     },
     {
-      "id": "a560b2ea40ec8740",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "The Classics Return: Vulnerable E-Mail Scripts, (Wed, Nov 4th)",
-      "url": "https://isc.sans.edu/diary/rss/33488",
-      "published": "2026-11-04T13:24:13Z",
-      "tags": [
-        "CVE-2000-0411",
-        "research"
-      ]
-    },
-    {
       "id": "4b940fe58ecf411e",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -1671,18 +1739,6 @@
       "summary": "An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "ab6c034f8492b0e3",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Mutipath TCP: Use and Detection, (Mon, Nov 2nd)",
-      "url": "https://isc.sans.edu/diary/rss/33482",
-      "published": "2026-11-02T14:52:05Z",
-      "tags": [
-        "CVE-2026-98432",
-        "research"
       ]
     },
     {
@@ -1805,30 +1861,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-11",
       "published": "2026-10-22T12:00:00Z",
       "summary": "View CSAF Summary Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.7 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens is preparing fixes and recommends specific mitigations for products…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "c78c25936feab8b7",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens SIMATIC IPCs",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-07",
-      "published": "2026-10-22T12:00:00Z",
-      "summary": "View CSAF Summary The products listed below contain a vulnerability that could allow an attacker to boot an operating system or UEFI application signed with that test key, bypassing UEFI Secure Boot protections even when Secure Boot is enabled. Siemens has released new versions f…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "c93040c85b3a8065",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens RUGGEDCOM CROSSBOW",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-12",
-      "published": "2026-10-22T12:00:00Z",
-      "summary": "View CSAF Summary RUGGEDCOM CROSSBOW contains multiple vulnerabilities that could allow an attacker to execute arbitrary SQL commands on the underlying database, retrieve sensitive administrative credentials, escalate privileges, and perform unauthorized operations such as modify…",
       "tags": [
         "ics"
       ]
