@@ -1,7 +1,359 @@
 {
   "schema": 1,
-  "generated": "2026-12-02T03:06:48Z",
+  "generated": "2026-12-03T07:52:04Z",
   "items": [
+    {
+      "id": "9cfc9f6d0e10ef12",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-19216: An improper neutralization of special elements used in an SQL command vulnerability in Cen…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216",
+      "published": "2026-12-03T07:17:29Z",
+      "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks i…",
+      "tags": [
+        "CVE",
+        "CVE-2026-19216",
+        "critical"
+      ]
+    },
+    {
+      "id": "e68febb069d94eb5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-19215: An improper neutralization of special elements used in an SQL command vulnerability in Cen…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215",
+      "published": "2026-12-03T07:17:28Z",
+      "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks i…",
+      "tags": [
+        "CVE",
+        "CVE-2026-19215",
+        "critical"
+      ]
+    },
+    {
+      "id": "fb3dbf2139fc0266",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-19214: An improper neutralization of special elements used in an SQL command vulnerability in Cen…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214",
+      "published": "2026-12-03T07:17:28Z",
+      "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks i…",
+      "tags": [
+        "CVE",
+        "CVE-2026-19214",
+        "critical"
+      ]
+    },
+    {
+      "id": "4811b1ae57fa1ee0",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-18919: An improper neutralization of special elements used in an SQL command vulnerability in Cen…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919",
+      "published": "2026-12-03T07:17:28Z",
+      "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks i…",
+      "tags": [
+        "CVE",
+        "CVE-2026-18919",
+        "critical"
+      ]
+    },
+    {
+      "id": "8e2ff8154678efb6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-141455: The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iC…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
+      "published": "2026-12-03T07:17:24Z",
+      "summary": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insuf…",
+      "tags": [
+        "CVE",
+        "CVE-2026-141455",
+        "critical"
+      ]
+    },
+    {
+      "id": "7741f647f7cc720a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-13660: A missing authorization vulnerability in Central Management System package in DSM before 3…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660",
+      "published": "2026-12-03T07:17:23Z",
+      "summary": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "tags": [
+        "CVE",
+        "CVE-2026-13660",
+        "critical"
+      ]
+    },
+    {
+      "id": "ebf24e6e61badbf4",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-125618: IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125618",
+      "published": "2026-12-03T04:18:08Z",
+      "summary": "IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
+      "tags": [
+        "CVE",
+        "CVE-2026-125618",
+        "critical"
+      ]
+    },
+    {
+      "id": "36211bef6b58c72a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-119356: IBM Concert 1.0 through 3.0.1.1 could allow a remote attacker to bypass security restricti…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119356",
+      "published": "2026-12-03T03:18:40Z",
+      "summary": "IBM Concert 1.0 through 3.0.1.1 could allow a remote attacker to bypass security restrictions due to improper verification of token signatures.",
+      "tags": [
+        "CVE",
+        "CVE-2026-119356",
+        "critical"
+      ]
+    },
+    {
+      "id": "29b3ea66b10b969a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-115555: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555",
+      "published": "2026-12-03T03:18:39Z",
+      "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
+      "tags": [
+        "CVE",
+        "CVE-2026-115555",
+        "critical"
+      ]
+    },
+    {
+      "id": "a8e9cae3995a5de9",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-115550: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
+      "published": "2026-12-03T03:18:39Z",
+      "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
+      "tags": [
+        "CVE",
+        "CVE-2026-115550",
+        "critical"
+      ]
+    },
+    {
+      "id": "dd307607f7cac9c1",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+      "url": "https://isc.sans.edu/diary/rss/33546",
+      "published": "2026-12-03T03:17:01Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "dabb83947553e43b",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-75119: IBM iDb2 Mirror for i 7.4, 7.5, and 7.6 could allow a remote attacker to execute arbitrary…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75119",
+      "published": "2026-12-03T02:18:55Z",
+      "summary": "IBM iDb2 Mirror for i 7.4, 7.5, and 7.6 could allow a remote attacker to execute arbitrary CL commands due to improper authorization using user-supplied input.",
+      "tags": [
+        "CVE",
+        "CVE-2026-75119",
+        "critical"
+      ]
+    },
+    {
+      "id": "f8fdd9656a9854a5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-13136: An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136",
+      "published": "2026-12-03T02:18:53Z",
+      "summary": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "tags": [
+        "CVE",
+        "CVE-2026-13136",
+        "critical"
+      ]
+    },
+    {
+      "id": "e5825a3977c079a9",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-121835: IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary comma…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121835",
+      "published": "2026-12-03T02:18:51Z",
+      "summary": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary commands due to improper neutralization of special elements used in an OS command.",
+      "tags": [
+        "CVE",
+        "CVE-2026-121835",
+        "critical"
+      ]
+    },
+    {
+      "id": "6814efb77e05047e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-119106: IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119106",
+      "published": "2026-12-03T02:18:50Z",
+      "summary": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
+      "tags": [
+        "CVE",
+        "CVE-2026-119106",
+        "critical"
+      ]
+    },
+    {
+      "id": "52113d64be1d03fc",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2025-15660: A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Syno…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
+      "published": "2026-12-03T02:18:49Z",
+      "summary": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "tags": [
+        "CVE",
+        "CVE-2025-15660",
+        "critical"
+      ]
+    },
+    {
+      "id": "77c580131db01f2d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-142475: A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142475",
+      "published": "2026-12-03T01:17:53Z",
+      "summary": "A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This affects an unknown part of the file /vendor/etc/init/hw/init.rk30board.rc of the component flash_img vendor_init Service. Executing a manipulation can lead to improper privilege management…",
+      "tags": [
+        "CVE",
+        "CVE-2026-142475",
+        "critical"
+      ]
+    },
+    {
+      "id": "27076f3a4b4bf084",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+      "url": "https://isc.sans.edu/diary/rss/33570",
+      "published": "2026-12-02T20:15:39Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "46a7a60c3cb80866",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-142489: Weborf before 1.8 contains a CRLF injection vulnerability in auth_check_request() in auth…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142489",
+      "published": "2026-12-02T18:19:00Z",
+      "summary": "Weborf before 1.8 contains a CRLF injection vulnerability in auth_check_request() in auth.c that allows unauthenticated remote attackers to bypass the external authentication provider. Attackers can embed percent-encoded CRLF sequences in the request URI to forge the client IP, m…",
+      "tags": [
+        "CVE",
+        "CVE-2026-142489",
+        "critical"
+      ]
+    },
+    {
+      "id": "fa224bfc49247c74",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-137330: vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
+      "published": "2026-12-02T17:17:25Z",
+      "summary": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a seria…",
+      "tags": [
+        "CVE",
+        "CVE-2026-137330",
+        "critical"
+      ]
+    },
+    {
+      "id": "c51c55c265b788ef",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-104695: Improper neutralization of special elements used in an SQL command ('SQL injection') vulne…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695",
+      "published": "2026-12-02T14:17:09Z",
+      "summary": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol allows SQL Injection. This issue affects Smart Mite Web Konsol: before v1.1.0.",
+      "tags": [
+        "CVE",
+        "CVE-2026-104695",
+        "critical"
+      ]
+    },
+    {
+      "id": "7e35be00fcee6d7a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-142097: Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() o…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142097",
+      "published": "2026-12-02T13:17:15Z",
+      "summary": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() of swoole_http_server_coro.cc that mishandles requests prefixed with CRLFCRLF. Remote unauthenticated attackers can make getContent() return up to 64 KB of heap memory, leaking other connecti…",
+      "tags": [
+        "CVE",
+        "CVE-2026-142097",
+        "critical"
+      ]
+    },
+    {
+      "id": "1c76477d64d1d655",
+      "source": "ncsc-uk",
+      "source_name": "NCSC UK",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "published": "2026-12-02T12:00:00Z",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "tags": [
+        "guidance"
+      ]
+    },
+    {
+      "id": "e7498994cd9818cf",
+      "source": "ncsc-uk",
+      "source_name": "NCSC UK",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "published": "2026-12-02T12:00:00Z",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "tags": [
+        "guidance"
+      ]
+    },
+    {
+      "id": "eaf1c02649a94fcb",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+      "published": "2026-12-02T12:00:00Z",
+      "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S. Arm…",
+      "tags": [
+        "advisory"
+      ]
+    },
+    {
+      "id": "b2386849d95cb0f7",
+      "source": "cert-fr-alerte",
+      "source_name": "CERT-FR Alertes",
+      "title": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+      "published": "2026-12-02T00:00:00Z",
+      "summary": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab. La vulnérabilité CVE-2026-133275 permet à un attaquant non authentifié de téléverser arbitrairement des fichiers sur l'éq…",
+      "tags": [
+        "CVE-2026-133275",
+        "FR",
+        "alert"
+      ]
+    },
     {
       "id": "75b2eafe7b9eedd9",
       "source": "cert-eu",
@@ -264,174 +616,6 @@
       ]
     },
     {
-      "id": "57ebac00251fbe84",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-127148: The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime syst…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127148",
-      "published": "2026-11-30T09:17:19Z",
-      "summary": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can…",
-      "tags": [
-        "CVE",
-        "CVE-2026-127148",
-        "critical"
-      ]
-    },
-    {
-      "id": "f3eb516fb9a838dd",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138392: A vulnerability was found in Tenda CP3 Pro 27.5.52.101. This affects the function CNetApp…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138392",
-      "published": "2026-11-30T07:16:46Z",
-      "summary": "A vulnerability was found in Tenda CP3 Pro 27.5.52.101. This affects the function CNetApp::OnConfigNetwork of the file /bin/Kylin. The manipulation results in command injection. The attack may be launched remotely.",
-      "tags": [
-        "CVE",
-        "CVE-2026-138392",
-        "critical"
-      ]
-    },
-    {
-      "id": "cbea531db45f028c",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138391: A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138391",
-      "published": "2026-11-30T06:17:25Z",
-      "summary": "A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the function httpd_do_recv of the file /usr/sbin/jhttpd. The manipulation leads to heap-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed to the public…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138391",
-        "critical"
-      ]
-    },
-    {
-      "id": "3e3c12f3e192de1a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138366: A vulnerability was determined in D-Link R18 A1 1.20.B01. This impacts the function GetDev…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138366",
-      "published": "2026-11-30T04:17:16Z",
-      "summary": "A vulnerability was determined in D-Link R18 A1 1.20.B01. This impacts the function GetDeviceSettings_put of the component httpd. Executing a manipulation of the argument Target can lead to stack-based buffer overflow. The attack may be performed from remote. The exploit has been…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138366",
-        "critical"
-      ]
-    },
-    {
-      "id": "20f4c4aa8459b1d9",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138365: A vulnerability was found in D-Link R18 A1 1.20.B01. This affects the function is_session_…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138365",
-      "published": "2026-11-30T04:17:15Z",
-      "summary": "A vulnerability was found in D-Link R18 A1 1.20.B01. This affects the function is_session_valid of the file /bin/httpd. Performing a manipulation results in stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been made public and could…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138365",
-        "critical"
-      ]
-    },
-    {
-      "id": "096a9b40714aeb37",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138362: A vulnerability was detected in D-Link R18 A1 1.20.B01. Impacted is the function GetDevice…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138362",
-      "published": "2026-11-30T03:17:28Z",
-      "summary": "A vulnerability was detected in D-Link R18 A1 1.20.B01. Impacted is the function GetDeviceSettings of the component httpd. The manipulation results in stack-based buffer overflow. The attack may be launched remotely. The exploit is now public and may be used.",
-      "tags": [
-        "CVE",
-        "CVE-2026-138362",
-        "critical"
-      ]
-    },
-    {
-      "id": "75d05e6b866e2053",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138361: A security vulnerability has been detected in D-Link R18 1.20.B01. This issue affects the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138361",
-      "published": "2026-11-30T03:17:28Z",
-      "summary": "A security vulnerability has been detected in D-Link R18 1.20.B01. This issue affects the function is_session_valid of the file /bin/httpd of the component DHMAPI. The manipulation of the argument API-AUTH leads to stack-based buffer overflow. The attack may be initiated remotely…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138361",
-        "critical"
-      ]
-    },
-    {
-      "id": "24272633d38134d9",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138358: A vulnerability was identified in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138358",
-      "published": "2026-11-30T02:17:49Z",
-      "summary": "A vulnerability was identified in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this issue is the function http_import_nuclias_manager_profile of the file 464_Nuclias_Manager_Settings.lua of the component Nuclias Manager Profile Import. Such manipulation of the argument nuc…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138358",
-        "critical"
-      ]
-    },
-    {
-      "id": "9a997b605b163134",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138356: A vulnerability was found in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected is an unknow…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138356",
-      "published": "2026-11-30T02:17:48Z",
-      "summary": "A vulnerability was found in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected is an unknown function of the file application/webroot/lua/DataStore/369_copyfile.lua. The manipulation of the argument http_src_file results in os command injection. The attack may be performed from re…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138356",
-        "critical"
-      ]
-    },
-    {
-      "id": "e0e0a9a07bba3c75",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138357: A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138357",
-      "published": "2026-11-30T02:17:48Z",
-      "summary": "A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this vulnerability is an unknown functionality of the file 898_ssl_global.lua of the component SSL Certificate Import Endpoint. This manipulation of the argument file_name causes os command inje…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138357",
-        "critical"
-      ]
-    },
-    {
-      "id": "2ab29bc3a7161037",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138355: A vulnerability has been found in D-Link R95 1.04B04Beta. This impacts the function SetTri…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138355",
-      "published": "2026-11-30T01:17:04Z",
-      "summary": "A vulnerability has been found in D-Link R95 1.04B04Beta. This impacts the function SetTriggerPPPoEValidate of the file /bin/ssi of the component DHMAPI SOAP Handler. The manipulation of the argument Username leads to os command injection. The attack is possible to be carried out…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138355",
-        "critical"
-      ]
-    },
-    {
-      "id": "619ca085617e88c8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138354: A flaw has been found in Tenda AC6 15.03.05.19. This affects the function GetValue in the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138354",
-      "published": "2026-11-30T01:17:04Z",
-      "summary": "A flaw has been found in Tenda AC6 15.03.05.19. This affects the function GetValue in the library libCfm.so of the file /bin/httpd of the component Configuration Management. Executing a manipulation of the argument Value as part of String can lead to stack-based buffer overflow…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138354",
-        "critical"
-      ]
-    },
-    {
       "id": "3605ef4d6bb8fe7a",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -458,20 +642,6 @@
       ]
     },
     {
-      "id": "488d9177c46a9a08",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138445: Umami through 3.5.0 contains an sql injection vulnerability that allows share token holder…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138445",
-      "published": "2026-11-29T23:17:01Z",
-      "summary": "Umami through 3.5.0 contains an sql injection vulnerability that allows share token holders or authenticated users to inject SQL by supplying a crafted prefix field in Reports API object filters. Attackers can send crafted filters to /api/reports/ endpoints, which getFilterQuery…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138445",
-        "critical"
-      ]
-    },
-    {
       "id": "3f9daa7d306ec37d",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -480,104 +650,6 @@
       "published": "2026-11-29T21:02:10Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "c7f5830f7d66887d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138290: A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function sc…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290",
-      "published": "2026-11-29T18:17:07Z",
-      "summary": "A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the component IP Filter. Executing a manipulation of the argument srcAddr can lead to os command injection. The attack may be launched remotely. The exploit has been public…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138290",
-        "critical"
-      ]
-    },
-    {
-      "id": "1898290dc5554abe",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138289: A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfg…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138289",
-      "published": "2026-11-29T17:17:28Z",
-      "summary": "A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the component DMZ Host Handler. Performing a manipulation of the argument address results in os command injection. The attack may be initiated remotely. The exploit has b…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138289",
-        "critical"
-      ]
-    },
-    {
-      "id": "25a33027ad016465",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138287: A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138287",
-      "published": "2026-11-29T17:17:28Z",
-      "summary": "A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the file portmapcfg.cmd of the component Endpoint. This manipulation of the argument pmapCfgName causes os command injection. The attack can be initiated remotely. Th…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138287",
-        "critical"
-      ]
-    },
-    {
-      "id": "877bc870eca71c54",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138288: A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function c…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138288",
-      "published": "2026-11-29T17:17:28Z",
-      "summary": "A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.cmd. Such manipulation of the argument ifname leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public an…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138288",
-        "critical"
-      ]
-    },
-    {
-      "id": "5c0bfb248e83ae70",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138286: A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286",
-      "published": "2026-11-29T17:17:27Z",
-      "summary": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentic…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138286",
-        "critical"
-      ]
-    },
-    {
-      "id": "16eec47bf7cf2af6",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2017-20292: Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web acco…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-20292",
-      "published": "2026-11-29T16:17:51Z",
-      "summary": "Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default password 1234 that allows unauthenticated attackers to log in. Attackers can authenticate to the web management interface as operator and reach functions includin…",
-      "tags": [
-        "CVE",
-        "CVE-2017-20292",
-        "critical"
-      ]
-    },
-    {
-      "id": "56394fbc64d6beb3",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-138279: A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an un…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279",
-      "published": "2026-11-29T15:16:58Z",
-      "summary": "A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown function of the file /www/cgi-bin/telnet. The manipulation of the argument x leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the…",
-      "tags": [
-        "CVE",
-        "CVE-2026-138279",
-        "critical"
       ]
     },
     {
@@ -1309,19 +1381,6 @@
       ]
     },
     {
-      "id": "639fac0f8727e01a",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client L…",
-      "tags": [
-        "advisory",
-        "ics"
-      ]
-    },
-    {
       "id": "a6652e59ebd5f8cc",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -1657,18 +1716,6 @@
       ]
     },
     {
-      "id": "4b7df559b706314d",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Scans for Sshole Vulnerability (CVE-2026-123158), (Sun, Nov 8th)",
-      "url": "https://isc.sans.edu/diary/rss/33498",
-      "published": "2026-11-08T15:44:33Z",
-      "tags": [
-        "CVE-2026-123158",
-        "research"
-      ]
-    },
-    {
       "id": "6314a83f043e2fbd",
       "source": "cert-eu",
       "source_name": "CERT-EU",
@@ -1678,17 +1725,6 @@
       "summary": "Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any i…",
       "tags": [
         "threat-intel"
-      ]
-    },
-    {
-      "id": "2993bb03a807082f",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Vulnerability Scans for Older Cisco IOS Vulnerability / Opt-Out Headers, (Thu, Nov 5th)",
-      "url": "https://isc.sans.edu/diary/rss/33492",
-      "published": "2026-11-05T15:29:08Z",
-      "tags": [
-        "research"
       ]
     },
     {
@@ -2182,18 +2218,6 @@
       "summary": "Understanding why staff use unapproved AI tools is key to managing the security challenges they can create.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "57397c3281d7e7d4",
-      "source": "cert-eu",
-      "source_name": "CERT-EU",
-      "title": "Cyber Brief 26-09 - August 2026",
-      "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-09/",
-      "published": "2026-09-03T14:00:00Z",
-      "summary": "Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any i…",
-      "tags": [
-        "threat-intel"
       ]
     }
   ]
