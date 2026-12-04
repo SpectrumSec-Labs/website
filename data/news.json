@@ -1,7 +1,103 @@
 {
   "schema": 1,
-  "generated": "2026-12-04T08:03:28Z",
+  "generated": "2026-12-04T21:00:15Z",
   "items": [
+    {
+      "id": "37e37b18fe4d8c6d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144337: osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-s…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144337",
+      "published": "2026-12-04T18:17:29Z",
+      "summary": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a double-encoded HTML payload in a To or C…",
+      "tags": [
+        "CVE",
+        "CVE-2026-144337",
+        "critical"
+      ]
+    },
+    {
+      "id": "d896f99dd4cbb0db",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "published": "2026-12-04T17:26:31Z",
+      "tags": [
+        "CVE-2026-114938",
+        "research"
+      ]
+    },
+    {
+      "id": "c723622a9f060c8a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145055: PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055",
+      "published": "2026-12-04T17:19:35Z",
+      "summary": "PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot, praisonai-browser, praisonai-code, praisonai-deploy, praisonai-mcp and praisonai-sandbox before 0.2.0 have insecure defaults: built-in servers may bind all interfaces or accep…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145055",
+        "critical"
+      ]
+    },
+    {
+      "id": "0d5f46acee931ccf",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145051: WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWord…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051",
+      "published": "2026-12-04T17:19:33Z",
+      "summary": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's us…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145051",
+        "critical"
+      ]
+    },
+    {
+      "id": "60081eab2b5050ce",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145040: WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthe…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040",
+      "published": "2026-12-04T17:19:29Z",
+      "summary": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by supplying unsafe sort keys to the public video listing ORDER BY clause. Attackers can extract users.recoverPass password reset tokens to take…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145040",
+        "critical"
+      ]
+    },
+    {
+      "id": "4ab0fa7b119f4150",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-130609: Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130609",
+      "published": "2026-12-04T12:18:32Z",
+      "summary": "Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA ERP allows Cross Frame Scripting (XFS). This issue affects DİA ERP: before e300928f495bdcd09298d641f008d713584a024a.",
+      "tags": [
+        "CVE",
+        "CVE-2026-130609",
+        "critical"
+      ]
+    },
+    {
+      "id": "b9e90edbbeed782f",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "published": "2026-12-04T12:00:00Z",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM…",
+      "tags": [
+        "CVE-2026-80325",
+        "CVE-2026-80326",
+        "advisory"
+      ]
+    },
     {
       "id": "c593b0d7303dcbd7",
       "source": "nvd-recent",
@@ -14,6 +110,47 @@
         "CVE",
         "CVE-2026-133300",
         "critical"
+      ]
+    },
+    {
+      "id": "08ed62cfe66d0e6f",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-80325 — Ping Identity PingIDM: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "published": "2026-12-04T00:00:00Z",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the ap…",
+      "tags": [
+        "KEV",
+        "CVE",
+        "CVE-2026-80325",
+        "critical"
+      ]
+    },
+    {
+      "id": "2b4fb6c6fba5ce61",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-80326 — Ping Identity PingIDM: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "published": "2026-12-04T00:00:00Z",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over t…",
+      "tags": [
+        "KEV",
+        "CVE-2026-80326"
+      ]
+    },
+    {
+      "id": "6dd7b4d732e4514c",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-139934 — Microsoft Azure API Management (APIM): Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "published": "2026-12-04T00:00:00Z",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management o…",
+      "tags": [
+        "KEV",
+        "CVE-2026-139934"
       ]
     },
     {
@@ -424,48 +561,6 @@
       ]
     },
     {
-      "id": "fa224bfc49247c74",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-137330: vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
-      "published": "2026-12-02T17:17:25Z",
-      "summary": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a seria…",
-      "tags": [
-        "CVE",
-        "CVE-2026-137330",
-        "critical"
-      ]
-    },
-    {
-      "id": "c51c55c265b788ef",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-104695: Improper neutralization of special elements used in an SQL command ('SQL injection') vulne…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695",
-      "published": "2026-12-02T14:17:09Z",
-      "summary": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol allows SQL Injection. This issue affects Smart Mite Web Konsol: before v1.1.0.",
-      "tags": [
-        "CVE",
-        "CVE-2026-104695",
-        "critical"
-      ]
-    },
-    {
-      "id": "7e35be00fcee6d7a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-142097: Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() o…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142097",
-      "published": "2026-12-02T13:17:15Z",
-      "summary": "Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() of swoole_http_server_coro.cc that mishandles requests prefixed with CRLFCRLF. Remote unauthenticated attackers can make getContent() return up to 64 KB of heap memory, leaking other connecti…",
-      "tags": [
-        "CVE",
-        "CVE-2026-142097",
-        "critical"
-      ]
-    },
-    {
       "id": "1c76477d64d1d655",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -608,34 +703,6 @@
       "published": "2026-12-01T08:46:04Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "1b99dc9e6b5b1c00",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-140042: A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the f…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140042",
-      "published": "2026-12-01T05:18:40Z",
-      "summary": "A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94c of the file /protocol.csp of the component ioos. The manipulation of the argument device_name leads to stack-based buffer overflow. The attack is possible to be carried…",
-      "tags": [
-        "CVE",
-        "CVE-2026-140042",
-        "critical"
-      ]
-    },
-    {
-      "id": "fa4f950e19f37c0e",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-140094: A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateIn…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
-      "published": "2026-12-01T02:18:04Z",
-      "summary": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation permissions (such as…",
-      "tags": [
-        "CVE",
-        "CVE-2026-140094",
-        "critical"
       ]
     },
     {
@@ -1404,19 +1471,6 @@
       ]
     },
     {
-      "id": "4a756643b0596f8c",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens ROS#",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary ROS# before version 2.3.1 contains a code injection vulnerability that could allow an attacker that is able to pass a crafted message definition file to the user to inject arbitrary code into the generated program. Siemens has released a new version for ROS# and…",
-      "tags": [
-        "advisory",
-        "ics"
-      ]
-    },
-    {
       "id": "a6652e59ebd5f8cc",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -1613,17 +1667,6 @@
       ]
     },
     {
-      "id": "f5abc9ae3aeb8386",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Apple Patches Everyting: November 2026 Edition, (Tue, Nov 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33506",
-      "published": "2026-11-10T12:48:55Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
       "id": "10778b0220258709",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -1686,45 +1729,6 @@
       "tags": [
         "KEV",
         "CVE-2026-20320"
-      ]
-    },
-    {
-      "id": "a2dd93c853c3ece8",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-124194 — Microsoft Office: Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124194",
-      "published": "2026-11-10T00:00:00Z",
-      "summary": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
-      "tags": [
-        "KEV",
-        "CVE-2026-124194"
-      ]
-    },
-    {
-      "id": "32238ab3cc7c83b6",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-116779 — SignalWire FreeSwitch: SignalWire FreeSwitch Code Injection Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116779",
-      "published": "2026-11-09T00:00:00Z",
-      "summary": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution.",
-      "tags": [
-        "KEV",
-        "CVE-2026-116779"
-      ]
-    },
-    {
-      "id": "7d65789662fd8a52",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-123218 — IBM Aspera Faspex: IBM Aspera Faspex Incorrect Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123218",
-      "published": "2026-11-09T00:00:00Z",
-      "summary": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.",
-      "tags": [
-        "KEV",
-        "CVE-2026-123218"
       ]
     },
     {
