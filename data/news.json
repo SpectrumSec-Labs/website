@@ -1,7 +1,21 @@
 {
   "schema": 1,
-  "generated": "2026-12-04T21:00:15Z",
+  "generated": "2026-12-05T08:04:49Z",
   "items": [
+    {
+      "id": "f0078698d79bf0df",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144884: A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the func…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884",
+      "published": "2026-12-04T21:17:56Z",
+      "summary": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit…",
+      "tags": [
+        "CVE",
+        "CVE-2026-144884",
+        "critical"
+      ]
+    },
     {
       "id": "37e37b18fe4d8c6d",
       "source": "nvd-recent",
@@ -544,20 +558,6 @@
       "published": "2026-12-02T20:15:39Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "46a7a60c3cb80866",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-142489: Weborf before 1.8 contains a CRLF injection vulnerability in auth_check_request() in auth…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142489",
-      "published": "2026-12-02T18:19:00Z",
-      "summary": "Weborf before 1.8 contains a CRLF injection vulnerability in auth_check_request() in auth.c that allows unauthenticated remote attackers to bypass the external authentication provider. Attackers can embed percent-encoded CRLF sequences in the request URI to forge the client IP, m…",
-      "tags": [
-        "CVE",
-        "CVE-2026-142489",
-        "critical"
       ]
     },
     {
@@ -1471,6 +1471,18 @@
       ]
     },
     {
+      "id": "4a756643b0596f8c",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens ROS#",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06",
+      "published": "2026-11-17T12:00:00Z",
+      "summary": "View CSAF Summary ROS# before version 2.3.1 contains a code injection vulnerability that could allow an attacker that is able to pass a crafted message definition file to the user to inject arbitrary code into the generated program. Siemens has released a new version for ROS# and…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
       "id": "a6652e59ebd5f8cc",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -1901,18 +1913,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-17",
       "published": "2026-10-22T12:00:00Z",
       "summary": "View CSAF Summary Siemens Industrial Edge Devices contain multiple path traversal vulnerabilities that could facilitate an authenticated remote attacker to access sensitive internal information. Siemens has released new versions for several affected products and recommends to upd…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "844f494ee2626f9c",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-11",
-      "published": "2026-10-22T12:00:00Z",
-      "summary": "View CSAF Summary Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.7 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens is preparing fixes and recommends specific mitigations for products…",
       "tags": [
         "ics"
       ]
