@@ -1,7 +1,119 @@
 {
   "schema": 1,
-  "generated": "2026-12-05T08:04:49Z",
+  "generated": "2026-12-05T20:42:33Z",
   "items": [
+    {
+      "id": "557b2647178fa344",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144994: A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected b…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
+      "published": "2026-12-05T18:17:13Z",
+      "summary": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possi…",
+      "tags": [
+        "CVE",
+        "CVE-2026-144994",
+        "critical"
+      ]
+    },
+    {
+      "id": "88de44e0b957884d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144993: A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by thi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993",
+      "published": "2026-12-05T17:17:25Z",
+      "summary": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os comm…",
+      "tags": [
+        "CVE",
+        "CVE-2026-144993",
+        "critical"
+      ]
+    },
+    {
+      "id": "cdca2d5ab34adc65",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144991: A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991",
+      "published": "2026-12-05T17:17:25Z",
+      "summary": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remote…",
+      "tags": [
+        "CVE",
+        "CVE-2026-144991",
+        "critical"
+      ]
+    },
+    {
+      "id": "25d8bb87e2186061",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144990: A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the fun…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
+      "published": "2026-12-05T16:18:28Z",
+      "summary": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit h…",
+      "tags": [
+        "CVE",
+        "CVE-2026-144990",
+        "critical"
+      ]
+    },
+    {
+      "id": "8eafe56b266c0d59",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144988: A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects th…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
+      "published": "2026-12-05T16:18:27Z",
+      "summary": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has be…",
+      "tags": [
+        "CVE",
+        "CVE-2026-144988",
+        "critical"
+      ]
+    },
+    {
+      "id": "c53ed20206fdf5db",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144937: A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937",
+      "published": "2026-12-05T15:17:33Z",
+      "summary": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
+      "tags": [
+        "CVE",
+        "CVE-2026-144937",
+        "critical"
+      ]
+    },
+    {
+      "id": "242aecbb996416a2",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-142685: The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Admin…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685",
+      "published": "2026-12-05T10:17:34Z",
+      "summary": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the att…",
+      "tags": [
+        "CVE",
+        "CVE-2026-142685",
+        "critical"
+      ]
+    },
+    {
+      "id": "405e48b2ac269e2f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-142640: The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640",
+      "published": "2026-12-05T10:17:34Z",
+      "summary": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[fi…",
+      "tags": [
+        "CVE",
+        "CVE-2026-142640",
+        "critical"
+      ]
+    },
     {
       "id": "f0078698d79bf0df",
       "source": "nvd-recent",
@@ -414,34 +526,6 @@
       ]
     },
     {
-      "id": "29b3ea66b10b969a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-115555: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555",
-      "published": "2026-12-03T03:18:39Z",
-      "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
-      "tags": [
-        "CVE",
-        "CVE-2026-115555",
-        "critical"
-      ]
-    },
-    {
-      "id": "a8e9cae3995a5de9",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-115550: IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
-      "published": "2026-12-03T03:18:39Z",
-      "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
-      "tags": [
-        "CVE",
-        "CVE-2026-115550",
-        "critical"
-      ]
-    },
-    {
       "id": "dd307607f7cac9c1",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -450,90 +534,6 @@
       "published": "2026-12-03T03:17:01Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "dabb83947553e43b",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-75119: IBM iDb2 Mirror for i 7.4, 7.5, and 7.6 could allow a remote attacker to execute arbitrary…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75119",
-      "published": "2026-12-03T02:18:55Z",
-      "summary": "IBM iDb2 Mirror for i 7.4, 7.5, and 7.6 could allow a remote attacker to execute arbitrary CL commands due to improper authorization using user-supplied input.",
-      "tags": [
-        "CVE",
-        "CVE-2026-75119",
-        "critical"
-      ]
-    },
-    {
-      "id": "f8fdd9656a9854a5",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-13136: An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13136",
-      "published": "2026-12-03T02:18:53Z",
-      "summary": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "tags": [
-        "CVE",
-        "CVE-2026-13136",
-        "critical"
-      ]
-    },
-    {
-      "id": "e5825a3977c079a9",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-121835: IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary comma…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121835",
-      "published": "2026-12-03T02:18:51Z",
-      "summary": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary commands due to improper neutralization of special elements used in an OS command.",
-      "tags": [
-        "CVE",
-        "CVE-2026-121835",
-        "critical"
-      ]
-    },
-    {
-      "id": "6814efb77e05047e",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-119106: IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119106",
-      "published": "2026-12-03T02:18:50Z",
-      "summary": "IBM AIX 7.2, and 7.3 and VIOS 4.1 could allow a remote attacker to execute arbitrary code due to a heap-based buffer overflow.",
-      "tags": [
-        "CVE",
-        "CVE-2026-119106",
-        "critical"
-      ]
-    },
-    {
-      "id": "52113d64be1d03fc",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2025-15660: A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Syno…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
-      "published": "2026-12-03T02:18:49Z",
-      "summary": "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "tags": [
-        "CVE",
-        "CVE-2025-15660",
-        "critical"
-      ]
-    },
-    {
-      "id": "77c580131db01f2d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-142475: A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142475",
-      "published": "2026-12-03T01:17:53Z",
-      "summary": "A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This affects an unknown part of the file /vendor/etc/init/hw/init.rk30board.rc of the component flash_img vendor_init Service. Executing a manipulation can lead to improper privilege management…",
-      "tags": [
-        "CVE",
-        "CVE-2026-142475",
-        "critical"
       ]
     },
     {
