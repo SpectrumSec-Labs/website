@@ -1,7 +1,119 @@
 {
   "schema": 1,
-  "generated": "2026-12-05T20:42:33Z",
+  "generated": "2026-12-06T20:43:34Z",
   "items": [
+    {
+      "id": "724cdd3bcdb4f598",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145831: Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new t…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145831",
+      "published": "2026-12-06T19:17:01Z",
+      "summary": "Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that allows unauthenticated attackers to overwrite and delete files by supplying crafted multipart filenames. Attackers can send a POST /upload request with ../ sequences in the filename and…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145831",
+        "critical"
+      ]
+    },
+    {
+      "id": "2eeee726b5f69417",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145825: Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145825",
+      "published": "2026-12-06T19:16:59Z",
+      "summary": "Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows unauthenticated attackers to gain administrative access when ROOT_PASSWORD is unset. Attackers can log in as root via POST /api/usermgmt/login on the management API using the known password…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145825",
+        "critical"
+      ]
+    },
+    {
+      "id": "4668b4b230dd7cf5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145811: Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC serv…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145811",
+      "published": "2026-12-06T19:16:57Z",
+      "summary": "Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of mycodo_daemon.py, which listens on all interfaces on TCP port 9080. Unauthenticated remote attackers can connect with a Pyro5 proxy and call exposed methods like output_on, pid_set, an…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145811",
+        "critical"
+      ]
+    },
+    {
+      "id": "2aa876e61a70eb07",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145810: NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thr…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145810",
+      "published": "2026-12-06T19:16:56Z",
+      "summary": "NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thrift MetaService that allows unauthenticated attackers to invoke user and role management RPCs. Attackers with network access to the metad port can list unsalted MD5 password hashes, create a…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145810",
+        "critical"
+      ]
+    },
+    {
+      "id": "63f83a8453390fb6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145672: BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
+      "published": "2026-12-06T01:18:30Z",
+      "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes con…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145672",
+        "critical"
+      ]
+    },
+    {
+      "id": "4e30afbbcf5aff9f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145659: ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659",
+      "published": "2026-12-06T01:18:28Z",
+      "summary": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecti…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145659",
+        "critical"
+      ]
+    },
+    {
+      "id": "cdeee953d6d0581e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145654: Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
+      "published": "2026-12-06T01:18:27Z",
+      "summary": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, acces…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145654",
+        "critical"
+      ]
+    },
+    {
+      "id": "22c188635118f6ae",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145650: pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malici…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650",
+      "published": "2026-12-06T01:18:27Z",
+      "summary": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the un…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145650",
+        "critical"
+      ]
+    },
     {
       "id": "557b2647178fa344",
       "source": "nvd-recent",
@@ -410,118 +522,6 @@
       "tags": [
         "CVE",
         "CVE-2026-142709",
-        "critical"
-      ]
-    },
-    {
-      "id": "9cfc9f6d0e10ef12",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-19216: An improper neutralization of special elements used in an SQL command vulnerability in Cen…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216",
-      "published": "2026-12-03T07:17:29Z",
-      "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks i…",
-      "tags": [
-        "CVE",
-        "CVE-2026-19216",
-        "critical"
-      ]
-    },
-    {
-      "id": "4811b1ae57fa1ee0",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-18919: An improper neutralization of special elements used in an SQL command vulnerability in Cen…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18919",
-      "published": "2026-12-03T07:17:28Z",
-      "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks i…",
-      "tags": [
-        "CVE",
-        "CVE-2026-18919",
-        "critical"
-      ]
-    },
-    {
-      "id": "e68febb069d94eb5",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-19215: An improper neutralization of special elements used in an SQL command vulnerability in Cen…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215",
-      "published": "2026-12-03T07:17:28Z",
-      "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks i…",
-      "tags": [
-        "CVE",
-        "CVE-2026-19215",
-        "critical"
-      ]
-    },
-    {
-      "id": "fb3dbf2139fc0266",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-19214: An improper neutralization of special elements used in an SQL command vulnerability in Cen…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19214",
-      "published": "2026-12-03T07:17:28Z",
-      "summary": "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks i…",
-      "tags": [
-        "CVE",
-        "CVE-2026-19214",
-        "critical"
-      ]
-    },
-    {
-      "id": "8e2ff8154678efb6",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-141455: The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iC…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
-      "published": "2026-12-03T07:17:24Z",
-      "summary": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' parameter parameter. This is due to insuf…",
-      "tags": [
-        "CVE",
-        "CVE-2026-141455",
-        "critical"
-      ]
-    },
-    {
-      "id": "7741f647f7cc720a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-13660: A missing authorization vulnerability in Central Management System package in DSM before 3…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660",
-      "published": "2026-12-03T07:17:23Z",
-      "summary": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "tags": [
-        "CVE",
-        "CVE-2026-13660",
-        "critical"
-      ]
-    },
-    {
-      "id": "ebf24e6e61badbf4",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-125618: IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125618",
-      "published": "2026-12-03T04:18:08Z",
-      "summary": "IBM Aspera HTTP Gateway 1.4.1 through 2.3.5 could allow an unauthenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
-      "tags": [
-        "CVE",
-        "CVE-2026-125618",
-        "critical"
-      ]
-    },
-    {
-      "id": "36211bef6b58c72a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-119356: IBM Concert 1.0 through 3.0.1.1 could allow a remote attacker to bypass security restricti…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119356",
-      "published": "2026-12-03T03:18:40Z",
-      "summary": "IBM Concert 1.0 through 3.0.1.1 could allow a remote attacker to bypass security restrictions due to improper verification of token signatures.",
-      "tags": [
-        "CVE",
-        "CVE-2026-119356",
         "critical"
       ]
     },
@@ -2222,18 +2222,6 @@
       "tags": [
         "FR",
         "alert"
-      ]
-    },
-    {
-      "id": "65b33f6caf3eb2e0",
-      "source": "ncsc-uk",
-      "source_name": "NCSC UK",
-      "title": "The hidden risks of shadow AI",
-      "url": "https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-ai",
-      "published": "2026-09-07T12:00:00Z",
-      "summary": "Understanding why staff use unapproved AI tools is key to managing the security challenges they can create.",
-      "tags": [
-        "guidance"
       ]
     }
   ]
