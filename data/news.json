@@ -1,7 +1,130 @@
 {
   "schema": 1,
-  "generated": "2026-12-06T20:43:34Z",
+  "generated": "2026-12-07T08:36:47Z",
   "items": [
+    {
+      "id": "9f14b26e69cf482d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145861: A vulnerability was determined in Edimax BR-6288ACL 1.12. This issue affects some unknown…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145861",
+      "published": "2026-12-07T05:19:03Z",
+      "summary": "A vulnerability was determined in Edimax BR-6288ACL 1.12. This issue affects some unknown processing of the file /goform/formWlSiteSurvey5G. This manipulation of the argument ifname causes buffer overflow. The attack may be initiated remotely. The exploit has been publicly disclo…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145861",
+        "critical"
+      ]
+    },
+    {
+      "id": "12a2e02864e27c39",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145860: A vulnerability was found in Edimax BR-6288ACL 1.12. This vulnerability affects the functi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145860",
+      "published": "2026-12-07T05:19:02Z",
+      "summary": "A vulnerability was found in Edimax BR-6288ACL 1.12. This vulnerability affects the function formWlSiteSurvey of the file /goform/formWlSiteSurvey. The manipulation of the argument ifname results in buffer overflow. The attack can be launched remotely. The exploit has been made p…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145860",
+        "critical"
+      ]
+    },
+    {
+      "id": "d230f9fe04e17206",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145858: A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145858",
+      "published": "2026-12-07T04:17:15Z",
+      "summary": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and m…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145858",
+        "critical"
+      ]
+    },
+    {
+      "id": "9990694255f2b9b5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145771: A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the func…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771",
+      "published": "2026-12-07T01:17:31Z",
+      "summary": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145771",
+        "critical"
+      ]
+    },
+    {
+      "id": "9d8b4428b2ae9267",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145770: A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWl…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145770",
+      "published": "2026-12-07T01:17:31Z",
+      "summary": "A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. The manipulation of the argument repeaterSSID leads to command injection. The attack can be initiated remotely. T…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145770",
+        "critical"
+      ]
+    },
+    {
+      "id": "b37066676439bd9c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145769: A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
+      "published": "2026-12-07T01:17:31Z",
+      "summary": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145769",
+        "critical"
+      ]
+    },
+    {
+      "id": "b1e658699c86b680",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145768: A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown fu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145768",
+      "published": "2026-12-07T00:18:34Z",
+      "summary": "A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/formAutoFWupgrade. Performing a manipulation of the argument tftpsIP results in os command injection. It is possible to initiate the attack remotely. The exploit h…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145768",
+        "critical"
+      ]
+    },
+    {
+      "id": "30edbd27f17427c3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145767: A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAcc…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
+      "published": "2026-12-07T00:18:34Z",
+      "summary": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the pu…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145767",
+        "critical"
+      ]
+    },
+    {
+      "id": "dbaedacd105c9553",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+      "url": "https://isc.sans.edu/diary/rss/33578",
+      "published": "2026-12-06T21:21:01Z",
+      "tags": [
+        "research"
+      ]
+    },
     {
       "id": "724cdd3bcdb4f598",
       "source": "nvd-recent",
@@ -87,20 +210,6 @@
       ]
     },
     {
-      "id": "cdeee953d6d0581e",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145654: Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
-      "published": "2026-12-06T01:18:27Z",
-      "summary": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, acces…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145654",
-        "critical"
-      ]
-    },
-    {
       "id": "22c188635118f6ae",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -111,6 +220,20 @@
       "tags": [
         "CVE",
         "CVE-2026-145650",
+        "critical"
+      ]
+    },
+    {
+      "id": "cdeee953d6d0581e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145654: Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
+      "published": "2026-12-06T01:18:27Z",
+      "summary": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, acces…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145654",
         "critical"
       ]
     },
@@ -337,20 +460,6 @@
       ]
     },
     {
-      "id": "c593b0d7303dcbd7",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-133300: Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
-      "published": "2026-12-04T00:19:11Z",
-      "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-133300",
-        "critical"
-      ]
-    },
-    {
       "id": "08ed62cfe66d0e6f",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -403,76 +512,6 @@
       ]
     },
     {
-      "id": "c413713032c3c838",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-143935: A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlb…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143935",
-      "published": "2026-12-03T21:18:04Z",
-      "summary": "A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlbasic of the file /goform/formWlbasic of the component Web-based Configuration Interface. Such manipulation of the argument rootAPmac leads to os command injection. The attack may be launched…",
-      "tags": [
-        "CVE",
-        "CVE-2026-143935",
-        "critical"
-      ]
-    },
-    {
-      "id": "d8f8ddbca77e5101",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-18160: IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160",
-      "published": "2026-12-03T20:17:49Z",
-      "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical functions.",
-      "tags": [
-        "CVE",
-        "CVE-2026-18160",
-        "critical"
-      ]
-    },
-    {
-      "id": "378ac69c517b66bc",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-18155: IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155",
-      "published": "2026-12-03T20:17:48Z",
-      "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
-      "tags": [
-        "CVE",
-        "CVE-2026-18155",
-        "critical"
-      ]
-    },
-    {
-      "id": "d9221cee7e14757d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-143883: A flaw has been found in Edimax BR-6208AC 1.03. The impacted element is the function formA…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143883",
-      "published": "2026-12-03T20:17:45Z",
-      "summary": "A flaw has been found in Edimax BR-6208AC 1.03. The impacted element is the function formAccept of the file /goform/formAccept of the component Web-based Configuration Interface. This manipulation of the argument submit-url causes os command injection. The attack may be initiated…",
-      "tags": [
-        "CVE",
-        "CVE-2026-143883",
-        "critical"
-      ]
-    },
-    {
-      "id": "67f280e90a1986b8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-143966: Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability tha…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143966",
-      "published": "2026-12-03T14:19:13Z",
-      "summary": "Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated attackers to upload PHP files via the /nikvotia/v1/submit REST route. Attackers can send a PHP file as the 'audio' parameter with an audio Content-Type, bypassing di…",
-      "tags": [
-        "CVE",
-        "CVE-2026-143966",
-        "critical"
-      ]
-    },
-    {
       "id": "a488828ec0615f58",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -495,34 +534,6 @@
       "tags": [
         "CVE-2026-87887",
         "advisory"
-      ]
-    },
-    {
-      "id": "48478f60484fa862",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-60051: An unauthenticated remote attacker can use static login data for the devices MQTT service…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-60051",
-      "published": "2026-12-03T08:17:40Z",
-      "summary": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
-      "tags": [
-        "CVE",
-        "CVE-2026-60051",
-        "critical"
-      ]
-    },
-    {
-      "id": "be4282ecdfcfa31b",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-142709: A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142709",
-      "published": "2026-12-03T08:17:36Z",
-      "summary": "A vulnerability has been found in TRENDnet TEW-821DAP 1.12B01. The impacted element is an unknown function of the file /www/cgi/ssi of the component Configuration Backup Export. The manipulation of the argument encrypt_pass leads to os command injection. Remote exploitation of th…",
-      "tags": [
-        "CVE",
-        "CVE-2026-142709",
-        "critical"
       ]
     },
     {
@@ -1665,17 +1676,6 @@
       "summary": "New NCSC Cyber Adversary Simulation scheme will help critical organisations strengthen their resilience through rigorous, real-world testing by trusted providers.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "f802327bf7c7bbbc",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Microsoft Patch Tuesday November 2027 , (Tue, Nov 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33508",
-      "published": "2026-11-10T19:09:32Z",
-      "tags": [
-        "research"
       ]
     },
     {
