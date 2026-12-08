@@ -1,145 +1,561 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T02:19:49Z",
+  "generated": "2026-12-08T18:49:20Z",
   "items": [
     {
-      "id": "24349dc73ee0bfff",
+      "id": "795fb48a19da192a",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-146732: A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystem…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146732",
-      "published": "2026-12-08T02:18:51Z",
-      "summary": "A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystemCIFS of the file alphapd of the component CIFS Handler. This manipulation of the argument CifsServerFolder causes command injection. It is possible to initiate the attack remotely. The explo…",
+      "title": "CVE-2026-96240: Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96240",
+      "published": "2026-12-08T18:24:30Z",
+      "summary": "Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
       "tags": [
         "CVE",
-        "CVE-2026-146732",
+        "CVE-2026-96240",
         "critical"
       ]
     },
     {
-      "id": "07a407336b2089f9",
+      "id": "c92242d9d31c4f34",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-146731: A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the fun…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146731",
-      "published": "2026-12-08T02:18:51Z",
-      "summary": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remot…",
+      "title": "CVE-2026-45493: Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45493",
+      "published": "2026-12-08T18:24:21Z",
+      "summary": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network.",
       "tags": [
         "CVE",
-        "CVE-2026-146731",
+        "CVE-2026-45493",
         "critical"
       ]
     },
     {
-      "id": "6054819d296bf3d6",
+      "id": "9c3cb3660c89b759",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-146730: A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146730",
-      "published": "2026-12-08T02:18:43Z",
-      "summary": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely…",
+      "title": "CVE-2026-44816: Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an author…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44816",
+      "published": "2026-12-08T18:24:19Z",
+      "summary": "Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
       "tags": [
         "CVE",
-        "CVE-2026-146730",
+        "CVE-2026-44816",
         "critical"
       ]
     },
     {
-      "id": "e1143437eb96b4d5",
+      "id": "df3ca1cbbcd7167c",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-146729: A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729",
-      "published": "2026-12-08T02:18:42Z",
-      "summary": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely…",
+      "title": "CVE-2026-147579: AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows una…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579",
+      "published": "2026-12-08T18:24:18Z",
+      "summary": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected…",
       "tags": [
         "CVE",
-        "CVE-2026-146729",
+        "CVE-2026-147579",
         "critical"
       ]
     },
     {
-      "id": "cf40dc1acd3c3dc3",
+      "id": "ae0af2bf297929fe",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-146462: The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462",
-      "published": "2026-12-08T02:18:42Z",
-      "summary": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
+      "title": "CVE-2026-145700: Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700",
+      "published": "2026-12-08T18:24:04Z",
+      "summary": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
       "tags": [
         "CVE",
-        "CVE-2026-146462",
+        "CVE-2026-145700",
         "critical"
       ]
     },
     {
-      "id": "b5f3706e1511d6b7",
+      "id": "6d31863803cfa2d2",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-120172: SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage log…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
-      "published": "2026-12-08T02:18:38Z",
-      "summary": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to…",
+      "title": "CVE-2026-144371: Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges ov…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144371",
+      "published": "2026-12-08T18:23:37Z",
+      "summary": "Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.",
       "tags": [
         "CVE",
-        "CVE-2026-120172",
+        "CVE-2026-144371",
         "critical"
       ]
     },
     {
-      "id": "2d062b9286d45de5",
+      "id": "013a53e33888cd06",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-120171: A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended ex…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
-      "published": "2026-12-08T02:18:38Z",
-      "summary": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially res…",
+      "title": "CVE-2026-142748: Improper control of generation of code ('code injection') in .NET Framework allows an unau…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "published": "2026-12-08T18:23:30Z",
+      "summary": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
       "tags": [
         "CVE",
-        "CVE-2026-120171",
+        "CVE-2026-142748",
         "critical"
       ]
     },
     {
-      "id": "4629091e449d4771",
+      "id": "aec78a3b782aab86",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-120166: The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
-      "published": "2026-12-08T02:18:37Z",
-      "summary": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary Ja…",
+      "title": "CVE-2026-141666: Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141666",
+      "published": "2026-12-08T18:23:17Z",
+      "summary": "Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network.",
       "tags": [
         "CVE",
-        "CVE-2026-120166",
+        "CVE-2026-141666",
         "critical"
       ]
     },
     {
-      "id": "ff8a7f8cf2b1668c",
+      "id": "8fdd47455df7277d",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-120161: A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing libra…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161",
-      "published": "2026-12-08T02:18:36Z",
-      "summary": "A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing library also exists in SAP Web Dispatcher. With a specific undocumented configuration, under specific conditions, an unauthenticated attacker could exploit a crafted network request containing a…",
+      "title": "CVE-2026-141373: A flaw was found in Red Hat OpenShift's Operator Lifecycle Manager. The k8s.io/client-go m…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141373",
+      "published": "2026-12-08T18:23:11Z",
+      "summary": "A flaw was found in Red Hat OpenShift's Operator Lifecycle Manager. The k8s.io/client-go metadata client used by the OLM catalog-operator does not validate that referenced resource names are valid path segments before constructing API requests. An authenticated user who can creat…",
       "tags": [
         "CVE",
-        "CVE-2026-120161",
+        "CVE-2026-141373",
         "critical"
       ]
     },
     {
-      "id": "04f3e5a0efcb5aff",
+      "id": "8d8c32ce82e9b646",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-146728: A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the f…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728",
-      "published": "2026-12-08T01:17:34Z",
-      "summary": "A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the component alphapd. Performing a manipulation of the argument BonjourName results in os command injection. Remote exploitation of the attack is possible. The e…",
+      "title": "CVE-2026-136562: Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136562",
+      "published": "2026-12-08T18:22:37Z",
+      "summary": "Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
       "tags": [
         "CVE",
-        "CVE-2026-146728",
+        "CVE-2026-136562",
         "critical"
+      ]
+    },
+    {
+      "id": "9dd54fe79c4cf305",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-136561: Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136561",
+      "published": "2026-12-08T18:22:37Z",
+      "summary": "Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-136561",
+        "critical"
+      ]
+    },
+    {
+      "id": "f14858c3bc427adc",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-136558: Incorrect authorization in Microsoft Azure Kubernetes Service allows an authorized attacke…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136558",
+      "published": "2026-12-08T18:22:37Z",
+      "summary": "Incorrect authorization in Microsoft Azure Kubernetes Service allows an authorized attacker to elevate privileges over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-136558",
+        "critical"
+      ]
+    },
+    {
+      "id": "ed22ea61b5121efa",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-135353: Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135353",
+      "published": "2026-12-08T18:22:35Z",
+      "summary": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-135353",
+        "critical"
+      ]
+    },
+    {
+      "id": "c1c33f651d4e62f4",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-135352: Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a ne…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135352",
+      "published": "2026-12-08T18:22:35Z",
+      "summary": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-135352",
+        "critical"
+      ]
+    },
+    {
+      "id": "f24351ef37ab4312",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-135332: Heap-based buffer overflow in Microsoft Defender allows an unauthorized attacker to execut…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135332",
+      "published": "2026-12-08T18:22:32Z",
+      "summary": "Heap-based buffer overflow in Microsoft Defender allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-135332",
+        "critical"
+      ]
+    },
+    {
+      "id": "7fa69abe6bf2d197",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-132575: Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute cod…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132575",
+      "published": "2026-12-08T18:22:04Z",
+      "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-132575",
+        "critical"
+      ]
+    },
+    {
+      "id": "174cfc9f53d138c5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-132573: Improper neutralization of input during web page generation ('cross-site scripting') in Mi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573",
+      "published": "2026-12-08T18:22:04Z",
+      "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-132573",
+        "critical"
+      ]
+    },
+    {
+      "id": "0f3f56355bb3628e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-132566: Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code ov…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132566",
+      "published": "2026-12-08T18:22:03Z",
+      "summary": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-132566",
+        "critical"
+      ]
+    },
+    {
+      "id": "cbb62309fd284e08",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-131664: Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131664",
+      "published": "2026-12-08T18:21:59Z",
+      "summary": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-131664",
+        "critical"
+      ]
+    },
+    {
+      "id": "0e5ba7593b36c056",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-130196: Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized at…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130196",
+      "published": "2026-12-08T18:21:40Z",
+      "summary": "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-130196",
+        "critical"
+      ]
+    },
+    {
+      "id": "4b64e5f8546d55e4",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-130134: Incorrect type conversion or cast in Microsoft Office Visio allows an unauthorized attacke…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130134",
+      "published": "2026-12-08T18:21:22Z",
+      "summary": "Incorrect type conversion or cast in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-130134",
+        "critical"
+      ]
+    },
+    {
+      "id": "1da6baa4535f01ef",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-130098: Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code o…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130098",
+      "published": "2026-12-08T18:21:16Z",
+      "summary": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-130098",
+        "critical"
+      ]
+    },
+    {
+      "id": "c8fdbf451eb7aefa",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-130095: Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code o…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095",
+      "published": "2026-12-08T18:21:15Z",
+      "summary": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-130095",
+        "critical"
+      ]
+    },
+    {
+      "id": "4bb21cc84354e74e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-128173: Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173",
+      "published": "2026-12-08T18:20:59Z",
+      "summary": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-128173",
+        "critical"
+      ]
+    },
+    {
+      "id": "4c5bd83b52793c51",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-125570: Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to exec…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125570",
+      "published": "2026-12-08T18:20:35Z",
+      "summary": "Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-125570",
+        "critical"
+      ]
+    },
+    {
+      "id": "94432d4381b6eeff",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-122851: Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851",
+      "published": "2026-12-08T18:19:45Z",
+      "summary": "Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-122851",
+        "critical"
+      ]
+    },
+    {
+      "id": "72e014c94af4bca8",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-118158: Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute cod…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
+      "published": "2026-12-08T18:18:48Z",
+      "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-118158",
+        "critical"
+      ]
+    },
+    {
+      "id": "0c3848aab248fa1e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-109470: Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109470",
+      "published": "2026-12-08T18:18:39Z",
+      "summary": "Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-109470",
+        "critical"
+      ]
+    },
+    {
+      "id": "b30694894a1994b6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-76636: Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636",
+      "published": "2026-12-08T17:17:42Z",
+      "summary": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action b…",
+      "tags": [
+        "CVE",
+        "CVE-2026-76636",
+        "critical"
+      ]
+    },
+    {
+      "id": "691b52f5a99591ab",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-147374: tgt through 1.0.99 contains a heap buffer overflow in iscsi_rx_handler()/do_recv() in usr/…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147374",
+      "published": "2026-12-08T15:18:02Z",
+      "summary": "tgt through 1.0.99 contains a heap buffer overflow in iscsi_rx_handler()/do_recv() in usr/iscsi/iscsid.c that allows logged-in initiators to overwrite heap memory. Attackers can send Logout, Task Management, or zero-length SCSI Command PDUs with oversized data segments to crash t…",
+      "tags": [
+        "CVE",
+        "CVE-2026-147374",
+        "critical"
+      ]
+    },
+    {
+      "id": "18015ed04b3dbb6c",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "CEFALY Connected",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Eq…",
+      "tags": [
+        "CVE-2026-3414",
+        "advisory",
+        "ics"
+      ]
+    },
+    {
+      "id": "189cd55c10433b33",
+      "source": "ncsc-uk",
+      "source_name": "NCSC UK",
+      "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+      "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "Learn how SIM swap fraud works, the warning signs to watch for, and why using passkeys can help protect you",
+      "tags": [
+        "guidance"
+      ]
+    },
+    {
+      "id": "30859d0c96536c9a",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "Siemens Industrial Edge",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or n…",
+      "tags": [
+        "CVE-2026-113425",
+        "CVE-2026-121810",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634",
+        "advisory"
+      ]
+    },
+    {
+      "id": "40db6e542283c422",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditio…",
+      "tags": [
+        "CVE-2026-114938",
+        "advisory",
+        "ics"
+      ]
+    },
+    {
+      "id": "5ea1c4d2f6bbe9c0",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across diff…",
+      "tags": [
+        "advisory",
+        "ics"
+      ]
+    },
+    {
+      "id": "6d64b457e445c883",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "CISA Malcolm",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.1…",
+      "tags": [
+        "advisory",
+        "ics"
+      ]
+    },
+    {
+      "id": "7ad813bd0e4038e0",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "Hitachi Energy RTU500 series CMU",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Ac…",
+      "tags": [
+        "advisory",
+        "ics"
+      ]
+    },
+    {
+      "id": "98768d50f2230d74",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is…",
+      "tags": [
+        "CVE-2026-114938",
+        "advisory",
+        "ics"
+      ]
+    },
+    {
+      "id": "a7b11cc482d5eed3",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "Siemens Mendix Runtime",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several af…",
+      "tags": [
+        "advisory",
+        "ics"
+      ]
+    },
+    {
+      "id": "f54fdd5b22ab5b46",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "Siemens Mendix OIDC Provider",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "published": "2026-12-08T12:00:00Z",
+      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemen…",
+      "tags": [
+        "advisory",
+        "ics"
       ]
     },
     {
@@ -165,34 +581,6 @@
       ]
     },
     {
-      "id": "a5392c26da5afdf5",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145893: A vulnerability was detected in D-Link DCS-6501LH 3.03.02. This vulnerability affects the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145893",
-      "published": "2026-12-07T15:22:42Z",
-      "summary": "A vulnerability was detected in D-Link DCS-6501LH 3.03.02. This vulnerability affects the function ExecuteOneAccept of the file aoni_ipc of the component mydlink StreamProxy. Performing a manipulation of the argument Content-Length results in stack-based buffer overflow. Remote e…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145893",
-        "critical"
-      ]
-    },
-    {
-      "id": "8466b7ce00f9b44c",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145892: A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145892",
-      "published": "2026-12-07T15:22:41Z",
-      "summary": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The e…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145892",
-        "critical"
-      ]
-    },
-    {
       "id": "0e3642a4ec95bde4",
       "source": "cisa-advisories",
       "source_name": "CISA Cybersecurity Advisories",
@@ -203,146 +591,6 @@
       "tags": [
         "CVE-2026-145693",
         "advisory"
-      ]
-    },
-    {
-      "id": "2a03607778f6d1bc",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145883: A security vulnerability has been detected in Tenda AC8 02.03.01.90_multi. This issue affe…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145883",
-      "published": "2026-12-07T11:17:34Z",
-      "summary": "A security vulnerability has been detected in Tenda AC8 02.03.01.90_multi. This issue affects some unknown processing of the file /goform/setWifi. The manipulation of the argument wifiPwd leads to stack-based buffer overflow. Remote exploitation of the attack is possible. The exp…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145883",
-        "critical"
-      ]
-    },
-    {
-      "id": "ca165647c6644c14",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144940: A vulnerability was determined in Tenda AC5 03.03.14.11_multi_TDE01. Affected by this issu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144940",
-      "published": "2026-12-07T10:17:24Z",
-      "summary": "A vulnerability was determined in Tenda AC5 03.03.14.11_multi_TDE01. Affected by this issue is the function app_set_ucloud_info_sn of the component Cloud Info Setter. Executing a manipulation of the argument sn can lead to stack-based buffer overflow. The attack may be performed…",
-      "tags": [
-        "CVE",
-        "CVE-2026-144940",
-        "critical"
-      ]
-    },
-    {
-      "id": "9f14b26e69cf482d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145861: A vulnerability was determined in Edimax BR-6288ACL 1.12. This issue affects some unknown…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145861",
-      "published": "2026-12-07T05:19:03Z",
-      "summary": "A vulnerability was determined in Edimax BR-6288ACL 1.12. This issue affects some unknown processing of the file /goform/formWlSiteSurvey5G. This manipulation of the argument ifname causes buffer overflow. The attack may be initiated remotely. The exploit has been publicly disclo…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145861",
-        "critical"
-      ]
-    },
-    {
-      "id": "12a2e02864e27c39",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145860: A vulnerability was found in Edimax BR-6288ACL 1.12. This vulnerability affects the functi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145860",
-      "published": "2026-12-07T05:19:02Z",
-      "summary": "A vulnerability was found in Edimax BR-6288ACL 1.12. This vulnerability affects the function formWlSiteSurvey of the file /goform/formWlSiteSurvey. The manipulation of the argument ifname results in buffer overflow. The attack can be launched remotely. The exploit has been made p…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145860",
-        "critical"
-      ]
-    },
-    {
-      "id": "d230f9fe04e17206",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145858: A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145858",
-      "published": "2026-12-07T04:17:15Z",
-      "summary": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and m…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145858",
-        "critical"
-      ]
-    },
-    {
-      "id": "9990694255f2b9b5",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145771: A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the func…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771",
-      "published": "2026-12-07T01:17:31Z",
-      "summary": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attack can be launched remotely. The exploit…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145771",
-        "critical"
-      ]
-    },
-    {
-      "id": "9d8b4428b2ae9267",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145770: A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWl…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145770",
-      "published": "2026-12-07T01:17:31Z",
-      "summary": "A vulnerability was identified in Edimax BR-6288ACL 1.12. This affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. The manipulation of the argument repeaterSSID leads to command injection. The attack can be initiated remotely. T…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145770",
-        "critical"
-      ]
-    },
-    {
-      "id": "b37066676439bd9c",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145769: A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
-      "published": "2026-12-07T01:17:31Z",
-      "summary": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is possible to launch the attack remotely. The…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145769",
-        "critical"
-      ]
-    },
-    {
-      "id": "30edbd27f17427c3",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145767: A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAcc…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
-      "published": "2026-12-07T00:18:34Z",
-      "summary": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the pu…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145767",
-        "critical"
-      ]
-    },
-    {
-      "id": "b1e658699c86b680",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145768: A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown fu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145768",
-      "published": "2026-12-07T00:18:34Z",
-      "summary": "A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/formAutoFWupgrade. Performing a manipulation of the argument tftpsIP results in os command injection. It is possible to initiate the attack remotely. The exploit h…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145768",
-        "critical"
       ]
     },
     {
@@ -381,118 +629,6 @@
       "published": "2026-12-06T21:21:01Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "724cdd3bcdb4f598",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145831: Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new t…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145831",
-      "published": "2026-12-06T19:17:01Z",
-      "summary": "Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that allows unauthenticated attackers to overwrite and delete files by supplying crafted multipart filenames. Attackers can send a POST /upload request with ../ sequences in the filename and…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145831",
-        "critical"
-      ]
-    },
-    {
-      "id": "2eeee726b5f69417",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145825: Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145825",
-      "published": "2026-12-06T19:16:59Z",
-      "summary": "Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows unauthenticated attackers to gain administrative access when ROOT_PASSWORD is unset. Attackers can log in as root via POST /api/usermgmt/login on the management API using the known password…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145825",
-        "critical"
-      ]
-    },
-    {
-      "id": "4668b4b230dd7cf5",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145811: Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC serv…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145811",
-      "published": "2026-12-06T19:16:57Z",
-      "summary": "Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of mycodo_daemon.py, which listens on all interfaces on TCP port 9080. Unauthenticated remote attackers can connect with a Pyro5 proxy and call exposed methods like output_on, pid_set, an…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145811",
-        "critical"
-      ]
-    },
-    {
-      "id": "2aa876e61a70eb07",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145810: NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thr…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145810",
-      "published": "2026-12-06T19:16:56Z",
-      "summary": "NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thrift MetaService that allows unauthenticated attackers to invoke user and role management RPCs. Attackers with network access to the metad port can list unsalted MD5 password hashes, create a…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145810",
-        "critical"
-      ]
-    },
-    {
-      "id": "63f83a8453390fb6",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145672: BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
-      "published": "2026-12-06T01:18:30Z",
-      "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes con…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145672",
-        "critical"
-      ]
-    },
-    {
-      "id": "4e30afbbcf5aff9f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145659: ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659",
-      "published": "2026-12-06T01:18:28Z",
-      "summary": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecti…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145659",
-        "critical"
-      ]
-    },
-    {
-      "id": "22c188635118f6ae",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145650: pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malici…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650",
-      "published": "2026-12-06T01:18:27Z",
-      "summary": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the un…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145650",
-        "critical"
-      ]
-    },
-    {
-      "id": "cdeee953d6d0581e",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145654: Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
-      "published": "2026-12-06T01:18:27Z",
-      "summary": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, acces…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145654",
-        "critical"
       ]
     },
     {
@@ -1253,20 +1389,6 @@
       ]
     },
     {
-      "id": "b22eec5809ce5c9c",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "published": "2026-11-20T12:00:00Z",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2025-42884 SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability CVE-2026-76466 Cisco Expressway Seri…",
-      "tags": [
-        "CVE-2025-42884",
-        "CVE-2026-76466",
-        "advisory"
-      ]
-    },
-    {
       "id": "6dc2b2f40f0a5cce",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -1319,47 +1441,6 @@
       ]
     },
     {
-      "id": "31c4bb63cffd59f4",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Elecbrakes EB2, VM1, ELBC2000",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-      "published": "2026-11-19T12:00:00Z",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features. The following versions of E…",
-      "tags": [
-        "advisory",
-        "ics"
-      ]
-    },
-    {
-      "id": "ad267eaa2b115482",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Autonomy Logic OpenPLC Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-      "published": "2026-11-19T12:00:00Z",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy…",
-      "tags": [
-        "CVE-2026-126088",
-        "advisory",
-        "ics"
-      ]
-    },
-    {
-      "id": "bf2611689a6fa7cb",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "libumqtt",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
-      "published": "2026-11-19T12:00:00Z",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. The following versions of libumqtt are affected: libumqtt <=1.1.1 (CVE-2026-125132) CVSS Vendor Equipment v3 8…",
-      "tags": [
-        "CVE-2026-125132",
-        "advisory",
-        "ics"
-      ]
-    },
-    {
       "id": "316b1322e9256e8e",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -1379,20 +1460,6 @@
       "published": "2026-11-18T19:54:50Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "2bf6e3b53184cd10",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "published": "2026-11-18T12:00:00Z",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2024-10441 Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability CVE-2026-40217 BerriAI LiteLLM Unprotec…",
-      "tags": [
-        "CVE-2024-10441",
-        "CVE-2026-40217",
-        "advisory"
       ]
     },
     {
@@ -1478,54 +1545,15 @@
       ]
     },
     {
-      "id": "1e3a8a0a7e3cd062",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens SIMATIC WinCC",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
+      "id": "3b573666de1648f8",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens Industrial Automation Software Products",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
       "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitig…",
+      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that…",
       "tags": [
-        "advisory",
-        "ics"
-      ]
-    },
-    {
-      "id": "2b90ef71fb088037",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Critical Java Vulnerability Requires Immediate Patching",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938 . This critical memory-corruption vulnerability, known as “Java4Shell,” affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), whi…",
-      "tags": [
-        "CVE-2026-114938",
-        "advisory"
-      ]
-    },
-    {
-      "id": "37902359fb183e15",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability This type of vulnerability is a frequent attack vector…",
-      "tags": [
-        "CVE-2026-115731",
-        "advisory"
-      ]
-    },
-    {
-      "id": "3989b95c68b62c6d",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens Simcenter Femap",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Sim…",
-      "tags": [
-        "advisory",
+        "CVE-2026-111497",
         "ics"
       ]
     },
@@ -1542,6 +1570,55 @@
       ]
     },
     {
+      "id": "5b5cf4f017dbab0e",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens SIMATIC",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08",
+      "published": "2026-11-17T12:00:00Z",
+      "summary": "View CSAF Summary The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommen…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
+      "id": "639fac0f8727e01a",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
+      "published": "2026-11-17T12:00:00Z",
+      "summary": "View CSAF Summary .NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client L…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
+      "id": "91475641f52fb30d",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens Industrial Software Products",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
+      "published": "2026-11-17T12:00:00Z",
+      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that…",
+      "tags": [
+        "CVE-2026-111497",
+        "ics"
+      ]
+    },
+    {
+      "id": "986d782997068f3c",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Dorsett Controls InfoScan",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
+      "published": "2026-11-17T12:00:00Z",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications. The following versio…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
       "id": "a6652e59ebd5f8cc",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -1551,6 +1628,42 @@
       "summary": "Monitoring alone cannot detect every threat. Proactive threat hunting can expose gaps in defences and help organisations learn from others facing common threats.",
       "tags": [
         "guidance"
+      ]
+    },
+    {
+      "id": "b408794a3196e1df",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens RUGGEDCOM APE1808",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
+      "published": "2026-11-17T12:00:00Z",
+      "summary": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contac…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
+      "id": "f61efca8f592b87c",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens Mendix Studio Pro",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
+      "published": "2026-11-17T12:00:00Z",
+      "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data ac…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
+      "id": "fae4ec42780a6b53",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens meta-iot2050",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
+      "published": "2026-11-17T12:00:00Z",
+      "summary": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Sie…",
+      "tags": [
+        "ics"
       ]
     },
     {
@@ -1818,70 +1931,6 @@
       ]
     },
     {
-      "id": "550e95ef6ab5f80b",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Hitachi Energy TRO600 series products",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-302-02",
-      "published": "2026-10-29T12:00:00Z",
-      "summary": "View CSAF Summary Hitachi Energy is aware of multiple vulnerabilities that affect the TRO600 series product versions listed in this document. These vulnerabilities can be exploited for remote code execution (RCE) to carry out further attacks and disclosure of sensitive informatio…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "c0138fec61383be4",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens Mendix SAML Module",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-302-01",
-      "published": "2026-10-29T12:00:00Z",
-      "summary": "View CSAF Summary Mendix SAML module contains an authentication bypass vulnerability that could allow an unauthenticated remote attacker to gain unauthorized access by replaying a valid SAML assertion in IdP-initiated authentication flows. Siemens has released new versions for th…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "d3ed0a84a8f24477",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Hitachi Energy CoreTec Product",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-302-03",
-      "published": "2026-10-29T12:00:00Z",
-      "summary": "View CSAF Summary Hitachi Energy is aware of OS command injection and Dirty Frag vulnerabilities that affect CoreTec product versions listed in this document. Successful exploitation of these vulnerabilities could result in impact on confidentiality, integrity and availability of…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "b933b8867a0cffd5",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "EPICS Base",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-300-01",
-      "published": "2026-10-27T12:00:00Z",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition, corrupt memory, disclose sensitive information, or potentially execute arbitrary code. The following versions of EPICS Base are affected: EPICS Base…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "c67cf62fcc6ed47b",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Mitsubishi Electric and Mitsubishi Electric Iconics Digital Solutions GENESIS, GENESIS64, ICONICS Suite, Hyper Historian, AnalytiX, MobileHMI, IoTWorX, MC Works64, GENESIS32 and BizViz",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-300-02",
-      "published": "2026-10-27T12:00:00Z",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code (CVE-2023-4863), bypass authentication (CVE-2026-16436 and CVE-2026-16437), or perform arbitrary operations (CVE-2026-16438), resulting in information disclosure…",
-      "tags": [
-        "CVE-2023-4863",
-        "CVE-2026-16436",
-        "CVE-2026-16437",
-        "CVE-2026-16438",
-        "ics"
-      ]
-    },
-    {
       "id": "dc5c27b683bcf6ff",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -1891,42 +1940,6 @@
       "summary": "How industry, the NCSC and the FCA worked together to help organisations share information while protecting market integrity",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "04c08a3131a86ce1",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens WinCC",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-13",
-      "published": "2026-10-22T12:00:00Z",
-      "summary": "View CSAF Summary Multiple SIMATIC WinCC versions are affected by a database privilege escalation vulnerability that could allow an authenticated user with access to the database to execute commands on the underlying host system. Siemens has released new versions for several affe…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "284eb83ac7e25543",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens RUGGEDCOM APE1808 Devices",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-18",
-      "published": "2026-10-22T12:00:00Z",
-      "summary": "View CSAF Summary Nozomi Networks has published information on vulnerabilities in Nozomi Guardian/CMC. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Siemens recommends to contact customer support to receive patch and update informa…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "503138c62becba11",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens Industrial Edge Devices",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-17",
-      "published": "2026-10-22T12:00:00Z",
-      "summary": "View CSAF Summary Siemens Industrial Edge Devices contain multiple path traversal vulnerabilities that could facilitate an authenticated remote attacker to access sensitive internal information. Siemens has released new versions for several affected products and recommends to upd…",
-      "tags": [
-        "ics"
       ]
     },
     {
