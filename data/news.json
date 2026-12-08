@@ -1,7 +1,238 @@
 {
   "schema": 1,
-  "generated": "2026-12-07T08:36:47Z",
+  "generated": "2026-12-08T02:19:49Z",
   "items": [
+    {
+      "id": "24349dc73ee0bfff",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-146732: A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystem…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146732",
+      "published": "2026-12-08T02:18:51Z",
+      "summary": "A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystemCIFS of the file alphapd of the component CIFS Handler. This manipulation of the argument CifsServerFolder causes command injection. It is possible to initiate the attack remotely. The explo…",
+      "tags": [
+        "CVE",
+        "CVE-2026-146732",
+        "critical"
+      ]
+    },
+    {
+      "id": "07a407336b2089f9",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-146731: A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the fun…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146731",
+      "published": "2026-12-08T02:18:51Z",
+      "summary": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remot…",
+      "tags": [
+        "CVE",
+        "CVE-2026-146731",
+        "critical"
+      ]
+    },
+    {
+      "id": "6054819d296bf3d6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-146730: A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146730",
+      "published": "2026-12-08T02:18:43Z",
+      "summary": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely…",
+      "tags": [
+        "CVE",
+        "CVE-2026-146730",
+        "critical"
+      ]
+    },
+    {
+      "id": "e1143437eb96b4d5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-146729: A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146729",
+      "published": "2026-12-08T02:18:42Z",
+      "summary": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely…",
+      "tags": [
+        "CVE",
+        "CVE-2026-146729",
+        "critical"
+      ]
+    },
+    {
+      "id": "cf40dc1acd3c3dc3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-146462: The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146462",
+      "published": "2026-12-08T02:18:42Z",
+      "summary": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
+      "tags": [
+        "CVE",
+        "CVE-2026-146462",
+        "critical"
+      ]
+    },
+    {
+      "id": "b5f3706e1511d6b7",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-120172: SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage log…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
+      "published": "2026-12-08T02:18:38Z",
+      "summary": "SAP HANA allows an unauthenticated attacker with access to the SQL port(s) to leverage logical errors in memory management to cause a memory corruption. An unauthenticated attacker could exploit a crafted network request, resulting in an indexserver crash and could disclose up to…",
+      "tags": [
+        "CVE",
+        "CVE-2026-120172",
+        "critical"
+      ]
+    },
+    {
+      "id": "2d062b9286d45de5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-120171: A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended ex…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
+      "published": "2026-12-08T02:18:38Z",
+      "summary": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially res…",
+      "tags": [
+        "CVE",
+        "CVE-2026-120171",
+        "critical"
+      ]
+    },
+    {
+      "id": "4629091e449d4771",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-120166: The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120166",
+      "published": "2026-12-08T02:18:37Z",
+      "summary": "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary Ja…",
+      "tags": [
+        "CVE",
+        "CVE-2026-120166",
+        "critical"
+      ]
+    },
+    {
+      "id": "ff8a7f8cf2b1668c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-120161: A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing libra…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120161",
+      "published": "2026-12-08T02:18:36Z",
+      "summary": "A memory corruption vulnerability in the Extended Passport Protocol (EPP) processing library also exists in SAP Web Dispatcher. With a specific undocumented configuration, under specific conditions, an unauthenticated attacker could exploit a crafted network request containing a…",
+      "tags": [
+        "CVE",
+        "CVE-2026-120161",
+        "critical"
+      ]
+    },
+    {
+      "id": "04f3e5a0efcb5aff",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-146728: A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the f…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146728",
+      "published": "2026-12-08T01:17:34Z",
+      "summary": "A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the component alphapd. Performing a manipulation of the argument BonjourName results in os command injection. Remote exploitation of the attack is possible. The e…",
+      "tags": [
+        "CVE",
+        "CVE-2026-146728",
+        "critical"
+      ]
+    },
+    {
+      "id": "b822830290cda4ce",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33584",
+      "published": "2026-12-07T21:49:52Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "5f020e52b9dbd762",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33582",
+      "published": "2026-12-07T20:05:35Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "a5392c26da5afdf5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145893: A vulnerability was detected in D-Link DCS-6501LH 3.03.02. This vulnerability affects the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145893",
+      "published": "2026-12-07T15:22:42Z",
+      "summary": "A vulnerability was detected in D-Link DCS-6501LH 3.03.02. This vulnerability affects the function ExecuteOneAccept of the file aoni_ipc of the component mydlink StreamProxy. Performing a manipulation of the argument Content-Length results in stack-based buffer overflow. Remote e…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145893",
+        "critical"
+      ]
+    },
+    {
+      "id": "8466b7ce00f9b44c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145892: A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145892",
+      "published": "2026-12-07T15:22:41Z",
+      "summary": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The e…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145892",
+        "critical"
+      ]
+    },
+    {
+      "id": "0e3642a4ec95bde4",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "published": "2026-12-07T12:00:00Z",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This ty…",
+      "tags": [
+        "CVE-2026-145693",
+        "advisory"
+      ]
+    },
+    {
+      "id": "2a03607778f6d1bc",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145883: A security vulnerability has been detected in Tenda AC8 02.03.01.90_multi. This issue affe…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145883",
+      "published": "2026-12-07T11:17:34Z",
+      "summary": "A security vulnerability has been detected in Tenda AC8 02.03.01.90_multi. This issue affects some unknown processing of the file /goform/setWifi. The manipulation of the argument wifiPwd leads to stack-based buffer overflow. Remote exploitation of the attack is possible. The exp…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145883",
+        "critical"
+      ]
+    },
+    {
+      "id": "ca165647c6644c14",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144940: A vulnerability was determined in Tenda AC5 03.03.14.11_multi_TDE01. Affected by this issu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144940",
+      "published": "2026-12-07T10:17:24Z",
+      "summary": "A vulnerability was determined in Tenda AC5 03.03.14.11_multi_TDE01. Affected by this issue is the function app_set_ucloud_info_sn of the component Cloud Info Setter. Executing a manipulation of the argument sn can lead to stack-based buffer overflow. The attack may be performed…",
+      "tags": [
+        "CVE",
+        "CVE-2026-144940",
+        "critical"
+      ]
+    },
     {
       "id": "9f14b26e69cf482d",
       "source": "nvd-recent",
@@ -87,6 +318,20 @@
       ]
     },
     {
+      "id": "30edbd27f17427c3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-145767: A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAcc…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
+      "published": "2026-12-07T00:18:34Z",
+      "summary": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the pu…",
+      "tags": [
+        "CVE",
+        "CVE-2026-145767",
+        "critical"
+      ]
+    },
+    {
       "id": "b1e658699c86b680",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -101,17 +346,30 @@
       ]
     },
     {
-      "id": "30edbd27f17427c3",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145767: A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAcc…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
-      "published": "2026-12-07T00:18:34Z",
-      "summary": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote. The exploit has been disclosed to the pu…",
+      "id": "6f43a8dc7afefce6",
+      "source": "cert-fr-alerte",
+      "source_name": "CERT-FR Alertes",
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "published": "2026-12-07T00:00:00Z",
+      "summary": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement…",
       "tags": [
-        "CVE",
-        "CVE-2026-145767",
-        "critical"
+        "CVE-2026-145693",
+        "FR",
+        "alert"
+      ]
+    },
+    {
+      "id": "84c6f535bef265a1",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-145693 — Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "published": "2026-12-07T00:00:00Z",
+      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the…",
+      "tags": [
+        "KEV",
+        "CVE-2026-145693"
       ]
     },
     {
@@ -238,146 +496,6 @@
       ]
     },
     {
-      "id": "557b2647178fa344",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144994: A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected b…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994",
-      "published": "2026-12-05T18:17:13Z",
-      "summary": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possi…",
-      "tags": [
-        "CVE",
-        "CVE-2026-144994",
-        "critical"
-      ]
-    },
-    {
-      "id": "88de44e0b957884d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144993: A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by thi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993",
-      "published": "2026-12-05T17:17:25Z",
-      "summary": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os comm…",
-      "tags": [
-        "CVE",
-        "CVE-2026-144993",
-        "critical"
-      ]
-    },
-    {
-      "id": "cdca2d5ab34adc65",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144991: A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991",
-      "published": "2026-12-05T17:17:25Z",
-      "summary": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remote…",
-      "tags": [
-        "CVE",
-        "CVE-2026-144991",
-        "critical"
-      ]
-    },
-    {
-      "id": "25d8bb87e2186061",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144990: A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the fun…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990",
-      "published": "2026-12-05T16:18:28Z",
-      "summary": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit h…",
-      "tags": [
-        "CVE",
-        "CVE-2026-144990",
-        "critical"
-      ]
-    },
-    {
-      "id": "8eafe56b266c0d59",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144988: A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects th…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988",
-      "published": "2026-12-05T16:18:27Z",
-      "summary": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has be…",
-      "tags": [
-        "CVE",
-        "CVE-2026-144988",
-        "critical"
-      ]
-    },
-    {
-      "id": "c53ed20206fdf5db",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144937: A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937",
-      "published": "2026-12-05T15:17:33Z",
-      "summary": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
-      "tags": [
-        "CVE",
-        "CVE-2026-144937",
-        "critical"
-      ]
-    },
-    {
-      "id": "242aecbb996416a2",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-142685: The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Admin…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685",
-      "published": "2026-12-05T10:17:34Z",
-      "summary": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the att…",
-      "tags": [
-        "CVE",
-        "CVE-2026-142685",
-        "critical"
-      ]
-    },
-    {
-      "id": "405e48b2ac269e2f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-142640: The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640",
-      "published": "2026-12-05T10:17:34Z",
-      "summary": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[fi…",
-      "tags": [
-        "CVE",
-        "CVE-2026-142640",
-        "critical"
-      ]
-    },
-    {
-      "id": "f0078698d79bf0df",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144884: A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the func…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144884",
-      "published": "2026-12-04T21:17:56Z",
-      "summary": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit…",
-      "tags": [
-        "CVE",
-        "CVE-2026-144884",
-        "critical"
-      ]
-    },
-    {
-      "id": "37e37b18fe4d8c6d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144337: osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-s…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144337",
-      "published": "2026-12-04T18:17:29Z",
-      "summary": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a double-encoded HTML payload in a To or C…",
-      "tags": [
-        "CVE",
-        "CVE-2026-144337",
-        "critical"
-      ]
-    },
-    {
       "id": "d896f99dd4cbb0db",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -387,62 +505,6 @@
       "tags": [
         "CVE-2026-114938",
         "research"
-      ]
-    },
-    {
-      "id": "c723622a9f060c8a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145055: PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055",
-      "published": "2026-12-04T17:19:35Z",
-      "summary": "PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot, praisonai-browser, praisonai-code, praisonai-deploy, praisonai-mcp and praisonai-sandbox before 0.2.0 have insecure defaults: built-in servers may bind all interfaces or accep…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145055",
-        "critical"
-      ]
-    },
-    {
-      "id": "0d5f46acee931ccf",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145051: WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWord…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051",
-      "published": "2026-12-04T17:19:33Z",
-      "summary": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's us…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145051",
-        "critical"
-      ]
-    },
-    {
-      "id": "60081eab2b5050ce",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145040: WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthe…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040",
-      "published": "2026-12-04T17:19:29Z",
-      "summary": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by supplying unsafe sort keys to the public video listing ORDER BY clause. Attackers can extract users.recoverPass password reset tokens to take…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145040",
-        "critical"
-      ]
-    },
-    {
-      "id": "4ab0fa7b119f4150",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-130609: Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130609",
-      "published": "2026-12-04T12:18:32Z",
-      "summary": "Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA ERP allows Cross Frame Scripting (XFS). This issue affects DİA ERP: before e300928f495bdcd09298d641f008d713584a024a.",
-      "tags": [
-        "CVE",
-        "CVE-2026-130609",
-        "critical"
       ]
     },
     {
@@ -1468,20 +1530,6 @@
       ]
     },
     {
-      "id": "3b573666de1648f8",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens Industrial Automation Software Products",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that…",
-      "tags": [
-        "CVE-2026-111497",
-        "advisory",
-        "ics"
-      ]
-    },
-    {
       "id": "4a756643b0596f8c",
       "source": "cisa-ics",
       "source_name": "CISA ICS Advisories",
@@ -1549,17 +1597,6 @@
       "title": "YARA-X 1.23.0 Release, (Sun, Nov 15th)",
       "url": "https://isc.sans.edu/diary/rss/33496",
       "published": "2026-11-15T18:17:27Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "9ec7415c4afe1244",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Macfinger ClickFix campaign sends DownTheDRAIN infostealer for macOS, (Fri, Nov 13th)",
-      "url": "https://isc.sans.edu/diary/rss/33518",
-      "published": "2026-11-13T03:41:41Z",
       "tags": [
         "research"
       ]
@@ -1655,18 +1692,6 @@
       ]
     },
     {
-      "id": "f929241d501729b0",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Exploit Attempts for GPUStack Authentication Bypass (CVE-2026-102895), (Thu, Nov 12th)",
-      "url": "https://isc.sans.edu/diary/rss/33514",
-      "published": "2026-11-12T11:56:24Z",
-      "tags": [
-        "CVE-2026-102895",
-        "research"
-      ]
-    },
-    {
       "id": "6df26830d7a11a57",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -1728,19 +1753,6 @@
       "tags": [
         "KEV",
         "CVE-2026-116606"
-      ]
-    },
-    {
-      "id": "67aac981b3588005",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-20320 — Cisco BroadWorks: Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320",
-      "published": "2026-11-10T00:00:00Z",
-      "summary": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
-      "tags": [
-        "KEV",
-        "CVE-2026-20320"
       ]
     },
     {
