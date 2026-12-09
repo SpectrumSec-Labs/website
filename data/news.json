@@ -1,7 +1,158 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T18:49:20Z",
+  "generated": "2026-12-09T11:43:14Z",
   "items": [
+    {
+      "id": "daed721da8c31360",
+      "source": "cert-fr-alerte",
+      "source_name": "CERT-FR Alertes",
+      "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+      "published": "2026-12-09T00:00:00Z",
+      "summary": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows exécutant ASP.NET. Selon le chercheur Kevin B…",
+      "tags": [
+        "CVE-2026-142748",
+        "FR",
+        "alert"
+      ]
+    },
+    {
+      "id": "d9ed38170c5002db",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-132874: Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vul…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874",
+      "published": "2026-12-08T23:18:20Z",
+      "summary": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access to internal resources. Exploitatio…",
+      "tags": [
+        "CVE",
+        "CVE-2026-132874",
+        "critical"
+      ]
+    },
+    {
+      "id": "13201af30ecff296",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "url": "https://isc.sans.edu/diary/rss/33588",
+      "published": "2026-12-08T22:19:54Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "b7c0bd78544cac15",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-147360: A vulnerability has been found in Edimax BR-6208AC 1.03/1.32. Impacted is the function for…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147360",
+      "published": "2026-12-08T22:19:37Z",
+      "summary": "A vulnerability has been found in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/formDNSProxyrules of the component POST Request Handler. The manipulation of the argument url1 leads to stack-based buffer overflow. Remote exploitation of…",
+      "tags": [
+        "CVE",
+        "CVE-2026-147360",
+        "critical"
+      ]
+    },
+    {
+      "id": "b19c50dc4b565b2c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-147358: A security vulnerability has been detected in Edimax BR-6478AC 1.23. This issue affects th…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147358",
+      "published": "2026-12-08T22:19:36Z",
+      "summary": "A security vulnerability has been detected in Edimax BR-6478AC 1.23. This issue affects the function formiNICbasic of the file /goform/formiNICbasic of the component POST Request Handler. The manipulation of the argument pskValue leads to stack-based buffer overflow. The attack m…",
+      "tags": [
+        "CVE",
+        "CVE-2026-147358",
+        "critical"
+      ]
+    },
+    {
+      "id": "2f9bb0200c97aa9a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-141475: Dreamweaver Desktop is affected by an Improper Neutralization of Special Elements used in…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141475",
+      "published": "2026-12-08T22:19:25Z",
+      "summary": "Dreamweaver Desktop is affected by an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute…",
+      "tags": [
+        "CVE",
+        "CVE-2026-141475",
+        "critical"
+      ]
+    },
+    {
+      "id": "cf64f330cc9774dc",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-141165: Dreamweaver Desktop is affected by an OS Command Injection vulnerability that could result…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141165",
+      "published": "2026-12-08T22:19:24Z",
+      "summary": "Dreamweaver Desktop is affected by an OS Command Injection vulnerability that could result in arbitrary code execution. An attacker could exploit this vulnerability over the network. Exploitation of this issue requires user interaction. Scope is changed.",
+      "tags": [
+        "CVE",
+        "CVE-2026-141165",
+        "critical"
+      ]
+    },
+    {
+      "id": "fc2e7fd7978160a5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-147357: A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the fu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147357",
+      "published": "2026-12-08T21:22:19Z",
+      "summary": "A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. Executing a manipulation of the argument pskValue can lead to stack-based buffer overflow. The attac…",
+      "tags": [
+        "CVE",
+        "CVE-2026-147357",
+        "critical"
+      ]
+    },
+    {
+      "id": "c83fd68404af547c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-147356: A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function se…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147356",
+      "published": "2026-12-08T21:22:19Z",
+      "summary": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpIPMaskAddr/pptpDfGateway/L2TPIPAddr/L2TPMaskAddr/L2TPDefGateway/dns1/dns2 results…",
+      "tags": [
+        "CVE",
+        "CVE-2026-147356",
+        "critical"
+      ]
+    },
+    {
+      "id": "c5f1a57aefbb739c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-141501: Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code I…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501",
+      "published": "2026-12-08T20:18:06Z",
+      "summary": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary cod…",
+      "tags": [
+        "CVE",
+        "CVE-2026-141501",
+        "critical"
+      ]
+    },
+    {
+      "id": "90b124af217044d4",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-141500: Adobe Experience Manager is affected by an Improper Restriction of XML External Entity Ref…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500",
+      "published": "2026-12-08T20:18:06Z",
+      "summary": "Adobe Experience Manager is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploit…",
+      "tags": [
+        "CVE",
+        "CVE-2026-141500",
+        "critical"
+      ]
+    },
     {
       "id": "795fb48a19da192a",
       "source": "nvd-recent",
@@ -171,20 +322,6 @@
       ]
     },
     {
-      "id": "ed22ea61b5121efa",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-135353: Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135353",
-      "published": "2026-12-08T18:22:35Z",
-      "summary": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-135353",
-        "critical"
-      ]
-    },
-    {
       "id": "c1c33f651d4e62f4",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -195,6 +332,20 @@
       "tags": [
         "CVE",
         "CVE-2026-135352",
+        "critical"
+      ]
+    },
+    {
+      "id": "ed22ea61b5121efa",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-135353: Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135353",
+      "published": "2026-12-08T18:22:35Z",
+      "summary": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-135353",
         "critical"
       ]
     },
@@ -213,20 +364,6 @@
       ]
     },
     {
-      "id": "7fa69abe6bf2d197",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-132575: Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute cod…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132575",
-      "published": "2026-12-08T18:22:04Z",
-      "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-132575",
-        "critical"
-      ]
-    },
-    {
       "id": "174cfc9f53d138c5",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -237,6 +374,20 @@
       "tags": [
         "CVE",
         "CVE-2026-132573",
+        "critical"
+      ]
+    },
+    {
+      "id": "7fa69abe6bf2d197",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-132575: Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute cod…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132575",
+      "published": "2026-12-08T18:22:04Z",
+      "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-132575",
         "critical"
       ]
     },
@@ -293,132 +444,6 @@
       "tags": [
         "CVE",
         "CVE-2026-130134",
-        "critical"
-      ]
-    },
-    {
-      "id": "1da6baa4535f01ef",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-130098: Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code o…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130098",
-      "published": "2026-12-08T18:21:16Z",
-      "summary": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-130098",
-        "critical"
-      ]
-    },
-    {
-      "id": "c8fdbf451eb7aefa",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-130095: Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code o…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130095",
-      "published": "2026-12-08T18:21:15Z",
-      "summary": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-130095",
-        "critical"
-      ]
-    },
-    {
-      "id": "4bb21cc84354e74e",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-128173: Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173",
-      "published": "2026-12-08T18:20:59Z",
-      "summary": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-128173",
-        "critical"
-      ]
-    },
-    {
-      "id": "4c5bd83b52793c51",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-125570: Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to exec…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125570",
-      "published": "2026-12-08T18:20:35Z",
-      "summary": "Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-125570",
-        "critical"
-      ]
-    },
-    {
-      "id": "94432d4381b6eeff",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-122851: Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122851",
-      "published": "2026-12-08T18:19:45Z",
-      "summary": "Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-122851",
-        "critical"
-      ]
-    },
-    {
-      "id": "72e014c94af4bca8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-118158: Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute cod…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
-      "published": "2026-12-08T18:18:48Z",
-      "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-118158",
-        "critical"
-      ]
-    },
-    {
-      "id": "0c3848aab248fa1e",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-109470: Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109470",
-      "published": "2026-12-08T18:18:39Z",
-      "summary": "Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-109470",
-        "critical"
-      ]
-    },
-    {
-      "id": "b30694894a1994b6",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-76636: Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76636",
-      "published": "2026-12-08T17:17:42Z",
-      "summary": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action b…",
-      "tags": [
-        "CVE",
-        "CVE-2026-76636",
-        "critical"
-      ]
-    },
-    {
-      "id": "691b52f5a99591ab",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-147374: tgt through 1.0.99 contains a heap buffer overflow in iscsi_rx_handler()/do_recv() in usr/…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147374",
-      "published": "2026-12-08T15:18:02Z",
-      "summary": "tgt through 1.0.99 contains a heap buffer overflow in iscsi_rx_handler()/do_recv() in usr/iscsi/iscsid.c that allows logged-in initiators to overwrite heap memory. Attackers can send Logout, Task Management, or zero-length SCSI Command PDUs with oversized data segments to crash t…",
-      "tags": [
-        "CVE",
-        "CVE-2026-147374",
         "critical"
       ]
     },
@@ -1545,6 +1570,30 @@
       ]
     },
     {
+      "id": "1e3a8a0a7e3cd062",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens SIMATIC WinCC",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09",
+      "published": "2026-11-17T12:00:00Z",
+      "summary": "View CSAF Summary Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitig…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
+      "id": "3989b95c68b62c6d",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Siemens Simcenter Femap",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10",
+      "published": "2026-11-17T12:00:00Z",
+      "summary": "View CSAF Summary Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Sim…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
       "id": "3b573666de1648f8",
       "source": "cisa-ics",
       "source_name": "CISA ICS Advisories",
@@ -1704,17 +1753,6 @@
       ]
     },
     {
-      "id": "40c76eb04edd8ce7",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "YARA-X 1.23.0 Release, (Sun, Nov 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33496",
-      "published": "2026-11-15T18:17:27Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
       "id": "d42453b1f00a623a",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -1786,19 +1824,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
       "published": "2026-11-12T12:00:00Z",
       "summary": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that…",
-      "tags": [
-        "CVE-2026-111497",
-        "ics"
-      ]
-    },
-    {
-      "id": "ff020ded0d332431",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens Industrial Edge Management",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03",
-      "published": "2026-11-12T12:00:00Z",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of Node2Shell (CVE-2026-111497) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup: - No Management Applications installed: No action is required. Although the affected Brotli library is include…",
       "tags": [
         "CVE-2026-111497",
         "ics"
@@ -1904,18 +1929,6 @@
       "summary": "The NCSC warns that ‘tech on the cheap’ has left UK organisations exposed to AI uncovering and exploiting longstanding cyber security weaknesses and calls for urgent investment in resilience.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "626b3ee2d010a08d",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Subnet Solutions PowerSYSTEM Center",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-307-01",
-      "published": "2026-11-03T12:00:00Z",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized SQL commands and gain access to unauthorized resources. The following versions of Subnet Solutions PowerSYSTEM Center are affected: PowerSYSTEM Center 2020 <=5.29.x…",
-      "tags": [
-        "ics"
       ]
     },
     {
@@ -2221,32 +2234,6 @@
       "summary": "Advisory on CHOSEN BRICK malware, including technical analysis and advice to help individuals and organisations protect themselves.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "2c4c7d25f14c7101",
-      "source": "cert-fr-alerte",
-      "source_name": "CERT-FR Alertes",
-      "title": "Vulnérabilité dans Metabase (10 septembre 2026)",
-      "url": "https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-010/",
-      "published": "2026-09-10T00:00:00Z",
-      "summary": "Le 06 août 2026, Metabase a publié un avis de sécurité concernant une vulnérabilité critique permettant à un attaquant non authentifié de provoquer une injection SQL (SQLi) dans la base de donnée de l'application Metabase. Cette injection SQL permet d’obtenir les droits administr…",
-      "tags": [
-        "FR",
-        "alert"
-      ]
-    },
-    {
-      "id": "330e0eb212840927",
-      "source": "cert-fr-alerte",
-      "source_name": "CERT-FR Alertes",
-      "title": "Vulnérabilité dans Metabase (10 septembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-010/",
-      "published": "2026-09-10T00:00:00Z",
-      "summary": "Le 06 août 2026, Metabase a publié un avis de sécurité concernant une vulnérabilité critique permettant à un attaquant non authentifié de provoquer une injection SQL (SQLi) dans la base de donnée de l'application Metabase. Cette injection SQL permet d’obtenir les droits administr…",
-      "tags": [
-        "FR",
-        "alert"
       ]
     }
   ]
