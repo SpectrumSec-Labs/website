@@ -1,7 +1,97 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T23:09:12Z",
+  "generated": "2026-12-11T15:25:28Z",
   "items": [
+    {
+      "id": "920b071c79d97990",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-137331: vBulletin before 6.2.2 Patch Level 2, 6.2.3 Patch Level 2 and 6.2.4 Patch Level 2 contains…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137331",
+      "published": "2026-12-11T15:19:08Z",
+      "summary": "vBulletin before 6.2.2 Patch Level 2, 6.2.3 Patch Level 2 and 6.2.4 Patch Level 2 contains a type juggling vulnerability in validateDelete() that allows unauthenticated guests to bypass delete permission checks. Attackers can send a nodeid with an appended letter to content delet…",
+      "tags": [
+        "CVE",
+        "CVE-2026-137331",
+        "critical"
+      ]
+    },
+    {
+      "id": "31f4553f14694463",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33604",
+      "published": "2026-12-11T12:37:07Z",
+      "tags": [
+        "CVE-2024-12847",
+        "research"
+      ]
+    },
+    {
+      "id": "58ac86ccbffeaed0",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+      "url": "https://isc.sans.edu/diary/rss/33608",
+      "published": "2026-12-11T12:00:14Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "f6ee1a43ad55fcbf",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144346: The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Ob…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346",
+      "published": "2026-12-11T09:17:43Z",
+      "summary": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without…",
+      "tags": [
+        "CVE",
+        "CVE-2026-144346",
+        "critical"
+      ]
+    },
+    {
+      "id": "a398175f9714e8ac",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-149991: Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.S…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991",
+      "published": "2026-12-11T00:17:21Z",
+      "summary": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped I…",
+      "tags": [
+        "CVE",
+        "CVE-2026-149991",
+        "critical"
+      ]
+    },
+    {
+      "id": "17d5d0b4e36bb84f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-149967: Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget()…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149967",
+      "published": "2026-12-11T00:17:17Z",
+      "summary": "Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API key with target creation rights can bind a resource to another org…",
+      "tags": [
+        "CVE",
+        "CVE-2026-149967",
+        "critical"
+      ]
+    },
+    {
+      "id": "c0d91ec868b76308",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33602",
+      "published": "2026-12-11T00:04:25Z",
+      "tags": [
+        "research"
+      ]
+    },
     {
       "id": "b2a6c688b4ff4706",
       "source": "nvd-recent",
@@ -100,20 +190,6 @@
       ]
     },
     {
-      "id": "f9a43d15251cebfc",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-149438: SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allo…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149438",
-      "published": "2026-12-10T15:18:32Z",
-      "summary": "SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database view identifier rendered in view tabs. Attackers can deliver a crafted .sy.zip import that executes code with SiYuan process privi…",
-      "tags": [
-        "CVE",
-        "CVE-2026-149438",
-        "critical"
-      ]
-    },
-    {
       "id": "ab3bf44a1577a0fc",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -128,6 +204,20 @@
       ]
     },
     {
+      "id": "f9a43d15251cebfc",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-149438: SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allo…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149438",
+      "published": "2026-12-10T15:18:32Z",
+      "summary": "SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database view identifier rendered in view tabs. Attackers can deliver a crafted .sy.zip import that executes code with SiYuan process privi…",
+      "tags": [
+        "CVE",
+        "CVE-2026-149438",
+        "critical"
+      ]
+    },
+    {
       "id": "35ea69c48b0723c2",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -138,6 +228,20 @@
       "tags": [
         "CVE",
         "CVE-2026-149307",
+        "critical"
+      ]
+    },
+    {
+      "id": "062fa47bc789c1a2",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-80468: Improper neutralization of special elements used in an SQL command ('SQL injection') vulne…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
+      "published": "2026-12-10T13:17:57Z",
+      "summary": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
+      "tags": [
+        "CVE",
+        "CVE-2026-80468",
         "critical"
       ]
     },
@@ -475,6 +579,20 @@
       ]
     },
     {
+      "id": "013a53e33888cd06",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-142748 — Microsoft .NET Framework: Microsoft .NET Framework Code Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "published": "2026-12-09T00:00:00Z",
+      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "tags": [
+        "KEV",
+        "CVE-2026-142748",
+        "ransomware"
+      ]
+    },
+    {
       "id": "059f20fdd6dda373",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -562,6 +680,7 @@
       "published": "2026-12-09T00:00:00Z",
       "summary": "[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non a…",
       "tags": [
+        "CVE-2026-105519",
         "CVE-2026-142748",
         "FR",
         "alert"
@@ -701,76 +820,6 @@
       "tags": [
         "CVE",
         "CVE-2026-141501",
-        "critical"
-      ]
-    },
-    {
-      "id": "795fb48a19da192a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-96240: Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96240",
-      "published": "2026-12-08T18:24:30Z",
-      "summary": "Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-96240",
-        "critical"
-      ]
-    },
-    {
-      "id": "c92242d9d31c4f34",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-45493: Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45493",
-      "published": "2026-12-08T18:24:21Z",
-      "summary": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-45493",
-        "critical"
-      ]
-    },
-    {
-      "id": "9c3cb3660c89b759",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-44816: Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an author…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-44816",
-      "published": "2026-12-08T18:24:19Z",
-      "summary": "Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-44816",
-        "critical"
-      ]
-    },
-    {
-      "id": "df3ca1cbbcd7167c",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-147579: AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows una…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147579",
-      "published": "2026-12-08T18:24:18Z",
-      "summary": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected…",
-      "tags": [
-        "CVE",
-        "CVE-2026-147579",
-        "critical"
-      ]
-    },
-    {
-      "id": "ae0af2bf297929fe",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145700: Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145700",
-      "published": "2026-12-08T18:24:04Z",
-      "summary": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-145700",
         "critical"
       ]
     },
@@ -1494,6 +1543,31 @@
       ]
     },
     {
+      "id": "3a8ad132bbb8c2a0",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Danfoss AK-SM 8xxA Series",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+      "published": "2026-11-24T12:00:00Z",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA <=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.8 Danfoss…",
+      "tags": [
+        "CVE-2026-129713",
+        "ics"
+      ]
+    },
+    {
+      "id": "3ed1970e74313c87",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "AutomationDirect C-More EA9 Programming Software",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+      "published": "2026-11-24T12:00:00Z",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of Automa…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
       "id": "5d4b7756ff34b084",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -1506,6 +1580,18 @@
       ]
     },
     {
+      "id": "7b6115f8e21f6eec",
+      "source": "cisa-ics",
+      "source_name": "CISA ICS Advisories",
+      "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
+      "published": "2026-11-24T12:00:00Z",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devi…",
+      "tags": [
+        "ics"
+      ]
+    },
+    {
       "id": "c44a1e00da7e3410",
       "source": "ncsc-uk",
       "source_name": "NCSC UK",
@@ -1515,17 +1601,6 @@
       "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "42330c2f515c00c1",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33550",
-      "published": "2026-11-24T02:32:00Z",
-      "tags": [
-        "research"
       ]
     },
     {
@@ -1593,17 +1668,6 @@
       "tags": [
         "KEV",
         "CVE-2026-134624"
-      ]
-    },
-    {
-      "id": "a1fea56d8f1e82e1",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
-      "url": "https://isc.sans.edu/diary/rss/33530",
-      "published": "2026-11-22T18:40:18Z",
-      "tags": [
-        "research"
       ]
     },
     {
@@ -1697,17 +1761,6 @@
       ]
     },
     {
-      "id": "316b1322e9256e8e",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Treat Your Honeypot Analysis Like Code: Git, Pull Requests and a Human Gate for AI [Guest Diary], (Wed, Nov 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33534",
-      "published": "2026-11-19T01:53:48Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
       "id": "7dae31ce27c5073c",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -1732,20 +1785,6 @@
         "CVE-2026-114938",
         "FR",
         "alert"
-      ]
-    },
-    {
-      "id": "9855ee6d8e5f671c",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM): Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441",
-      "published": "2026-11-18T00:00:00Z",
-      "summary": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors.",
-      "tags": [
-        "KEV",
-        "CVE-2024-10441",
-        "ransomware"
       ]
     },
     {
@@ -1881,42 +1920,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07",
       "published": "2026-11-17T12:00:00Z",
       "summary": "View CSAF Summary Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contac…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "f61efca8f592b87c",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens Mendix Studio Pro",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data ac…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "fae4ec42780a6b53",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens meta-iot2050",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11",
-      "published": "2026-11-17T12:00:00Z",
-      "summary": "View CSAF Summary meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Sie…",
-      "tags": [
-        "ics"
-      ]
-    },
-    {
-      "id": "057c02b04cc39ce1",
-      "source": "cisa-ics",
-      "source_name": "CISA ICS Advisories",
-      "title": "Siemens RUGGEDCOM APE1808",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05",
-      "published": "2026-11-12T12:00:00Z",
-      "summary": "View CSAF Summary Palo Alto Networks has published information on vulnerabilities in PAN-OS related to PHP2Shell vulnerabilities. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the work…",
       "tags": [
         "ics"
       ]
