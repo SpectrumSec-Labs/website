@@ -1,7 +1,74 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T04:42:08Z",
+  "generated": "2026-12-13T21:57:43Z",
   "items": [
+    {
+      "id": "8602a9e77ed0fa83",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150737: A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown f…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150737",
+      "published": "2026-12-13T18:17:35Z",
+      "summary": "A flaw has been found in Tenda AC8 02.03.01.90_multi. The impacted element is an unknown function of the file /goform/setWifi. Executing a manipulation of the argument wifiSSID can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150737",
+        "critical"
+      ]
+    },
+    {
+      "id": "917773f5dc698ef6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151073: D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulner…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073",
+      "published": "2026-12-13T16:17:49Z",
+      "summary": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharact…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151073",
+        "critical"
+      ]
+    },
+    {
+      "id": "f2f0065f1d0933d6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151066: D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerab…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151066",
+      "published": "2026-12-13T16:17:48Z",
+      "summary": "D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the jjhttpd multipart upload handler serving cfg_op.ccp, fwupgrade.ccp and lang_upgrade.ccp. Unauthenticated attackers can send multipart filenames containing ../ sequences to creat…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151066",
+        "critical"
+      ]
+    },
+    {
+      "id": "7d08ec232034850a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150724: A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150724",
+      "published": "2026-12-13T16:17:47Z",
+      "summary": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command injection. Remote exploitation of the attack is possible. The ex…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150724",
+        "critical"
+      ]
+    },
+    {
+      "id": "748a32a65f82eb73",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "url": "https://isc.sans.edu/diary/rss/33618",
+      "published": "2026-12-13T15:02:32Z",
+      "tags": [
+        "research"
+      ]
+    },
     {
       "id": "853fc3f029cbf569",
       "source": "nvd-recent",
@@ -447,62 +514,6 @@
       "tags": [
         "CVE",
         "CVE-2026-28334",
-        "critical"
-      ]
-    },
-    {
-      "id": "9820658763970bcc",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-28333: SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28333",
-      "published": "2026-12-10T19:21:49Z",
-      "summary": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication is required.",
-      "tags": [
-        "CVE",
-        "CVE-2026-28333",
-        "critical"
-      ]
-    },
-    {
-      "id": "d508c202edb556ed",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-127238: SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127238",
-      "published": "2026-12-10T19:20:10Z",
-      "summary": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
-      "tags": [
-        "CVE",
-        "CVE-2026-127238",
-        "critical"
-      ]
-    },
-    {
-      "id": "a62a503d634337c7",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-149309: A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMAC…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
-      "published": "2026-12-10T16:17:41Z",
-      "summary": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclo…",
-      "tags": [
-        "CVE",
-        "CVE-2026-149309",
-        "critical"
-      ]
-    },
-    {
-      "id": "dfe59bb3f79617e7",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-149308: A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unkn…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149308",
-      "published": "2026-12-10T16:17:41Z",
-      "summary": "A vulnerability was identified in D-Link DIR-868L 2.03b01. The affected element is an unknown function of the file /htdocs/cgibin of the component ssdpcgi. Such manipulation of the argument ST leads to os command injection. It is possible to launch the attack remotely. The exploi…",
-      "tags": [
-        "CVE",
-        "CVE-2026-149308",
         "critical"
       ]
     },
@@ -1372,17 +1383,6 @@
       "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
       "url": "https://isc.sans.edu/diary/rss/33544",
       "published": "2026-11-29T09:24:12Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "9c2cc9671e448ec4",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33542",
-      "published": "2026-11-29T09:23:32Z",
       "tags": [
         "research"
       ]
