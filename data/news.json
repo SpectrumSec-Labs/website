@@ -1,7 +1,133 @@
 {
   "schema": 1,
-  "generated": "2026-12-12T09:46:15Z",
+  "generated": "2026-12-13T04:42:08Z",
   "items": [
+    {
+      "id": "853fc3f029cbf569",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150458: A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458",
+      "published": "2026-12-13T02:18:03Z",
+      "summary": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150458",
+        "critical"
+      ]
+    },
+    {
+      "id": "7ddbd435b0a7ed14",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150454: A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454",
+      "published": "2026-12-13T02:18:02Z",
+      "summary": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed re…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150454",
+        "critical"
+      ]
+    },
+    {
+      "id": "6b4fb141233552f9",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150428: A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
+      "published": "2026-12-12T19:19:46Z",
+      "summary": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor w…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150428",
+        "critical"
+      ]
+    },
+    {
+      "id": "5f179979e62d959d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-130877: A flaw was found in external-secrets-operator. This issue allows privilege escalation when…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
+      "published": "2026-12-12T19:19:44Z",
+      "summary": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled…",
+      "tags": [
+        "CVE",
+        "CVE-2026-130877",
+        "critical"
+      ]
+    },
+    {
+      "id": "b143a4d62c537a79",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150684: Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684",
+      "published": "2026-12-12T17:19:30Z",
+      "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics c…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150684",
+        "critical"
+      ]
+    },
+    {
+      "id": "c91615dee3c949cf",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150683: Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
+      "published": "2026-12-12T17:19:30Z",
+      "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member w…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150683",
+        "critical"
+      ]
+    },
+    {
+      "id": "02c5d7ea2ca86d2a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150649: Letta through 0.16.8 contains an insecure default configuration in compose.yaml that expos…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+      "published": "2026-12-12T17:19:23Z",
+      "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and sec…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150649",
+        "critical"
+      ]
+    },
+    {
+      "id": "60208c862fdd8370",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150421: A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150421",
+      "published": "2026-12-12T17:19:19Z",
+      "summary": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been m…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150421",
+        "critical"
+      ]
+    },
+    {
+      "id": "c14b5f9d1a0c6ed2",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2025-8387: The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing fi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387",
+      "published": "2026-12-12T10:19:00Z",
+      "summary": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the…",
+      "tags": [
+        "CVE",
+        "CVE-2025-8387",
+        "critical"
+      ]
+    },
     {
       "id": "cf7b297cf80227e6",
       "source": "nvd-recent",
@@ -59,20 +185,6 @@
       ]
     },
     {
-      "id": "be4d362ac2f452bc",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150342: Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricte…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150342",
-      "published": "2026-12-11T20:18:34Z",
-      "summary": "Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricted or revoked TLS clients to gain unrestricted access to the server. Attackers can renew certificates mid-request, edit their own project restrictions, or spoof cluster forwarding identity he…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150342",
-        "critical"
-      ]
-    },
-    {
       "id": "4378c5fc58ce725a",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -83,6 +195,20 @@
       "tags": [
         "CVE",
         "CVE-2026-150340",
+        "critical"
+      ]
+    },
+    {
+      "id": "be4d362ac2f452bc",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150342: Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricte…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150342",
+      "published": "2026-12-11T20:18:34Z",
+      "summary": "Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricted or revoked TLS clients to gain unrestricted access to the server. Attackers can renew certificates mid-request, edit their own project restrictions, or spoof cluster forwarding identity he…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150342",
         "critical"
       ]
     },
@@ -381,62 +507,6 @@
       ]
     },
     {
-      "id": "ab3bf44a1577a0fc",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-149437: SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attac…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437",
-      "published": "2026-12-10T15:18:32Z",
-      "summary": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database field identifier in calendar HTML attributes. Attackers can deliver a crafted .sy.zip import whose field identifier executes script when t…",
-      "tags": [
-        "CVE",
-        "CVE-2026-149437",
-        "critical"
-      ]
-    },
-    {
-      "id": "f9a43d15251cebfc",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-149438: SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allo…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149438",
-      "published": "2026-12-10T15:18:32Z",
-      "summary": "SiYuan Desktop before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database view identifier rendered in view tabs. Attackers can deliver a crafted .sy.zip import that executes code with SiYuan process privi…",
-      "tags": [
-        "CVE",
-        "CVE-2026-149438",
-        "critical"
-      ]
-    },
-    {
-      "id": "35ea69c48b0723c2",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-149307: A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This iss…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149307",
-      "published": "2026-12-10T15:18:22Z",
-      "summary": "A vulnerability was found in D-Link DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01. This issue affects some unknown processing of the file /etc/scripts/mydlink/MYDLINKMAIL.php of the component E-Mail Settings Handler. The manipulation of the argument config.smtp_email_from_email_ad…",
-      "tags": [
-        "CVE",
-        "CVE-2026-149307",
-        "critical"
-      ]
-    },
-    {
-      "id": "062fa47bc789c1a2",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-80468: Improper neutralization of special elements used in an SQL command ('SQL injection') vulne…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
-      "published": "2026-12-10T13:17:57Z",
-      "summary": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
-      "tags": [
-        "CVE",
-        "CVE-2026-80468",
-        "critical"
-      ]
-    },
-    {
       "id": "0578992c795c5f0e",
       "source": "cisa-advisories",
       "source_name": "CISA Cybersecurity Advisories",
@@ -570,48 +640,6 @@
       ]
     },
     {
-      "id": "122fcc8fdfe0f62b",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-148955: A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148955",
-      "published": "2026-12-10T01:17:37Z",
-      "summary": "A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated remotely. The exploit has been released to the public and m…",
-      "tags": [
-        "CVE",
-        "CVE-2026-148955",
-        "critical"
-      ]
-    },
-    {
-      "id": "f84341066054a40c",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-148954: A vulnerability was identified in D-Link DIR-816 1.01CNB04. The impacted element is the fu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148954",
-      "published": "2026-12-10T01:17:37Z",
-      "summary": "A vulnerability was identified in D-Link DIR-816 1.01CNB04. The impacted element is the function check of the file /cgi-bin/upload.cgi of the component Firmware Upgrade Handler. Such manipulation leads to insufficient verification of data authenticity. The attack can be launched…",
-      "tags": [
-        "CVE",
-        "CVE-2026-148954",
-        "critical"
-      ]
-    },
-    {
-      "id": "781a6daed9c6dad8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-148952: A vulnerability was determined in D-Link DIR-685 1.01/2.02b02. The affected element is the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148952",
-      "published": "2026-12-10T00:18:50Z",
-      "summary": "A vulnerability was determined in D-Link DIR-685 1.01/2.02b02. The affected element is the function is_valid_DT_TIME of the file /usr/sbin/cm.cgi of the component CGI. This manipulation of the argument starttime causes stack-based buffer overflow. The attack can be initiated remo…",
-      "tags": [
-        "CVE",
-        "CVE-2026-148952",
-        "critical"
-      ]
-    },
-    {
       "id": "09fc3b6277c2690a",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -678,20 +706,6 @@
       ]
     },
     {
-      "id": "11e174d6509573f1",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-149132: OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registr…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132",
-      "published": "2026-12-09T22:17:56Z",
-      "summary": "OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that fold multiple arguments into a single t…",
-      "tags": [
-        "CVE",
-        "CVE-2026-149132",
-        "critical"
-      ]
-    },
-    {
       "id": "73fb1886a0be06be",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -711,20 +725,6 @@
       "published": "2026-12-09T18:12:08Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "3faf90e248f19a5d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-147792: OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anony…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
-      "published": "2026-12-09T15:18:44Z",
-      "summary": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/public/compare/xls. To build the comparison…",
-      "tags": [
-        "CVE",
-        "CVE-2026-147792",
-        "critical"
       ]
     },
     {
