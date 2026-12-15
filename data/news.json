@@ -1,7 +1,433 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T21:57:43Z",
+  "generated": "2026-12-15T14:11:06Z",
   "items": [
+    {
+      "id": "536d5ce90f24c674",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+      "url": "https://isc.sans.edu/diary/rss/33626",
+      "published": "2026-12-15T13:33:19Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "be213825ff3cc0ef",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151994: A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02. This issue affec…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151994",
+      "published": "2026-12-15T12:20:22Z",
+      "summary": "A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02. This issue affects some unknown processing of the file /usr/bin/httpd of the component flupl Upload Handler. Performing a manipulation results in os command injection. It is possible to initiate the attack…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151994",
+        "critical"
+      ]
+    },
+    {
+      "id": "cec54163b1fd4adf",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151937: A security flaw has been discovered in DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151937",
+      "published": "2026-12-15T12:20:22Z",
+      "summary": "A security flaw has been discovered in DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912 and Vigor3912S up to 4.4.6.3. Affected by this vulnerability is an unknown functionality of the component DrayOS DNS Response Handler. The manipulation results in stack-based buffer overflo…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151937",
+        "critical"
+      ]
+    },
+    {
+      "id": "d169c8fd7393dc42",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151623: A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unkno…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
+      "published": "2026-12-15T12:20:19Z",
+      "summary": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of the attack is possible. The exploit is now…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151623",
+        "critical"
+      ]
+    },
+    {
+      "id": "ae6b71a2226c27ee",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151622: A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unkn…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151622",
+      "published": "2026-12-15T12:20:19Z",
+      "summary": "A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component httpd. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+      "tags": [
+        "CVE",
+        "CVE-2026-151622",
+        "critical"
+      ]
+    },
+    {
+      "id": "4cedce77569bc998",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151621: A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621",
+      "published": "2026-12-15T10:20:06Z",
+      "summary": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the publ…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151621",
+        "critical"
+      ]
+    },
+    {
+      "id": "414d9250d6c70fc4",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151619: A vulnerability was identified in D-Link DIR-651 1.10NA B02. This affects the function cal…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151619",
+      "published": "2026-12-15T10:20:05Z",
+      "summary": "A vulnerability was identified in D-Link DIR-651 1.10NA B02. This affects the function callback_ccp_cfg_op of the file /cfg_op.ccp?ccp_act=save of the component ncc. The manipulation of the argument ccp_act leads to incorrect authorization. The attack can be initiated remotely. T…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151619",
+        "critical"
+      ]
+    },
+    {
+      "id": "ffe022e3db64f81c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151616: A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function call…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151616",
+      "published": "2026-12-15T10:20:04Z",
+      "summary": "A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function callback_ccp_get_set of the file /get_set.ccp of the component ncc. Such manipulation of the argument loginInfo_Password_1.1.1.0.0 leads to incorrect authorization. The attack may be performed f…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151616",
+        "critical"
+      ]
+    },
+    {
+      "id": "65dca00a247e2a4a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151571: A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects un…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151571",
+      "published": "2026-12-15T10:20:03Z",
+      "summary": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed an…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151571",
+        "critical"
+      ]
+    },
+    {
+      "id": "a072917a6fb9047b",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151568: A flaw has been found in D-Link DIR-505L 1.03.B07. Affected by this vulnerability is an un…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151568",
+      "published": "2026-12-15T10:20:02Z",
+      "summary": "A flaw has been found in D-Link DIR-505L 1.03.B07. Affected by this vulnerability is an unknown functionality of the component HNAP Interface. Executing a manipulation can lead to incorrect authorization. The attack may be performed from remote. The exploit has been published and…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151568",
+        "critical"
+      ]
+    },
+    {
+      "id": "be662d2b1c79cfb8",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-119789: A flaw was found in kubev2v/forklift, the upstream of Red Hat Migration Toolkit for Virtua…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119789",
+      "published": "2026-12-15T10:19:51Z",
+      "summary": "A flaw was found in kubev2v/forklift, the upstream of Red Hat Migration Toolkit for Virtualization (MTV). A Provider's spec.secret field is an ObjectReference that carries its own namespace, and neither the provider validating webhook nor the provider controller verifies that the…",
+      "tags": [
+        "CVE",
+        "CVE-2026-119789",
+        "critical"
+      ]
+    },
+    {
+      "id": "25c8a57803d1288c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151973: Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 contains a missing authorization vulnerability wh…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151973",
+      "published": "2026-12-14T23:18:08Z",
+      "summary": "Net-SNMP snmpd 5.10.pre2 before 5.10.rc2 contains a missing authorization vulnerability where Linux builds lacking netlink/route/addr.h silently drop the mibII VACM access control modules. Unauthenticated remote attackers can send SNMPv1 or SNMPv2c GET and SET requests with any c…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151973",
+        "critical"
+      ]
+    },
+    {
+      "id": "4b3ef0a20c3a9422",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151342: A vulnerability was detected in D-Link DIR-600L 2.17b02. This affects an unknown function…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151342",
+      "published": "2026-12-14T23:18:03Z",
+      "summary": "A vulnerability was detected in D-Link DIR-600L 2.17b02. This affects an unknown function of the file /etc/services/INET/inet_ipv4.php of the component WAN DHCP Client. Performing a manipulation results in os command injection. The attacker must have access to the local network t…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151342",
+        "critical"
+      ]
+    },
+    {
+      "id": "9b4e1983d2914a6a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151925: BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows the p…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151925",
+      "published": "2026-12-14T22:19:27Z",
+      "summary": "BaaRai ARTEX before 0.7.1 contains an authorization bypass vulnerability that allows the planner agent to widen its own task scope by inserting company rows through add_task_scope. Attackers can use prompt injection to induce the planner into adding another company, exposing that…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151925",
+        "critical"
+      ]
+    },
+    {
+      "id": "39b9f1129c89ee65",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151921: BaaRai ARTEX before 0.7.1 contains a validation bypass vulnerability in matchOne that caus…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151921",
+      "published": "2026-12-14T22:19:26Z",
+      "summary": "BaaRai ARTEX before 0.7.1 contains a validation bypass vulnerability in matchOne that causes asset interception block rules to fail open when written with non-canonical IP or domain spellings. Rules such as IPv4-mapped IPv6, upper-case or expanded IPv6, trailing-dot or Unicode ID…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151921",
+        "critical"
+      ]
+    },
+    {
+      "id": "023046e34f1a2691",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151915: BaaRai ARTEX before 0.7.1 contains a TOCTOU symlink-following vulnerability in wsWrite, ws…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151915",
+      "published": "2026-12-14T22:19:25Z",
+      "summary": "BaaRai ARTEX before 0.7.1 contains a TOCTOU symlink-following vulnerability in wsWrite, wsMkdir, and wsUpload in server/workspace.go that allows agents to write files outside the workspace. Attackers can plant a symlink in the task directory after the containment check to overwri…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151915",
+        "critical"
+      ]
+    },
+    {
+      "id": "9d1c74970708a857",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151911: BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151911",
+      "published": "2026-12-14T22:19:25Z",
+      "summary": "BaaRai ARTEX before 0.7.1 contains an indirect prompt injection vulnerability that allows malicious scanned websites to execute shell commands by embedding instructions fetched via WebFetch. Attackers can run commands as uid 10001 in the panel container to read other engagements'…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151911",
+        "critical"
+      ]
+    },
+    {
+      "id": "ea851d055e047036",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151906: BaaRai ARTEX before 0.7.2 fails to bind stored HTTP custom-tool secret headers and request…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151906",
+      "published": "2026-12-14T22:19:24Z",
+      "summary": "BaaRai ARTEX before 0.7.2 fails to bind stored HTTP custom-tool secret headers and request bodies to a fixed canonical origin, allowing attackers to exfiltrate them via URL authority substitution or redirects. Attackers or prompt-injected agents can set a parameterized host to an…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151906",
+        "critical"
+      ]
+    },
+    {
+      "id": "d1d8e11538eb0610",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151883: BaaRai ARTEX before 0.7.2 contains a time-of-check time-of-use race condition in the works…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151883",
+      "published": "2026-12-14T22:19:20Z",
+      "summary": "BaaRai ARTEX before 0.7.2 contains a time-of-check time-of-use race condition in the workspace file API that allows untrusted agents to reach denied platform-internal directories by swapping a file for a symlink after the Lstat check. Attackers can toggle a workspace file between…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151883",
+        "critical"
+      ]
+    },
+    {
+      "id": "de79da34b8dc62f6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151308: A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. The impacted elem…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151308",
+      "published": "2026-12-14T22:19:20Z",
+      "summary": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. The impacted element is the function aoni_product_cmd_handle of the file aoni_ipc of the component Production Test Service. Such manipulation leads to missing authentication. The attack can be executed remot…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151308",
+        "critical"
+      ]
+    },
+    {
+      "id": "e7be8dcb3c85c279",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151302: A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unk…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
+      "published": "2026-12-14T22:19:19Z",
+      "summary": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and mi…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151302",
+        "critical"
+      ]
+    },
+    {
+      "id": "0f5a1aaeeb26ddff",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151682: Source review identified potential custom-host authorization bypass in Automation Orchestr…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151682",
+      "published": "2026-12-14T18:20:14Z",
+      "summary": "Source review identified potential custom-host authorization bypass in Automation Orchestrator Operator. A tenant-controlled ingress hostname is copied into a Route created with the operator's broader custom-host authority. A separate status field publishes digests derived from S…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151682",
+        "critical"
+      ]
+    },
+    {
+      "id": "421fa4a3083c47e0",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151156: A security vulnerability has been detected in Ruijie ReyeeOS 2.248. Impacted is an unknown…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151156",
+      "published": "2026-12-14T14:17:15Z",
+      "summary": "A security vulnerability has been detected in Ruijie ReyeeOS 2.248. Impacted is an unknown function of the component Easydisc SON EasyDiscovery Discovery Daemon. Such manipulation of the argument networkId leads to os command injection. The attack can be executed remotely. The ex…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151156",
+        "critical"
+      ]
+    },
+    {
+      "id": "ef313664e080d2c7",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151116: A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerabilit…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151116",
+      "published": "2026-12-14T13:17:54Z",
+      "summary": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has been publis…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151116",
+        "critical"
+      ]
+    },
+    {
+      "id": "9dcfcc967388f350",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151115: A vulnerability was detected in TRENDnet TEW-635BRM 1.00.1C. Affected is the function vi_s…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151115",
+      "published": "2026-12-14T13:17:53Z",
+      "summary": "A vulnerability was detected in TRENDnet TEW-635BRM 1.00.1C. Affected is the function vi_save of the file setup.cgi. Performing a manipulation of the argument savetopath/outlog_Display results in file inclusion. It is possible to initiate the attack remotely. The exploit is now p…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151115",
+        "critical"
+      ]
+    },
+    {
+      "id": "8034c732c0f930c3",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "published": "2026-12-14T12:00:00Z",
+      "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. C…",
+      "tags": [
+        "advisory"
+      ]
+    },
+    {
+      "id": "30408d16e49c1c0c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151105: A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151105",
+      "published": "2026-12-14T11:19:38Z",
+      "summary": "A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the component XGUI Embedded Web Server. Performing a manipulation results in os command injection. The attack can be initiated remotely. The exploit is now public and…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151105",
+        "critical"
+      ]
+    },
+    {
+      "id": "b5e2c0921aca437d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-151104: A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an u…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151104",
+      "published": "2026-12-14T11:19:37Z",
+      "summary": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit ha…",
+      "tags": [
+        "CVE",
+        "CVE-2026-151104",
+        "critical"
+      ]
+    },
+    {
+      "id": "d242eadc0547c6c3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150804: A security flaw has been discovered in open-gsd gsd-core up to 1.24.0. This impacts the fu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150804",
+      "published": "2026-12-14T07:19:00Z",
+      "summary": "A security flaw has been discovered in open-gsd gsd-core up to 1.24.0. This impacts the function createStateIO of the file src/state-io.cts of the component gsd-mcp-server. The manipulation of the argument path results in path traversal. The attack may be performed from remote. T…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150804",
+        "critical"
+      ]
+    },
+    {
+      "id": "85142a94921e8189",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
+      "url": "https://isc.sans.edu/diary/rss/33622",
+      "published": "2026-12-14T06:30:32Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "e3e7307560415cec",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-150795: A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150795",
+      "published": "2026-12-14T05:19:35Z",
+      "summary": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of the file /bin/cste_sub. The manipulation results in stack-based buffer overflow. The attack can be executed remotely. The exploit has been made public a…",
+      "tags": [
+        "CVE",
+        "CVE-2026-150795",
+        "critical"
+      ]
+    },
     {
       "id": "8602a9e77ed0fa83",
       "source": "nvd-recent",
@@ -31,34 +457,6 @@
       ]
     },
     {
-      "id": "f2f0065f1d0933d6",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-151066: D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerab…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151066",
-      "published": "2026-12-13T16:17:48Z",
-      "summary": "D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the jjhttpd multipart upload handler serving cfg_op.ccp, fwupgrade.ccp and lang_upgrade.ccp. Unauthenticated attackers can send multipart filenames containing ../ sequences to creat…",
-      "tags": [
-        "CVE",
-        "CVE-2026-151066",
-        "critical"
-      ]
-    },
-    {
-      "id": "7d08ec232034850a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150724: A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150724",
-      "published": "2026-12-13T16:17:47Z",
-      "summary": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command injection. Remote exploitation of the attack is possible. The ex…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150724",
-        "critical"
-      ]
-    },
-    {
       "id": "748a32a65f82eb73",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -70,286 +468,6 @@
       ]
     },
     {
-      "id": "853fc3f029cbf569",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150458: A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458",
-      "published": "2026-12-13T02:18:03Z",
-      "summary": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150458",
-        "critical"
-      ]
-    },
-    {
-      "id": "7ddbd435b0a7ed14",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150454: A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454",
-      "published": "2026-12-13T02:18:02Z",
-      "summary": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed re…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150454",
-        "critical"
-      ]
-    },
-    {
-      "id": "6b4fb141233552f9",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150428: A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
-      "published": "2026-12-12T19:19:46Z",
-      "summary": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely. The vendor w…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150428",
-        "critical"
-      ]
-    },
-    {
-      "id": "5f179979e62d959d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-130877: A flaw was found in external-secrets-operator. This issue allows privilege escalation when…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
-      "published": "2026-12-12T19:19:44Z",
-      "summary": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled…",
-      "tags": [
-        "CVE",
-        "CVE-2026-130877",
-        "critical"
-      ]
-    },
-    {
-      "id": "b143a4d62c537a79",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150684: Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684",
-      "published": "2026-12-12T17:19:30Z",
-      "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled. Attackers can delete or re-key their trust entry, re-encode certificate signatures, abuse metrics c…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150684",
-        "critical"
-      ]
-    },
-    {
-      "id": "c91615dee3c949cf",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150683: Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
-      "published": "2026-12-12T17:19:30Z",
-      "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests. Attackers can send requests targeting instances on another member w…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150683",
-        "critical"
-      ]
-    },
-    {
-      "id": "02c5d7ea2ca86d2a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150649: Letta through 0.16.8 contains an insecure default configuration in compose.yaml that expos…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
-      "published": "2026-12-12T17:19:23Z",
-      "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and sec…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150649",
-        "critical"
-      ]
-    },
-    {
-      "id": "60208c862fdd8370",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150421: A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150421",
-      "published": "2026-12-12T17:19:19Z",
-      "summary": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been m…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150421",
-        "critical"
-      ]
-    },
-    {
-      "id": "c14b5f9d1a0c6ed2",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2025-8387: The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing fi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387",
-      "published": "2026-12-12T10:19:00Z",
-      "summary": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the…",
-      "tags": [
-        "CVE",
-        "CVE-2025-8387",
-        "critical"
-      ]
-    },
-    {
-      "id": "cf7b297cf80227e6",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150514: Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerabil…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514",
-      "published": "2026-12-12T01:17:12Z",
-      "summary": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned PO…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150514",
-        "critical"
-      ]
-    },
-    {
-      "id": "bad65c84aead6f98",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150443: tedious from 1.3.0 before 20.4.2 contains an SQL injection vulnerability that allows attac…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150443",
-      "published": "2026-12-11T21:20:42Z",
-      "summary": "tedious from 1.3.0 before 20.4.2 contains an SQL injection vulnerability that allows attackers to inject T-SQL by supplying column names containing unescaped closing brackets to BulkLoad.addColumn(). When applications derive column names from attacker input, a ']' prematurely clo…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150443",
-        "critical"
-      ]
-    },
-    {
-      "id": "2f5e052857051ceb",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150350: Incus before 7.7.0 contains an authorization bypass vulnerability that allows restricted c…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150350",
-      "published": "2026-12-11T20:18:36Z",
-      "summary": "Incus before 7.7.0 contains an authorization bypass vulnerability that allows restricted clients to create custom volumes in the default project by importing instance backups declaring dependent disk volumes. Attackers in projects with features.storage.volumes disabled can bypass…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150350",
-        "critical"
-      ]
-    },
-    {
-      "id": "84e1a67e642e9e60",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150346: Incus before 7.7.0 fails to enforce the block.create_options restriction on instance root…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150346",
-      "published": "2026-12-11T20:18:35Z",
-      "summary": "Incus before 7.7.0 fails to enforce the block.create_options restriction on instance root volumes, allowing restricted project users to pass arguments to a root-run filesystem formatter. Attackers can set the option through root disk initial. values, crafted instance backups, or…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150346",
-        "critical"
-      ]
-    },
-    {
-      "id": "4378c5fc58ce725a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150340: Incus before 7.7.0 contains a path traversal and symlink-following vulnerability that allo…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150340",
-      "published": "2026-12-11T20:18:34Z",
-      "summary": "Incus before 7.7.0 contains a path traversal and symlink-following vulnerability that allows project-scoped clients to read and write arbitrary host files as root through backups, image publishing, storage volumes and migration. Attackers can swap directories for symlinks during…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150340",
-        "critical"
-      ]
-    },
-    {
-      "id": "be4d362ac2f452bc",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150342: Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricte…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150342",
-      "published": "2026-12-11T20:18:34Z",
-      "summary": "Incus before 7.7.0 contains multiple certificate trust handling flaws that allow restricted or revoked TLS clients to gain unrestricted access to the server. Attackers can renew certificates mid-request, edit their own project restrictions, or spoof cluster forwarding identity he…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150342",
-        "critical"
-      ]
-    },
-    {
-      "id": "af4c728a1613cc42",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150338: Incus before 7.7.0 contains a configuration injection vulnerability that allows clients to…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150338",
-      "published": "2026-12-11T20:18:33Z",
-      "summary": "Incus before 7.7.0 contains a configuration injection vulnerability that allows clients to bypass project restrictions by shipping a liblxc configuration file in an image or backup volume. Attackers can create a container from a crafted image, even in restricted projects, or race…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150338",
-        "critical"
-      ]
-    },
-    {
-      "id": "a802e195e5c281cd",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150336: Incus before 7.7.0 contains a file API and SFTP helper that enters an instance's root file…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150336",
-      "published": "2026-12-11T20:18:32Z",
-      "summary": "Incus before 7.7.0 contains a file API and SFTP helper that enters an instance's root filesystem before the C library finishes initializing, so locale and name service modules are loaded from instance-controlled files by a root process on the host. A project-restricted client can…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150336",
-        "critical"
-      ]
-    },
-    {
-      "id": "35b54a5baba5aa78",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150330: Incus before 7.7.0 contains improper restriction checks on NICs, networks, zones and ACLs…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150330",
-      "published": "2026-12-11T20:18:29Z",
-      "summary": "Incus before 7.7.0 contains improper restriction checks on NICs, networks, zones and ACLs that allow restricted project clients and instance root users to manipulate host interfaces and other projects' networks. Attackers can set a crafted NIC host_name to inject host nftables ru…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150330",
-        "critical"
-      ]
-    },
-    {
-      "id": "db0f2f74cf8b4102",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150320: Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted pr…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150320",
-      "published": "2026-12-11T20:18:24Z",
-      "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted project users to read and write host devices by opening device nodes through the root file transfer helper. Attackers can import images or backups containing block or character device nodes, t…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150320",
-        "critical"
-      ]
-    },
-    {
-      "id": "f76091f60bd6d489",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-150314: Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted cl…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150314",
-      "published": "2026-12-11T20:18:21Z",
-      "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted clients, incus-user local users, or OCI image authors to execute code as host root by injecting environment variables into the privileged container start helper. Attackers can set PATH through…",
-      "tags": [
-        "CVE",
-        "CVE-2026-150314",
-        "critical"
-      ]
-    },
-    {
       "id": "0338ff82f9ec236f",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -358,20 +476,6 @@
       "published": "2026-12-11T18:57:58Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "920b071c79d97990",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-137331: vBulletin before 6.2.2 Patch Level 2, 6.2.3 Patch Level 2 and 6.2.4 Patch Level 2 contains…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137331",
-      "published": "2026-12-11T15:19:08Z",
-      "summary": "vBulletin before 6.2.2 Patch Level 2, 6.2.3 Patch Level 2 and 6.2.4 Patch Level 2 contains a type juggling vulnerability in validateDelete() that allows unauthenticated guests to bypass delete permission checks. Attackers can send a nodeid with an appended letter to content delet…",
-      "tags": [
-        "CVE",
-        "CVE-2026-137331",
-        "critical"
       ]
     },
     {
@@ -411,48 +515,6 @@
       ]
     },
     {
-      "id": "f6ee1a43ad55fcbf",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144346: The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Ob…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144346",
-      "published": "2026-12-11T09:17:43Z",
-      "summary": "The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 2.5.3 via deserialization of untrusted input in the appointment booking submission. The public booking-form endpoint is reachable without…",
-      "tags": [
-        "CVE",
-        "CVE-2026-144346",
-        "critical"
-      ]
-    },
-    {
-      "id": "a398175f9714e8ac",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-149991: Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.S…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149991",
-      "published": "2026-12-11T00:17:21Z",
-      "summary": "Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthenticated remote attackers to bypass route IPBlockedList restrictions by connecting over dual-stack listeners. Kestrel reports blocked IPv4 clients as IPv4-mapped I…",
-      "tags": [
-        "CVE",
-        "CVE-2026-149991",
-        "critical"
-      ]
-    },
-    {
-      "id": "17d5d0b4e36bb84f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-149967: Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget()…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149967",
-      "published": "2026-12-11T00:17:17Z",
-      "summary": "Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API key with target creation rights can bind a resource to another org…",
-      "tags": [
-        "CVE",
-        "CVE-2026-149967",
-        "critical"
-      ]
-    },
-    {
       "id": "c0d91ec868b76308",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -477,20 +539,6 @@
       ]
     },
     {
-      "id": "b2a6c688b4ff4706",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-139933: Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthor…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933",
-      "published": "2026-12-10T22:20:31Z",
-      "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
-      "tags": [
-        "CVE",
-        "CVE-2026-139933",
-        "critical"
-      ]
-    },
-    {
       "id": "bb433345cad3acdf",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -501,20 +549,6 @@
         "CVE-2026-105519",
         "CVE-2026-142748",
         "research"
-      ]
-    },
-    {
-      "id": "058e4935df0bf7fb",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-28334: SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28334",
-      "published": "2026-12-10T19:21:49Z",
-      "summary": "SolarWinds Web Help Desk was found to be affected by a remote code execution vulnerability when an injected malicious payload is processed by the application. User authentication with admin privileges is required.",
-      "tags": [
-        "CVE",
-        "CVE-2026-28334",
-        "critical"
       ]
     },
     {
@@ -1256,18 +1290,6 @@
       ]
     },
     {
-      "id": "eaf1c02649a94fcb",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Defense Critical Infrastructure Community Coordination Guide",
-      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-      "published": "2026-12-02T12:00:00Z",
-      "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. This guide, developed by the U.S. Arm…",
-      "tags": [
-        "advisory"
-      ]
-    },
-    {
       "id": "b2386849d95cb0f7",
       "source": "cert-fr-alerte",
       "source_name": "CERT-FR Alertes",
@@ -1363,28 +1385,6 @@
       "tags": [
         "KEV",
         "CVE-2026-125160"
-      ]
-    },
-    {
-      "id": "3f9daa7d306ec37d",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33556",
-      "published": "2026-11-29T21:02:10Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "8754918e77039c9a",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33544",
-      "published": "2026-11-29T09:24:12Z",
-      "tags": [
-        "research"
       ]
     },
     {
@@ -2252,30 +2252,6 @@
       "url": "https://www.ncsc.gov.uk/guidance/adversary-simulation-what-you-need-to-know",
       "published": "2026-09-17T12:00:00Z",
       "summary": "Adversary simulation ('red teaming') tests your ability to prevent, detect and respond to cyber attacks.",
-      "tags": [
-        "guidance"
-      ]
-    },
-    {
-      "id": "1161fa9309e3d7e8",
-      "source": "ncsc-uk",
-      "source_name": "NCSC UK",
-      "title": "UK and allies expose spyware used by Iranian state actors to target dissidents, activists and journalists",
-      "url": "https://www.ncsc.gov.uk/news/uk-allies-expose-spyware-iranian-state-actors-target-dissidents-activists-journalists",
-      "published": "2026-09-15T12:00:00Z",
-      "summary": "UK and allies provide advice to help organisations and individuals at risk detect and counter the threat from CHOSEN BRICK malware.",
-      "tags": [
-        "guidance"
-      ]
-    },
-    {
-      "id": "30487ba77b58e874",
-      "source": "ncsc-uk",
-      "source_name": "NCSC UK",
-      "title": "Iranian cyber targeting of dissidents, activists and journalists",
-      "url": "https://www.ncsc.gov.uk/news/iranian-cyber-targeting-of-dissidents-activists-and-journalists",
-      "published": "2026-09-15T12:00:00Z",
-      "summary": "Advisory on CHOSEN BRICK malware, including technical analysis and advice to help individuals and organisations protect themselves.",
       "tags": [
         "guidance"
       ]
