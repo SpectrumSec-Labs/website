@@ -1,7 +1,74 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T06:10:12Z",
+  "generated": "2026-12-17T13:30:04Z",
   "items": [
+    {
+      "id": "7e57918fe9d90ee5",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33596",
+      "published": "2026-12-17T11:41:08Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "1e73b9a2c1a9583b",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-154160: A vulnerability was identified in D-Link DIR-615 5.11RU. This vulnerability affects the fu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154160",
+      "published": "2026-12-16T23:17:49Z",
+      "summary": "A vulnerability was identified in D-Link DIR-615 5.11RU. This vulnerability affects the function FUN_0042cf54 of the file /sbin/httpd of the component HTTP Request Handler. The manipulation of the argument SOAPAction leads to buffer overflow. The attack is possible to be carried…",
+      "tags": [
+        "CVE",
+        "CVE-2026-154160",
+        "critical"
+      ]
+    },
+    {
+      "id": "70a3ce34bb7b0ccf",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-154632: Source review identified potential credential disclosure in 3scale Operator. Tenant-contro…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154632",
+      "published": "2026-12-16T22:22:28Z",
+      "summary": "Source review identified potential credential disclosure in 3scale Operator. Tenant-controlled resource references can make the operator read credentials from another namespace and send them to a tenant-selected endpoint, including through Tenant master credential configuration…",
+      "tags": [
+        "CVE",
+        "CVE-2026-154632",
+        "critical"
+      ]
+    },
+    {
+      "id": "e85d976ee2395540",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-28706: An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20. Su…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-28706",
+      "published": "2026-12-16T21:22:31Z",
+      "summary": "An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20. Successful recovery of `/etc/shadow` enables an attacker to crack the cryptographically weak password hash to the root account, shared across devices. An attacker can authenticate with default…",
+      "tags": [
+        "CVE",
+        "CVE-2026-28706",
+        "critical"
+      ]
+    },
+    {
+      "id": "c39e155d9e377b92",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-154143: A vulnerability has been found in HestiaCP up to 1.10.5. This affects the function is_form…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154143",
+      "published": "2026-12-16T21:22:21Z",
+      "summary": "A vulnerability has been found in HestiaCP up to 1.10.5. This affects the function is_format_valid of the file func/main.sh of the component Web Domain Proxy. The manipulation of the argument v_proxy_ext leads to os command injection. Remote exploitation of the attack is possible…",
+      "tags": [
+        "CVE",
+        "CVE-2026-154143",
+        "critical"
+      ]
+    },
     {
       "id": "587fc75f26b0d311",
       "source": "nvd-recent",
@@ -699,62 +766,6 @@
       "tags": [
         "CVE",
         "CVE-2026-152697",
-        "critical"
-      ]
-    },
-    {
-      "id": "97167fe1d1555827",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-152603: A vulnerability was detected in D-Link DIR-629 1.03.B01_CN. This issue affects the functio…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152603",
-      "published": "2026-12-15T18:18:15Z",
-      "summary": "A vulnerability was detected in D-Link DIR-629 1.03.B01_CN. This issue affects the function pigwidgeoncgi_main of the file /htdocs/webinc/wand.php of the component WAND Protocol Handler. The manipulation of the argument service results in os command injection. The attack can be e…",
-      "tags": [
-        "CVE",
-        "CVE-2026-152603",
-        "critical"
-      ]
-    },
-    {
-      "id": "58957711bc3b66dd",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-112349: Imperial College London WACC Reference Compiler, as deployed prior to the December 2026 sa…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112349",
-      "published": "2026-12-15T17:17:48Z",
-      "summary": "Imperial College London WACC Reference Compiler, as deployed prior to the December 2026 sandboxing of emulated programs, runs user-submitted programs in the Emulate output mode of its /compile/plain HTTP API without isolating them from the host, which allows a remote unauthentica…",
-      "tags": [
-        "CVE",
-        "CVE-2026-112349",
-        "critical"
-      ]
-    },
-    {
-      "id": "d6b89bb02467df2d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-152638: EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in the thumbrename r…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152638",
-      "published": "2026-12-15T16:19:01Z",
-      "summary": "EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in the thumbrename rename callback that lets Telegram users move files outside their download directory. Attackers can reply with crafted filenames passed unsanitized to shutil.move() and send_file() to overwri…",
-      "tags": [
-        "CVE",
-        "CVE-2026-152638",
-        "critical"
-      ]
-    },
-    {
-      "id": "4dbbcb06b3982138",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-152164: A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152164",
-      "published": "2026-12-15T16:18:57Z",
-      "summary": "A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in os command injection. The attack can be…",
-      "tags": [
-        "CVE",
-        "CVE-2026-152164",
         "critical"
       ]
     },
@@ -1576,17 +1587,6 @@
       "tags": [
         "KEV",
         "CVE-2026-87887"
-      ]
-    },
-    {
-      "id": "27076f3a4b4bf084",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-      "url": "https://isc.sans.edu/diary/rss/33570",
-      "published": "2026-12-02T20:15:39Z",
-      "tags": [
-        "research"
       ]
     },
     {
