@@ -1,7 +1,105 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T05:38:36Z",
+  "generated": "2026-12-18T13:02:48Z",
   "items": [
+    {
+      "id": "884a8551b1b5ce68",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-138673: Missing authentication for critical function vulnerability in EticSoft Bilgi Teknolojileri…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138673",
+      "published": "2026-12-18T12:18:43Z",
+      "summary": "Missing authentication for critical function vulnerability in EticSoft Bilgi Teknolojileri Anonim Şirketi SanalPosPRO PrestaShop Payment Module allows Authentication Bypass. This issue affects SanalPosPRO PrestaShop Payment Module: from 10.1.0 before 10.1.1.",
+      "tags": [
+        "CVE",
+        "CVE-2026-138673",
+        "critical"
+      ]
+    },
+    {
+      "id": "a2ce85bc19f98e76",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155295: A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impa…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295",
+      "published": "2026-12-18T11:17:57Z",
+      "summary": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remot…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155295",
+        "critical"
+      ]
+    },
+    {
+      "id": "831818d8fa517b3f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155294: A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affec…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155294",
+      "published": "2026-12-18T11:17:57Z",
+      "summary": "A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affects some unknown processing of the file /cgi-bin/cstecgi.cgi?t=app of the component shttpd. Executing a manipulation of the argument p can lead to authentication bypass using alternate channe…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155294",
+        "critical"
+      ]
+    },
+    {
+      "id": "d303a2993ea454a9",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-154903: A flaw was found in the Red Hat eBPF Manager Operator (bpfman). When the operator is insta…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154903",
+      "published": "2026-12-18T10:17:58Z",
+      "summary": "A flaw was found in the Red Hat eBPF Manager Operator (bpfman). When the operator is installed through Operator Lifecycle Manager (OLM) v0 on clusters with role aggregation enabled, a user holding namespace-scoped edit or admin permissions inherits the ability to create BpfApplic…",
+      "tags": [
+        "CVE",
+        "CVE-2026-154903",
+        "critical"
+      ]
+    },
+    {
+      "id": "3bffd3ee191a111d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155219: A flaw has been found in Linksys LN1400, MBE7000 and MX6200 1.0.14. Affected is the functi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155219",
+      "published": "2026-12-18T08:17:49Z",
+      "summary": "A flaw has been found in Linksys LN1400, MBE7000 and MX6200 1.0.14. Affected is the function stopBlinkingNodeLed of the file setup.lua of the component JNAP StopBlinkingNodeLed. This manipulation of the argument delayTimer causes os command injection. It is possible to initiate t…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155219",
+        "critical"
+      ]
+    },
+    {
+      "id": "a0e3f4703fa312b2",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155218: A vulnerability was detected in Tenda HG9 and HG10 56.1.1.11. This impacts the function fo…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155218",
+      "published": "2026-12-18T08:17:48Z",
+      "summary": "A vulnerability was detected in Tenda HG9 and HG10 56.1.1.11. This impacts the function formImportOMCIShell of the component Boa. The manipulation of the argument File results in os command injection. The attack may be performed from remote. The exploit is now public and may be u…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155218",
+        "critical"
+      ]
+    },
+    {
+      "id": "be8bd0960685be5f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155217: A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affect…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155217",
+      "published": "2026-12-18T07:17:49Z",
+      "summary": "A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The e…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155217",
+        "critical"
+      ]
+    },
     {
       "id": "592878c74c8266f4",
       "source": "nvd-recent",
@@ -459,6 +557,20 @@
       ]
     },
     {
+      "id": "f54d42cc6d2d8a61",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-154329: A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster L…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154329",
+      "published": "2026-12-16T21:22:25Z",
+      "summary": "A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator reconciles it using its own cluster-wide p…",
+      "tags": [
+        "CVE",
+        "CVE-2026-154329",
+        "critical"
+      ]
+    },
+    {
       "id": "c39e155d9e377b92",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -554,34 +666,6 @@
       ]
     },
     {
-      "id": "b763bb3830026b56",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-153405: A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153405",
-      "published": "2026-12-16T14:20:10Z",
-      "summary": "A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The exploit has been publicly disclosed and may be util…",
-      "tags": [
-        "CVE",
-        "CVE-2026-153405",
-        "critical"
-      ]
-    },
-    {
-      "id": "60b41f43703f941d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-121878: A vulnerability has been identified in SICAM FSI Manager (All versions < V1.5.0). Hard-Cod…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121878",
-      "published": "2026-12-16T14:19:59Z",
-      "summary": "A vulnerability has been identified in SICAM FSI Manager (All versions < V1.5.0). Hard-Coded Credentials Authentication Bypass which could allow an unauthenticated remote attacker to execute arbitrary code",
-      "tags": [
-        "CVE",
-        "CVE-2026-121878",
-        "critical"
-      ]
-    },
-    {
       "id": "5d490b5b0726077f",
       "source": "cisa-advisories",
       "source_name": "CISA Cybersecurity Advisories",
@@ -605,76 +689,6 @@
       "summary": "How the NCSC will help organisations renew focus on PQC migration.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "f50693e6e95a8247",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-153349: A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153349",
-      "published": "2026-12-16T11:18:04Z",
-      "summary": "A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issue is some unknown functionality of the file /goform/fast_setting_internet_set of the component httpd. Such manipulation of the argument mac/staticIp leads to os command injection. The attack…",
-      "tags": [
-        "CVE",
-        "CVE-2026-153349",
-        "critical"
-      ]
-    },
-    {
-      "id": "f93d6412c7dbe6e6",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-133427: The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133427",
-      "published": "2026-12-16T09:17:45Z",
-      "summary": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the request's 'openid.claimed_id' parameter, and not stopping when th…",
-      "tags": [
-        "CVE",
-        "CVE-2026-133427",
-        "critical"
-      ]
-    },
-    {
-      "id": "5995f1498bedbbe1",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-141463: The LocalFonts plugin for WordPress is vulnerable to Arbitrary File Upload in all versions…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141463",
-      "published": "2026-12-16T08:19:17Z",
-      "summary": "The LocalFonts plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.0.1 via the lgfl_process_google_font function. This is due to substring-only URL validation that checks only for the literal string 'fonts.googleapis.com/css' anywhe…",
-      "tags": [
-        "CVE",
-        "CVE-2026-141463",
-        "critical"
-      ]
-    },
-    {
-      "id": "7f13550323ed692f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-145201: The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitr…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145201",
-      "published": "2026-12-16T04:17:47Z",
-      "summary": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.2.24 via the getTemplate function. This is due to missing capability checks on the media.dropupload and configuration.mailpreview AJAX…",
-      "tags": [
-        "CVE",
-        "CVE-2026-145201",
-        "critical"
-      ]
-    },
-    {
-      "id": "78e36330f7175aa9",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-135648: The User Frontend – Membership, User Registration, User Profile, User Directory & Content…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135648",
-      "published": "2026-12-16T04:17:45Z",
-      "summary": "The User Frontend – Membership, User Registration, User Profile, User Directory & Content Restriction with Frontend Post Submission plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 4.3.15 This is due to an asymm…",
-      "tags": [
-        "CVE",
-        "CVE-2026-135648",
-        "critical"
       ]
     },
     {
@@ -974,20 +988,6 @@
       "tags": [
         "KEV",
         "CVE-2022-26771"
-      ]
-    },
-    {
-      "id": "0585732f30c1c1b5",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-152979: mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability th…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152979",
-      "published": "2026-12-15T22:20:17Z",
-      "summary": "mcp-atlassian from 0.22.0 before 0.23.1 contains an authentication bypass vulnerability that allows unauthenticated attackers to execute tools because UserTokenMiddleware never matches the /sse and /messages paths under SSE transport. With ALLOW_GLOBAL_CRED_FALLBACK enabled, atta…",
-      "tags": [
-        "CVE",
-        "CVE-2026-152979",
-        "critical"
       ]
     },
     {
