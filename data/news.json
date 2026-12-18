@@ -1,7 +1,102 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T22:16:38Z",
+  "generated": "2026-12-18T05:38:36Z",
   "items": [
+    {
+      "id": "592878c74c8266f4",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155183: A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155183",
+      "published": "2026-12-18T01:17:51Z",
+      "summary": "A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function sub_14914 of the file /cgi-bin/mainfunction.cgi. This manipulation of the argument mac_addr causes command injection. The attack is possible to be carried out remotely. The exp…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155183",
+        "critical"
+      ]
+    },
+    {
+      "id": "70f28efd81560d5d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155182: A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155182",
+      "published": "2026-12-18T01:17:51Z",
+      "summary": "A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The attack can be executed remotely. The exploit has been relea…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155182",
+        "critical"
+      ]
+    },
+    {
+      "id": "c55d814f2f59d287",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155181: A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAP…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181",
+      "published": "2026-12-18T01:17:50Z",
+      "summary": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly a…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155181",
+        "critical"
+      ]
+    },
+    {
+      "id": "91b78feda1ea927d",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "published": "2026-12-18T01:04:20Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "9ccd91bd671c8daf",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155178: A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the fun…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155178",
+      "published": "2026-12-18T00:17:47Z",
+      "summary": "A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-based buffer overflow. The attack may be initiated remotely…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155178",
+        "critical"
+      ]
+    },
+    {
+      "id": "90f09624a55698c1",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-125148: Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125148",
+      "published": "2026-12-17T23:19:14Z",
+      "summary": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-125148",
+        "critical"
+      ]
+    },
+    {
+      "id": "bbf19d1f39feccb6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-122186: Improper neutralization of special elements used in an sql command ('sql injection') in Mi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122186",
+      "published": "2026-12-17T23:18:24Z",
+      "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+      "tags": [
+        "CVE",
+        "CVE-2026-122186",
+        "critical"
+      ]
+    },
     {
       "id": "d238393f23c52523",
       "source": "nvd-recent",
@@ -896,90 +991,6 @@
       ]
     },
     {
-      "id": "aca26eb58cf32586",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-152952: mcp-atlassian before 0.24.1 contains a path injection and SSRF vulnerability that allows t…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152952",
-      "published": "2026-12-15T22:20:10Z",
-      "summary": "mcp-atlassian before 0.24.1 contains a path injection and SSRF vulnerability that allows tool callers to make authenticated requests by supplying an unvalidated attachment_id to confluence_download_attachment. Attackers can use ../ sequences to read arbitrary Confluence REST path…",
-      "tags": [
-        "CVE",
-        "CVE-2026-152952",
-        "critical"
-      ]
-    },
-    {
-      "id": "bd4dd89ab8b461ab",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-127581: Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospit…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127581",
-      "published": "2026-12-15T22:19:36Z",
-      "summary": "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera Servlet). Supported versions that are affected are 5.6.27.0-5.6.27.9 and 5.6.28.0-5.6.28.3. Easily exploitable vulnerability allows low privileged attack…",
-      "tags": [
-        "CVE",
-        "CVE-2026-127581",
-        "critical"
-      ]
-    },
-    {
-      "id": "d0f1b5d1845296fe",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-127583: Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (compo…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583",
-      "published": "2026-12-15T22:19:36Z",
-      "summary": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules). The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Ca…",
-      "tags": [
-        "CVE",
-        "CVE-2026-127583",
-        "critical"
-      ]
-    },
-    {
-      "id": "3191307feed1c918",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-127506: Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions t…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506",
-      "published": "2026-12-15T22:19:24Z",
-      "summary": "Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions that are affected are 19.3-19.33, 21.3-21.24 and 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle…",
-      "tags": [
-        "CVE",
-        "CVE-2026-127506",
-        "critical"
-      ]
-    },
-    {
-      "id": "9b739bae86b5d9c2",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-127505: Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Da…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127505",
-      "published": "2026-12-15T22:19:24Z",
-      "summary": "Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless (component: ADBS Docker Image). Supported versions that are affected are 26.9.4.1-26ai and 26.9.4.2. Easily exploitable vulnerability allows high privileged attacker with n…",
-      "tags": [
-        "CVE",
-        "CVE-2026-127505",
-        "critical"
-      ]
-    },
-    {
-      "id": "6753305173f606f8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-127470: Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Se…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470",
-      "published": "2026-12-15T22:19:19Z",
-      "summary": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to c…",
-      "tags": [
-        "CVE",
-        "CVE-2026-127470",
-        "critical"
-      ]
-    },
-    {
       "id": "536d5ce90f24c674",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -1597,17 +1608,6 @@
       "summary": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "dd307607f7cac9c1",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33546",
-      "published": "2026-12-03T03:17:01Z",
-      "tags": [
-        "research"
       ]
     },
     {
