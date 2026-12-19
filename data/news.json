@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T22:12:28Z",
+  "generated": "2026-12-19T05:28:55Z",
   "items": [
     {
       "id": "be16d27bbf831c96",
@@ -17,20 +17,6 @@
       ]
     },
     {
-      "id": "e8427e5ecf70a244",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155912: LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS comman…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
-      "published": "2026-12-18T21:18:27Z",
-      "summary": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update act…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155912",
-        "critical"
-      ]
-    },
-    {
       "id": "d0d32712ba055a83",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -41,6 +27,20 @@
       "tags": [
         "CVE",
         "CVE-2026-155911",
+        "critical"
+      ]
+    },
+    {
+      "id": "e8427e5ecf70a244",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155912: LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS comman…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
+      "published": "2026-12-18T21:18:27Z",
+      "summary": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update act…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155912",
         "critical"
       ]
     },
