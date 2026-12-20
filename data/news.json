@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-19T05:28:55Z",
+  "generated": "2026-12-20T12:39:18Z",
   "items": [
     {
       "id": "be16d27bbf831c96",
@@ -2243,18 +2243,6 @@
         "CVE-2026-88779",
         "FR",
         "alert"
-      ]
-    },
-    {
-      "id": "b6d406ece8bb58b3",
-      "source": "ncsc-uk",
-      "source_name": "NCSC UK",
-      "title": "One does not simply defend agentically",
-      "url": "https://www.ncsc.gov.uk/blogs/one-does-not-simply-defend-agentically",
-      "published": "2026-09-21T12:00:00Z",
-      "summary": "Defenders can’t use AI in the same way attackers can, but there’s much they can do to unlock the potential of agentic cyber defence.",
-      "tags": [
-        "guidance"
       ]
     }
   ]
