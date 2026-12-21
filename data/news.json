@@ -1,7 +1,21 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T21:46:42Z",
+  "generated": "2026-12-21T05:55:32Z",
   "items": [
+    {
+      "id": "a20f98888626a2b8",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-91974: xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authenticatio…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91974",
+      "published": "2026-12-20T23:16:05Z",
+      "summary": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with…",
+      "tags": [
+        "CVE",
+        "CVE-2026-91974",
+        "critical"
+      ]
+    },
     {
       "id": "c3e3da21abc33c1b",
       "source": "nvd-recent",
@@ -17,16 +31,16 @@
       ]
     },
     {
-      "id": "e86bc0ebbd722611",
+      "id": "a9e06ff6fc5d0136",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156192: A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects th…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156192",
+      "title": "CVE-2026-156190: A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown pa…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190",
       "published": "2026-12-20T21:17:18Z",
-      "summary": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was c…",
+      "summary": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The vendor was contacted early about this disclosure but did…",
       "tags": [
         "CVE",
-        "CVE-2026-156192",
+        "CVE-2026-156190",
         "critical"
       ]
     },
@@ -45,16 +59,16 @@
       ]
     },
     {
-      "id": "a9e06ff6fc5d0136",
+      "id": "e86bc0ebbd722611",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156190: A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown pa…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190",
+      "title": "CVE-2026-156192: A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects th…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156192",
       "published": "2026-12-20T21:17:18Z",
-      "summary": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The vendor was contacted early about this disclosure but did…",
+      "summary": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was c…",
       "tags": [
         "CVE",
-        "CVE-2026-156190",
+        "CVE-2026-156192",
         "critical"
       ]
     },
@@ -143,20 +157,6 @@
       ]
     },
     {
-      "id": "a59818e8fb2534c3",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155990: A security flaw has been discovered in Linksys MR6350 1.1.3.216943. Affected is the functi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155990",
-      "published": "2026-12-20T21:16:29Z",
-      "summary": "A security flaw has been discovered in Linksys MR6350 1.1.3.216943. Affected is the function BTRequestGetSmartConnectStatus of the component JNAP btsmartconnect. The manipulation of the argument pin results in os command injection. The attack may be performed from remote. The exp…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155990",
-        "critical"
-      ]
-    },
-    {
       "id": "20cfee324da626ef",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -167,6 +167,20 @@
       "tags": [
         "CVE",
         "CVE-2026-155989",
+        "critical"
+      ]
+    },
+    {
+      "id": "a59818e8fb2534c3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155990: A security flaw has been discovered in Linksys MR6350 1.1.3.216943. Affected is the functi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155990",
+      "published": "2026-12-20T21:16:29Z",
+      "summary": "A security flaw has been discovered in Linksys MR6350 1.1.3.216943. Affected is the function BTRequestGetSmartConnectStatus of the component JNAP btsmartconnect. The manipulation of the argument pin results in os command injection. The attack may be performed from remote. The exp…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155990",
         "critical"
       ]
     },
@@ -213,6 +227,20 @@
       ]
     },
     {
+      "id": "8546996b3f6342b0",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155980: A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the fun…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155980",
+      "published": "2026-12-20T21:16:27Z",
+      "summary": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155980",
+        "critical"
+      ]
+    },
+    {
       "id": "859332ca6ca37c25",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -227,16 +255,16 @@
       ]
     },
     {
-      "id": "8546996b3f6342b0",
+      "id": "252a40e609ce3dcb",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155980: A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the fun…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155980",
-      "published": "2026-12-20T21:16:27Z",
-      "summary": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The…",
+      "title": "CVE-2026-155968: A flaw has been found in DrayTek Vigor2960 1.5.1.6. This impacts the function delete_wlan_…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155968",
+      "published": "2026-12-20T21:16:24Z",
+      "summary": "A flaw has been found in DrayTek Vigor2960 1.5.1.6. This impacts the function delete_wlan_profile of the file mainfunction.cgi. This manipulation of the argument profile_number/previous_number causes os command injection. Remote exploitation of the attack is possible. The exploit…",
       "tags": [
         "CVE",
-        "CVE-2026-155980",
+        "CVE-2026-155968",
         "critical"
       ]
     },
@@ -269,16 +297,16 @@
       ]
     },
     {
-      "id": "252a40e609ce3dcb",
+      "id": "023f60ec8e201e40",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155968: A flaw has been found in DrayTek Vigor2960 1.5.1.6. This impacts the function delete_wlan_…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155968",
-      "published": "2026-12-20T21:16:24Z",
-      "summary": "A flaw has been found in DrayTek Vigor2960 1.5.1.6. This impacts the function delete_wlan_profile of the file mainfunction.cgi. This manipulation of the argument profile_number/previous_number causes os command injection. Remote exploitation of the attack is possible. The exploit…",
+      "title": "CVE-2026-155966: A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacte…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155966",
+      "published": "2026-12-20T21:16:23Z",
+      "summary": "A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function set_ap_map_config of the file mainfunction.cgi. The manipulation of the argument map_number/previous_number leads to os command injection. The attack may be initiat…",
       "tags": [
         "CVE",
-        "CVE-2026-155968",
+        "CVE-2026-155966",
         "critical"
       ]
     },
@@ -293,20 +321,6 @@
       "tags": [
         "CVE",
         "CVE-2026-155967",
-        "critical"
-      ]
-    },
-    {
-      "id": "023f60ec8e201e40",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155966: A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacte…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155966",
-      "published": "2026-12-20T21:16:23Z",
-      "summary": "A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function set_ap_map_config of the file mainfunction.cgi. The manipulation of the argument map_number/previous_number leads to os command injection. The attack may be initiat…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155966",
         "critical"
       ]
     },
@@ -405,20 +419,6 @@
       "tags": [
         "CVE",
         "CVE-2026-128891",
-        "critical"
-      ]
-    },
-    {
-      "id": "b05e5ab4efa2793c",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155680: GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_par…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155680",
-      "published": "2026-12-18T14:18:14Z",
-      "summary": "GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote unauthenticated attackers to overflow the 8-byte sourceSystemTitle field via unciphered AARQ requests. Attackers can send a crafted AARQ with an oversized calling…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155680",
         "critical"
       ]
     },
