@@ -1,7 +1,368 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T05:55:32Z",
+  "generated": "2026-12-21T15:49:32Z",
   "items": [
+    {
+      "id": "be37758ba19569b7",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156577: Alerta 8.6.0 before 9.1.1 contains a missing authorization vulnerability in the permission…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156577",
+      "published": "2026-12-21T15:38:40Z",
+      "summary": "Alerta 8.6.0 before 9.1.1 contains a missing authorization vulnerability in the permission decorator that lets unauthenticated attackers reach write and admin API routes. When AUTH_REQUIRED and ALLOW_READONLY are enabled, attackers can call routes like DELETE /key/ and PUT /perm/…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156577",
+        "critical"
+      ]
+    },
+    {
+      "id": "efc08aff41f46e49",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156570: gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JS…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156570",
+      "published": "2026-12-21T15:38:38Z",
+      "summary": "gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JSON-RPC endpoint that allows unauthenticated remote attackers to execute shell commands via the shell_execute tool. Attackers can send a tools/call request to containerized deployments lackin…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156570",
+        "critical"
+      ]
+    },
+    {
+      "id": "19b918e11587c08f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156569: Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PA…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156569",
+      "published": "2026-12-21T15:38:38Z",
+      "summary": "Webmin through 2.680 contains an authentication bypass vulnerability in miniserv's full PAM conversation login that allows unauthenticated attackers to forge successful logins via whitespace field injection. Attackers can insert spaces and extra fields into the Host header or use…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156569",
+        "critical"
+      ]
+    },
+    {
+      "id": "efc538942f2eb7e6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156554: Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthen…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156554",
+      "published": "2026-12-21T15:38:35Z",
+      "summary": "Daptin before 0.13.85 contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate administrators by writing to an exposed, unauthenticated Olric cache listener. Attackers can store forged jwt-prefixed tokens that CheckExtractedJWT() accept…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156554",
+        "critical"
+      ]
+    },
+    {
+      "id": "5a062f48fd128111",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156537: Guard Core before 3.13.0 contains an authentication bypass vulnerability in the require_au…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156537",
+      "published": "2026-12-21T15:38:33Z",
+      "summary": "Guard Core before 3.13.0 contains an authentication bypass vulnerability in the require_auth and api_key_auth decorators because validate_auth_header accepts any Bearer or Basic prefixed value without validating credentials. Unauthenticated remote attackers can send arbitrary Bea…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156537",
+        "critical"
+      ]
+    },
+    {
+      "id": "d0990a1147398907",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156532: OpenPanel before 3.16.2 decodes images fetched from caller-supplied URLs in its unauthenti…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156532",
+      "published": "2026-12-21T15:38:30Z",
+      "summary": "OpenPanel before 3.16.2 decodes images fetched from caller-supplied URLs in its unauthenticated /misc/og and /misc/favicon endpoints with sharp (libvips), which selects its decoder by magic bytes despite a Content-Type check. Remote attackers can serve crafted images that trigger…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156532",
+        "critical"
+      ]
+    },
+    {
+      "id": "99170202dce6316a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156530: OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530",
+      "published": "2026-12-21T15:38:29Z",
+      "summary": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback parameters and rebind built-ins under al…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156530",
+        "critical"
+      ]
+    },
+    {
+      "id": "70f5624f9306470b",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156347: A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected ele…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156347",
+      "published": "2026-12-21T15:38:22Z",
+      "summary": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magicid/url leads to os command injection. I…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156347",
+        "critical"
+      ]
+    },
+    {
+      "id": "f8aca9e2e2a4ffb7",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156338: A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156338",
+      "published": "2026-12-21T15:38:15Z",
+      "summary": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the function setPortForwardRules in the library /lib/cste_modules/firewall.so of the component Firewall. Such manipulation of the argument Comment leads to stack-based buffer overflow. It is po…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156338",
+        "critical"
+      ]
+    },
+    {
+      "id": "9e4c1dc7725d2421",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156281: A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknow…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156281",
+      "published": "2026-12-21T15:38:02Z",
+      "summary": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be perfor…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156281",
+        "critical"
+      ]
+    },
+    {
+      "id": "d185792b180f2a78",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156256: A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.21603…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156256",
+      "published": "2026-12-21T15:38:01Z",
+      "summary": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization resu…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156256",
+        "critical"
+      ]
+    },
+    {
+      "id": "7d78099d88e368e5",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+      "url": "https://isc.sans.edu/diary/rss/33644",
+      "published": "2026-12-21T12:07:47Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "640674f927287e9b",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156317: Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156317",
+      "published": "2026-12-21T09:50:55Z",
+      "summary": "Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an ab…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156317",
+        "critical"
+      ]
+    },
+    {
+      "id": "2dbc75bc5dbd1bc5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156316: Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeB…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156316",
+      "published": "2026-12-21T09:50:55Z",
+      "summary": "Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated attackers to take over the Docker host. Attackers can set privilegedMode in CreateProject or privilegedModeOverride in StartBuild to run privileged…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156316",
+        "critical"
+      ]
+    },
+    {
+      "id": "9f0363ddf278d116",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156301: HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compo…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156301",
+      "published": "2026-12-21T09:50:51Z",
+      "summary": "HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication. Unauthenticated network attackers can log in to PostgreSQL as postgres:postgres or connect to password…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156301",
+        "critical"
+      ]
+    },
+    {
+      "id": "9c1958fcfa5f2e51",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156245: A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156245",
+      "published": "2026-12-21T09:50:48Z",
+      "summary": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156245",
+        "critical"
+      ]
+    },
+    {
+      "id": "898154644bc4f343",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156240: A vulnerability was identified in Linksys Velop LN1100 1.0.9.216616. This affects the func…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156240",
+      "published": "2026-12-21T09:50:39Z",
+      "summary": "A vulnerability was identified in Linksys Velop LN1100 1.0.9.216616. This affects the function BTRequestStartSmartConnectClient of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. Such manipulation of the argument setupAP leads to os command injection. Th…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156240",
+        "critical"
+      ]
+    },
+    {
+      "id": "0dd72232ab38b13c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156239: A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616. The impacted element…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156239",
+      "published": "2026-12-21T09:50:38Z",
+      "summary": "A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616. The impacted element is the function BTRequestGetSmartConnectStatus of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. This manipulation of the argument pin causes os command injection…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156239",
+        "critical"
+      ]
+    },
+    {
+      "id": "aedad3f705e86781",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156232: A weakness has been identified in TOTOLINK A3700R 6322. Affected by this issue is the func…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156232",
+      "published": "2026-12-21T09:50:37Z",
+      "summary": "A weakness has been identified in TOTOLINK A3700R 6322. Affected by this issue is the function UploadCustomModule of the file /www/cgi-bin/cstecgi.cgi of the component Custom Module Upload. This manipulation of the argument File causes unrestricted upload. The attack can be initi…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156232",
+        "critical"
+      ]
+    },
+    {
+      "id": "1f287338ddb77707",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156226: A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_0…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156226",
+      "published": "2026-12-21T09:50:35Z",
+      "summary": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
+      "tags": [
+        "CVE",
+        "CVE-2026-156226",
+        "critical"
+      ]
+    },
+    {
+      "id": "d36c56d512ac82e5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156218: A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the fu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156218",
+      "published": "2026-12-21T09:50:33Z",
+      "summary": "A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156218",
+        "critical"
+      ]
+    },
+    {
+      "id": "cd10aad3e38021c4",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156215: A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156215",
+      "published": "2026-12-21T09:50:32Z",
+      "summary": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injection. The attack can be launched remotely. The exploit has bee…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156215",
+        "critical"
+      ]
+    },
+    {
+      "id": "15c5be317f716280",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156212: A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156212",
+      "published": "2026-12-21T09:50:31Z",
+      "summary": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-based buffer overflow. It is possible to initiate the a…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156212",
+        "critical"
+      ]
+    },
+    {
+      "id": "f74b8f91f6432cb1",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156211: A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B202…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156211",
+      "published": "2026-12-21T09:50:31Z",
+      "summary": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument p leads to improper authentication. The attack may be pe…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156211",
+        "critical"
+      ]
+    },
+    {
+      "id": "1da59d94b447f046",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156197: A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted elemen…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156197",
+      "published": "2026-12-21T09:50:28Z",
+      "summary": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the function setDiagnosisCfg of the component Validity_check. Performing a manipulation of the argument ipDoamin results in os command injection. The attack is possible to be carried ou…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156197",
+        "critical"
+      ]
+    },
+    {
+      "id": "227004e13e8766fa",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156196: A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The af…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156196",
+      "published": "2026-12-21T09:50:28Z",
+      "summary": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotel…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156196",
+        "critical"
+      ]
+    },
     {
       "id": "a20f98888626a2b8",
       "source": "nvd-recent",
@@ -69,356 +430,6 @@
       "tags": [
         "CVE",
         "CVE-2026-156192",
-        "critical"
-      ]
-    },
-    {
-      "id": "34eeef4bb764c51a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156125: Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in Login…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156125",
-      "published": "2026-12-20T21:17:06Z",
-      "summary": "Grokability Snipe-IT before 8.8.1 contains an authentication bypass vulnerability in LoginController::loginViaRemoteUser that allows unauthenticated attackers to log in as any user by spoofing HTTP headers. When login_remote_user_header_name is set to an HTTP_-prefixed value, att…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156125",
-        "critical"
-      ]
-    },
-    {
-      "id": "875dc9e20cfebe92",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156112: ToolJet before 4.0.6-LTS contains a server-side request forgery denylist bypass in validat…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156112",
-      "published": "2026-12-20T21:17:04Z",
-      "summary": "ToolJet before 4.0.6-LTS contains a server-side request forgery denylist bypass in validateUrlForSSRF that allows attackers to reach internal addresses using bracketed IPv6 literals. Data-source authors, or anonymous visitors via public apps with client-resolved URLs, can request…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156112",
-        "critical"
-      ]
-    },
-    {
-      "id": "48409b0f7038e791",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156044: AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156044",
-      "published": "2026-12-20T21:16:49Z",
-      "summary": "AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket clients relay forged socketLiveONCallback messages whose html reaches jQuery's element constructor. Attackers can obtain an anonymous WebSocket token and broadcast crafted markup to run Jav…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156044",
-        "critical"
-      ]
-    },
-    {
-      "id": "ffc3cc8f38170ad7",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156043: AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156043",
-      "published": "2026-12-20T21:16:48Z",
-      "summary": "AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping sanitizers fail to handle arrays and double quotes. Unauthenticated attackers obtain anonymous socket tokens and send forged socketUserNotificationCallback or aiSocketMessage messag…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156043",
-        "critical"
-      ]
-    },
-    {
-      "id": "ff410303e77f4de0",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156015: Wallos before 5.11.3 contains an information disclosure vulnerability that allows unauthen…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156015",
-      "published": "2026-12-20T21:16:34Z",
-      "summary": "Wallos before 5.11.3 contains an information disclosure vulnerability that allows unauthenticated attackers to download the SQLite database stored at db/wallos.db inside the web root on Apache deployments. Attackers can request /db/wallos.db to obtain password hashes, plaintext A…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156015",
-        "critical"
-      ]
-    },
-    {
-      "id": "ba9bb8cfde962f2a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155991: A weakness has been identified in Linksys MR6350 up to 1.1.3.216943. Affected by this vuln…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155991",
-      "published": "2026-12-20T21:16:30Z",
-      "summary": "A weakness has been identified in Linksys MR6350 up to 1.1.3.216943. Affected by this vulnerability is the function verify_linksys_header of the file /usr/sbin/fwcc of the component Firmware Update. This manipulation causes improper verification of cryptographic signature. It is…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155991",
-        "critical"
-      ]
-    },
-    {
-      "id": "20cfee324da626ef",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155989: A vulnerability was identified in Linksys MR6350 1.1.3.216612/1.1.3.216943. This impacts a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155989",
-      "published": "2026-12-20T21:16:29Z",
-      "summary": "A vulnerability was identified in Linksys MR6350 1.1.3.216612/1.1.3.216943. This impacts an unknown function of the file /usr/sbin/sct_server. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit is publicly available and…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155989",
-        "critical"
-      ]
-    },
-    {
-      "id": "a59818e8fb2534c3",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155990: A security flaw has been discovered in Linksys MR6350 1.1.3.216943. Affected is the functi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155990",
-      "published": "2026-12-20T21:16:29Z",
-      "summary": "A security flaw has been discovered in Linksys MR6350 1.1.3.216943. Affected is the function BTRequestGetSmartConnectStatus of the component JNAP btsmartconnect. The manipulation of the argument pin results in os command injection. The attack may be performed from remote. The exp…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155990",
-        "critical"
-      ]
-    },
-    {
-      "id": "ed1e4bbbe0e202b3",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155988: A vulnerability was determined in Linksys MR6350 1.1.3.216612/1.1.3.216943. This affects a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155988",
-      "published": "2026-12-20T21:16:29Z",
-      "summary": "A vulnerability was determined in Linksys MR6350 1.1.3.216612/1.1.3.216943. This affects an unknown function of the file /usr/sbin/offline-notifier.cron. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155988",
-        "critical"
-      ]
-    },
-    {
-      "id": "7228da48fdba60ac",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155984: A security vulnerability has been detected in TRENDnet TEW-921DAP 2.18B03. This vulnerabil…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155984",
-      "published": "2026-12-20T21:16:28Z",
-      "summary": "A security vulnerability has been detected in TRENDnet TEW-921DAP 2.18B03. This vulnerability affects unknown code of the file /www/cgi/ssi. The manipulation leads to missing authentication. The attack can be initiated remotely. The exploit has been disclosed publicly and may be…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155984",
-        "critical"
-      ]
-    },
-    {
-      "id": "8214296fbf885b9f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155983: A weakness has been identified in TRENDnet TEW-921DAP up to 2.18B03. This affects the func…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155983",
-      "published": "2026-12-20T21:16:27Z",
-      "summary": "A weakness has been identified in TRENDnet TEW-921DAP up to 2.18B03. This affects the function cloud_user_list_add of the file /www/json/get_func.lua of the component JSON Dispatcher. Executing a manipulation of the argument captive_portal.config.cloud_user_list_add can lead to m…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155983",
-        "critical"
-      ]
-    },
-    {
-      "id": "8546996b3f6342b0",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155980: A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the fun…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155980",
-      "published": "2026-12-20T21:16:27Z",
-      "summary": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155980",
-        "critical"
-      ]
-    },
-    {
-      "id": "859332ca6ca37c25",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155981: A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vuln…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155981",
-      "published": "2026-12-20T21:16:27Z",
-      "summary": "A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pic of the file /www/json/get_func.lua. Such manipulation of the argument url leads to os command injection. The attack may be performed from remote. The e…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155981",
-        "critical"
-      ]
-    },
-    {
-      "id": "252a40e609ce3dcb",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155968: A flaw has been found in DrayTek Vigor2960 1.5.1.6. This impacts the function delete_wlan_…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155968",
-      "published": "2026-12-20T21:16:24Z",
-      "summary": "A flaw has been found in DrayTek Vigor2960 1.5.1.6. This impacts the function delete_wlan_profile of the file mainfunction.cgi. This manipulation of the argument profile_number/previous_number causes os command injection. Remote exploitation of the attack is possible. The exploit…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155968",
-        "critical"
-      ]
-    },
-    {
-      "id": "4b6d53d7c39131a6",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155970: A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155970",
-      "published": "2026-12-20T21:16:24Z",
-      "summary": "A vulnerability was found in MitraStar GPT-2741GNAC ES_g8.10_110WVI0b47. Affected by this vulnerability is an unknown functionality of the file mhs_diagnose.cgi of the component minihttpd_root. Performing a manipulation of the argument diagAddr results in os command injection. Th…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155970",
-        "critical"
-      ]
-    },
-    {
-      "id": "be5bce66470a85e2",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155969: A vulnerability has been found in DrayTek Vigor2960 1.5.1.6. Affected is the function setS…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155969",
-      "published": "2026-12-20T21:16:24Z",
-      "summary": "A vulnerability has been found in DrayTek Vigor2960 1.5.1.6. Affected is the function setSWMOption of the file /cgi-bin/mainfunction.cgi of the component Switch Management. Such manipulation of the argument mac_addr leads to command injection. The attack can be executed remotely…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155969",
-        "critical"
-      ]
-    },
-    {
-      "id": "023f60ec8e201e40",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155966: A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacte…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155966",
-      "published": "2026-12-20T21:16:23Z",
-      "summary": "A security vulnerability has been detected in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function set_ap_map_config of the file mainfunction.cgi. The manipulation of the argument map_number/previous_number leads to os command injection. The attack may be initiat…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155966",
-        "critical"
-      ]
-    },
-    {
-      "id": "dc2496425247e83f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155967: A vulnerability was detected in DrayTek Vigor2960 1.5.1.6. This affects the function delet…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155967",
-      "published": "2026-12-20T21:16:23Z",
-      "summary": "A vulnerability was detected in DrayTek Vigor2960 1.5.1.6. This affects the function delete_map_profile of the file mainfunction.cgi of the component AP Map Deletion Handler. The manipulation of the argument map_number/previous_number results in os command injection. The attack m…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155967",
-        "critical"
-      ]
-    },
-    {
-      "id": "e35fd70132ba6177",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-127465: Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported versio…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465",
-      "published": "2026-12-20T20:42:52Z",
-      "summary": "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported version that is affected is 1.15.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise OpenGrok. Successful attacks of this vulnerability c…",
-      "tags": [
-        "CVE",
-        "CVE-2026-127465",
-        "critical"
-      ]
-    },
-    {
-      "id": "f49dff77f3fa6de4",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-108370: IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370",
-      "published": "2026-12-20T20:14:21Z",
-      "summary": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
-      "tags": [
-        "CVE",
-        "CVE-2026-108370",
-        "critical"
-      ]
-    },
-    {
-      "id": "be16d27bbf831c96",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155920: llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920",
-      "published": "2026-12-18T21:18:30Z",
-      "summary": "llama.cpp b12658 through b13467 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server w…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155920",
-        "critical"
-      ]
-    },
-    {
-      "id": "d0d32712ba055a83",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155911: LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerabilit…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911",
-      "published": "2026-12-18T21:18:27Z",
-      "summary": "LinkPi ENC1 builds 20231130 through 20260930 contain a missing authentication vulnerability in /link/relay.php that allows unauthenticated attackers to invoke arbitrary Link\\Ctx class methods via the JSON url parameter. Attackers can call Root::delResFile with a crafted data para…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155911",
-        "critical"
-      ]
-    },
-    {
-      "id": "e8427e5ecf70a244",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155912: LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS comman…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912",
-      "published": "2026-12-18T21:18:27Z",
-      "summary": "LinkPi ENC1 firmware builds 20260731 through 20260930 contain an unauthenticated OS command injection vulnerability in the /link/upgrade.php endpoint, which lacks the session.php login check. Attackers can inject shell metacharacters into the name JSON parameter of the update act…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155912",
-        "critical"
-      ]
-    },
-    {
-      "id": "2507cb0e51dc6fdf",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155908: Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unau…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155908",
-      "published": "2026-12-18T21:18:26Z",
-      "summary": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes t…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155908",
-        "critical"
-      ]
-    },
-    {
-      "id": "923914fea577466b",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-128891: IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891",
-      "published": "2026-12-18T21:18:05Z",
-      "summary": "IBM Netezza Appliance CallHome 1.0.0.0 - 1.0.2.7, NPS 11.3.0.2-IF2 - 11.3.1.5, Cyclops 11.3.0.2-IF2 - 11.3.1.5, and Platform 1.0.0.0 - 1.0.2.0 SP04 could allow a remote attacker to execute arbitrary code due to use of a format string with an unbounded '%s' placeholder.",
-      "tags": [
-        "CVE",
-        "CVE-2026-128891",
         "critical"
       ]
     },
@@ -1600,17 +1611,6 @@
       "published": "2026-12-04T17:26:31Z",
       "tags": [
         "CVE-2026-114938",
-        "research"
-      ]
-    },
-    {
-      "id": "94c5c12540de8557",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-      "url": "https://isc.sans.edu/diary/rss/33568",
-      "published": "2026-12-03T22:54:45Z",
-      "tags": [
         "research"
       ]
     },
