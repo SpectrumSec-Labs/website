@@ -1,7 +1,105 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T15:49:32Z",
+  "generated": "2026-12-22T00:49:46Z",
   "items": [
+    {
+      "id": "c27b5fdbaae24b54",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156584: A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected eleme…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156584",
+      "published": "2026-12-22T00:20:13Z",
+      "summary": "A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote exploitation of the attack is possible. The exploit has been disc…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156584",
+        "critical"
+      ]
+    },
+    {
+      "id": "15ba0278985bbe77",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156583: A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function se…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156583",
+      "published": "2026-12-22T00:20:13Z",
+      "summary": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function setStaticDhcpRules of the file /www/cgi-bin/cstecgi.cgi. Executing a manipulation of the argument mac can lead to os command injection. The attack may be launched remotely. The exploit has bee…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156583",
+        "critical"
+      ]
+    },
+    {
+      "id": "dc171e130499d07d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156581: A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects t…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156581",
+      "published": "2026-12-22T00:20:13Z",
+      "summary": "A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be initiated remotely. The exploit is now public and may be used.",
+      "tags": [
+        "CVE",
+        "CVE-2026-156581",
+        "critical"
+      ]
+    },
+    {
+      "id": "0d50cb959e3d66aa",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156964: Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the compu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156964",
+      "published": "2026-12-21T23:19:11Z",
+      "summary": "Khoj 1.42.0 before 2.0.0 contains an insecure default configuration that exposes the computer service's VNC port 5900 on all interfaces with a hard-coded password. Unauthenticated remote attackers can log in to the VNC desktop and use passwordless sudo to gain root code execution…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156964",
+        "critical"
+      ]
+    },
+    {
+      "id": "b02946244ee1bf2e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156935: SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156935",
+      "published": "2026-12-21T23:19:05Z",
+      "summary": "SModelS before 3.3.0 contains an eval injection vulnerability in DatabaseServer.lookUpResult() that allows unauthenticated attackers to execute code by sending crafted query packets. Attackers who can connect to the unauthenticated database server socket can place Python code in…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156935",
+        "critical"
+      ]
+    },
+    {
+      "id": "f53cc32aa0b63943",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156925: Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows una…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156925",
+      "published": "2026-12-21T23:19:03Z",
+      "summary": "Ikaros 0.11.0 before 1.2.7 contains a missing authentication vulnerability that allows unauthenticated attackers to access Spring Boot Actuator endpoints because /actuator/** requests match no security filter chain. Attackers can read management data, change logger levels, and re…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156925",
+        "critical"
+      ]
+    },
+    {
+      "id": "1b770c829ec8060b",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155815: mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulne…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155815",
+      "published": "2026-12-21T19:18:57Z",
+      "summary": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes call…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155815",
+        "critical"
+      ]
+    },
     {
       "id": "be37758ba19569b7",
       "source": "nvd-recent",
@@ -17,20 +115,6 @@
       ]
     },
     {
-      "id": "efc08aff41f46e49",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156570: gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JS…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156570",
-      "published": "2026-12-21T15:38:38Z",
-      "summary": "gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JSON-RPC endpoint that allows unauthenticated remote attackers to execute shell commands via the shell_execute tool. Attackers can send a tools/call request to containerized deployments lackin…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156570",
-        "critical"
-      ]
-    },
-    {
       "id": "19b918e11587c08f",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -41,6 +125,20 @@
       "tags": [
         "CVE",
         "CVE-2026-156569",
+        "critical"
+      ]
+    },
+    {
+      "id": "efc08aff41f46e49",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156570: gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JS…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156570",
+      "published": "2026-12-21T15:38:38Z",
+      "summary": "gpt4free through 9.2.8 contains a missing authentication vulnerability in the POST /mcp JSON-RPC endpoint that allows unauthenticated remote attackers to execute shell commands via the shell_execute tool. Attackers can send a tools/call request to containerized deployments lackin…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156570",
         "critical"
       ]
     },
@@ -168,20 +266,6 @@
       ]
     },
     {
-      "id": "640674f927287e9b",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156317: Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156317",
-      "published": "2026-12-21T09:50:55Z",
-      "summary": "Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an ab…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156317",
-        "critical"
-      ]
-    },
-    {
       "id": "2dbc75bc5dbd1bc5",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -192,6 +276,20 @@
       "tags": [
         "CVE",
         "CVE-2026-156316",
+        "critical"
+      ]
+    },
+    {
+      "id": "640674f927287e9b",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156317: Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156317",
+      "published": "2026-12-21T09:50:55Z",
+      "summary": "Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an ab…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156317",
         "critical"
       ]
     },
@@ -332,104 +430,6 @@
       "tags": [
         "CVE",
         "CVE-2026-156211",
-        "critical"
-      ]
-    },
-    {
-      "id": "1da59d94b447f046",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156197: A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted elemen…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156197",
-      "published": "2026-12-21T09:50:28Z",
-      "summary": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the function setDiagnosisCfg of the component Validity_check. Performing a manipulation of the argument ipDoamin results in os command injection. The attack is possible to be carried ou…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156197",
-        "critical"
-      ]
-    },
-    {
-      "id": "227004e13e8766fa",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156196: A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The af…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156196",
-      "published": "2026-12-21T09:50:28Z",
-      "summary": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotel…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156196",
-        "critical"
-      ]
-    },
-    {
-      "id": "a20f98888626a2b8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-91974: xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authenticatio…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91974",
-      "published": "2026-12-20T23:16:05Z",
-      "summary": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with…",
-      "tags": [
-        "CVE",
-        "CVE-2026-91974",
-        "critical"
-      ]
-    },
-    {
-      "id": "c3e3da21abc33c1b",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-18088: IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18088",
-      "published": "2026-12-20T21:22:27Z",
-      "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to obtain sensitive information and perform unauthorized actions due to cross-site scripting.",
-      "tags": [
-        "CVE",
-        "CVE-2026-18088",
-        "critical"
-      ]
-    },
-    {
-      "id": "a9e06ff6fc5d0136",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156190: A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown pa…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190",
-      "published": "2026-12-20T21:17:18Z",
-      "summary": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The vendor was contacted early about this disclosure but did…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156190",
-        "critical"
-      ]
-    },
-    {
-      "id": "b50f397abc8cf98d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156191: A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156191",
-      "published": "2026-12-20T21:17:18Z",
-      "summary": "A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function IsUserAuthenticated of the component arc_mix_cgi. The manipulation of the argument Instance leads to stack-based buffer overflow. The attack may be initiated remotely. The expl…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156191",
-        "critical"
-      ]
-    },
-    {
-      "id": "e86bc0ebbd722611",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156192: A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects th…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156192",
-      "published": "2026-12-20T21:17:18Z",
-      "summary": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was c…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156192",
         "critical"
       ]
     },
