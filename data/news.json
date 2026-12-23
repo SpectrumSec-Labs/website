@@ -1,7 +1,245 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T14:04:22Z",
+  "generated": "2026-12-23T23:16:09Z",
   "items": [
+    {
+      "id": "511affffbd4d324e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155723: IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723",
+      "published": "2026-12-23T22:19:19Z",
+      "summary": "IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin privilege to achieve complete compromise of the Cloud Pak for Data platform through multiple attack vectors.",
+      "tags": [
+        "CVE",
+        "CVE-2026-155723",
+        "critical"
+      ]
+    },
+    {
+      "id": "3149b3f6756f2bdb",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155832: NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege e…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155832",
+      "published": "2026-12-23T21:18:40Z",
+      "summary": "NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155832",
+        "critical"
+      ]
+    },
+    {
+      "id": "7afad9c012c57306",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-155818: Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthen…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818",
+      "published": "2026-12-23T19:18:10Z",
+      "summary": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitizati…",
+      "tags": [
+        "CVE",
+        "CVE-2026-155818",
+        "critical"
+      ]
+    },
+    {
+      "id": "2d2a13ae4aa28f7c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158987: goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() st…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987",
+      "published": "2026-12-23T18:19:26Z",
+      "summary": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158987",
+        "critical"
+      ]
+    },
+    {
+      "id": "0f0b9dbbb0556293",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158545: A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affec…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545",
+      "published": "2026-12-23T18:19:24Z",
+      "summary": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exp…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158545",
+        "critical"
+      ]
+    },
+    {
+      "id": "7448b65176c57e0d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158540: A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540",
+      "published": "2026-12-23T17:18:16Z",
+      "summary": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit h…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158540",
+        "critical"
+      ]
+    },
+    {
+      "id": "d5a66aa0268785cf",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158539: A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539",
+      "published": "2026-12-23T17:18:15Z",
+      "summary": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158539",
+        "critical"
+      ]
+    },
+    {
+      "id": "c7e5937b32b65782",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-17205: IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity A…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-17205",
+      "published": "2026-12-23T16:19:51Z",
+      "summary": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authentication and certificate validation.",
+      "tags": [
+        "CVE",
+        "CVE-2026-17205",
+        "critical"
+      ]
+    },
+    {
+      "id": "e5945c4b57ea8a37",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-16995: IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity A…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16995",
+      "published": "2026-12-23T16:19:51Z",
+      "summary": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execute arbitrary code due to unsafe deserialization of Java objects.",
+      "tags": [
+        "CVE",
+        "CVE-2026-16995",
+        "critical"
+      ]
+    },
+    {
+      "id": "878e2c511168d6ab",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158537: A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the fu…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158537",
+      "published": "2026-12-23T16:19:49Z",
+      "summary": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158537",
+        "critical"
+      ]
+    },
+    {
+      "id": "56140462b4e08bac",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-13261: IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity A…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261",
+      "published": "2026-12-23T16:19:45Z",
+      "summary": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
+      "tags": [
+        "CVE",
+        "CVE-2026-13261",
+        "critical"
+      ]
+    },
+    {
+      "id": "18c856e7089b4e83",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-125351: IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify A…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351",
+      "published": "2026-12-23T16:19:38Z",
+      "summary": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands due to an improper neutralization of special elements used in…",
+      "tags": [
+        "CVE",
+        "CVE-2026-125351",
+        "critical"
+      ]
+    },
+    {
+      "id": "89cd2490147dd8a3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158897: tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthe…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158897",
+      "published": "2026-12-23T15:18:57Z",
+      "summary": "tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers to bypass strategy code safety checks by sending a client-controlled strict flag set to false. Attackers can save Python strategies through POST /api/strategies/code/save…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158897",
+        "critical"
+      ]
+    },
+    {
+      "id": "f04f251b0bb399ec",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158879: InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThir…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158879",
+      "published": "2026-12-23T15:18:54Z",
+      "summary": "InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identities to existing accounts by unverified provider email. Unauthenticated attackers can register a victim's email on Discord or GitHub without verification…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158879",
+        "critical"
+      ]
+    },
+    {
+      "id": "b20236be2ec77d1f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158813: Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulne…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158813",
+      "published": "2026-12-23T15:18:49Z",
+      "summary": "Milvus 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3 contains a missing authentication vulnerability in HandleAlterConfig() that allows unauthenticated attackers to write arbitrary etcd configuration keys via /management/config/alter. Attackers reaching management port 9091 can dis…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158813",
+        "critical"
+      ]
+    },
+    {
+      "id": "af4754bcbf497e83",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158535: A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535",
+      "published": "2026-12-23T14:19:43Z",
+      "summary": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attac…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158535",
+        "critical"
+      ]
+    },
+    {
+      "id": "5d2307d19e64cd33",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158534: A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158534",
+      "published": "2026-12-23T14:19:43Z",
+      "summary": "A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue affects the function getNtpCfg of the file /cgi-bin/cstecgi.cgi of the component NTP Configuration. Performing a manipulation of the argument server results in out-of-bounds write. It is poss…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158534",
+        "critical"
+      ]
+    },
     {
       "id": "0289a907452682bf",
       "source": "nvd-recent",
@@ -31,6 +269,20 @@
       ]
     },
     {
+      "id": "c231f62fa3408ae2",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "published": "2026-12-23T12:00:00Z",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnera…",
+      "tags": [
+        "CVE-2026-125615",
+        "CVE-2026-144980",
+        "advisory"
+      ]
+    },
+    {
       "id": "286ba8017f6c5903",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -56,20 +308,6 @@
       ]
     },
     {
-      "id": "70ee183b931295ff",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157122: EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157122",
-      "published": "2026-12-23T08:20:06Z",
-      "summary": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.",
-      "tags": [
-        "CVE",
-        "CVE-2026-157122",
-        "critical"
-      ]
-    },
-    {
       "id": "46d0f005983202d7",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -80,6 +318,20 @@
       "tags": [
         "CVE",
         "CVE-2026-157121",
+        "critical"
+      ]
+    },
+    {
+      "id": "70ee183b931295ff",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-157122: EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157122",
+      "published": "2026-12-23T08:20:06Z",
+      "summary": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.",
+      "tags": [
+        "CVE",
+        "CVE-2026-157122",
         "critical"
       ]
     },
@@ -123,6 +375,58 @@
         "CVE",
         "CVE-2026-158339",
         "critical"
+      ]
+    },
+    {
+      "id": "025bbad29178c3f7",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-156442 — Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "published": "2026-12-23T00:00:00Z",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "tags": [
+        "KEV",
+        "CVE-2026-156442"
+      ]
+    },
+    {
+      "id": "14f24e2aa01b6ca8",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-156441 — Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+      "published": "2026-12-23T00:00:00Z",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "tags": [
+        "KEV",
+        "CVE-2026-156441"
+      ]
+    },
+    {
+      "id": "c42400269a65447a",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-125615 — Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "published": "2026-12-23T00:00:00Z",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "tags": [
+        "KEV",
+        "CVE-2026-125615"
+      ]
+    },
+    {
+      "id": "eafd46639432bf7b",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-144980 — Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+      "published": "2026-12-23T00:00:00Z",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "tags": [
+        "KEV",
+        "CVE-2026-144980"
       ]
     },
     {
@@ -192,244 +496,6 @@
       "tags": [
         "CVE",
         "CVE-2026-158243",
-        "critical"
-      ]
-    },
-    {
-      "id": "f1322cb69a32585f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157164: A vulnerability was found in usmannasir cyberpanel up to 1.9.1. Affected by this issue is…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157164",
-      "published": "2026-12-22T23:18:27Z",
-      "summary": "A vulnerability was found in usmannasir cyberpanel up to 1.9.1. Affected by this issue is the function leaveSwarm of the file highAvailability/haManager.py of the component Cloud API. The manipulation of the argument commands results in os command injection. The attack may be per…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157164",
-        "critical"
-      ]
-    },
-    {
-      "id": "bf408baec4350ce8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158192: Source review identified potential unauthenticated cross-namespace access through Agent Sa…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
-      "published": "2026-12-22T21:18:10Z",
-      "summary": "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including sandbox process-execution r…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158192",
-        "critical"
-      ]
-    },
-    {
-      "id": "4fb053e5aba3f1d9",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158189: Source review identified potential privilege escalation during Multicluster Global Hub ini…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189",
-      "published": "2026-12-22T20:19:33Z",
-      "summary": "Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can be selected as the singleton instance and cause ServiceAccounts in the tenant's namespace to receive bro…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158189",
-        "critical"
-      ]
-    },
-    {
-      "id": "32f1af36325e71de",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157089: A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157089",
-      "published": "2026-12-22T20:19:25Z",
-      "summary": "A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation leads to hard-coded credentials. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157089",
-        "critical"
-      ]
-    },
-    {
-      "id": "b168515f552b85cd",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156337: A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is t…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156337",
-      "published": "2026-12-22T19:18:39Z",
-      "summary": "A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiRepeaterConfig in the library /lib/cste_modules/wireless.so. This manipulation of the argument apcliKey causes stack-based buffer overflow. It is possible to initiate the…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156337",
-        "critical"
-      ]
-    },
-    {
-      "id": "c4d065da54e7a431",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156340: A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected i…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156340",
-      "published": "2026-12-22T19:18:39Z",
-      "summary": "A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected is the function setWiFiWdsAddConfig of the file wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack can be launched remotely. The…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156340",
-        "critical"
-      ]
-    },
-    {
-      "id": "cfa891814437fce0",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156255: A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impa…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156255",
-      "published": "2026-12-22T19:18:38Z",
-      "summary": "A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c_name leads to path traversal. It is pos…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156255",
-        "critical"
-      ]
-    },
-    {
-      "id": "6c60dad167f15bcd",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-119016: Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerab…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119016",
-      "published": "2026-12-22T19:18:08Z",
-      "summary": "Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of…",
-      "tags": [
-        "CVE",
-        "CVE-2026-119016",
-        "critical"
-      ]
-    },
-    {
-      "id": "28741e0f75d93b91",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-119015: Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119015",
-      "published": "2026-12-22T19:18:07Z",
-      "summary": "Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitra…",
-      "tags": [
-        "CVE",
-        "CVE-2026-119015",
-        "critical"
-      ]
-    },
-    {
-      "id": "d995593ed40c697a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157933: Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157933",
-      "published": "2026-12-22T16:24:22Z",
-      "summary": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified victim email to link the identity and re…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157933",
-        "critical"
-      ]
-    },
-    {
-      "id": "e214ade481cb8ae2",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157914: Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerabili…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157914",
-      "published": "2026-12-22T16:24:17Z",
-      "summary": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to cre…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157914",
-        "critical"
-      ]
-    },
-    {
-      "id": "21b2e73415e0f8f4",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156911: A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload o…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156911",
-      "published": "2026-12-22T16:23:36Z",
-      "summary": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryptographic signature. The attack may be launched remotely. Th…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156911",
-        "critical"
-      ]
-    },
-    {
-      "id": "e497b7f413bb146e",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156546: A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced Op…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546",
-      "published": "2026-12-22T16:23:35Z",
-      "summary": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone, without considering the namespace it lives in. An authentic…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156546",
-        "critical"
-      ]
-    },
-    {
-      "id": "c99faeb57322c861",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157866: LibVNCServer through 0.9.15 contains a heap-based buffer overflow in the Tight encoder tha…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157866",
-      "published": "2026-12-22T15:18:46Z",
-      "summary": "LibVNCServer through 0.9.15 contains a heap-based buffer overflow in the Tight encoder that allows connected VNC clients to read and write past buffer bounds via an inconsistent pixel format. Attackers can send SetPixelFormat with 8 or 16 bits per pixel and depth 24, select Tight…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157866",
-        "critical"
-      ]
-    },
-    {
-      "id": "fdb315761966912d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156901: A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156901",
-      "published": "2026-12-22T15:18:35Z",
-      "summary": "A weakness has been identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156901",
-        "critical"
-      ]
-    },
-    {
-      "id": "7115094f4b93fbc9",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157312: Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that al…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157312",
-      "published": "2026-12-22T14:20:25Z",
-      "summary": "Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wra…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157312",
-        "critical"
-      ]
-    },
-    {
-      "id": "4d60d2f283c5391b",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157311: Proxmox VE spiceterm before 3.4.3 contains an out-of-bounds write vulnerability in its CSI…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157311",
-      "published": "2026-12-22T14:20:24Z",
-      "summary": "Proxmox VE spiceterm before 3.4.3 contains an out-of-bounds write vulnerability in its CSI escape sequence parser that allows guest or console users to corrupt heap memory via unbounded parameters. Attackers can print crafted DCH or ICH escape sequences to a VM or container conso…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157311",
         "critical"
       ]
     },
@@ -1212,19 +1278,6 @@
       ]
     },
     {
-      "id": "e4b2ef67698eb2f6",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2022-26771 — Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-      "tags": [
-        "KEV",
-        "CVE-2022-26771"
-      ]
-    },
-    {
       "id": "536d5ce90f24c674",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -1347,45 +1400,6 @@
       ]
     },
     {
-      "id": "88270f0824c67fde",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-      "published": "2026-12-15T12:00:00Z",
-      "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or poten…",
-      "tags": [
-        "CVE-2026-98432",
-        "advisory"
-      ]
-    },
-    {
-      "id": "9badd214abbecfc9",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-123903 — Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "published": "2026-12-15T00:00:00Z",
-      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations…",
-      "tags": [
-        "KEV",
-        "CVE-2026-123903"
-      ]
-    },
-    {
-      "id": "9e12c404e8cceef0",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-142119 — ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-      "published": "2026-12-15T00:00:00Z",
-      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary…",
-      "tags": [
-        "KEV",
-        "CVE-2026-142119"
-      ]
-    },
-    {
       "id": "85142a94921e8189",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -1450,19 +1464,6 @@
       "published": "2026-12-11T00:04:25Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "6cff8ecfed7eba7d",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-140097 — Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-      "published": "2026-12-11T00:00:00Z",
-      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-      "tags": [
-        "KEV",
-        "CVE-2026-140097"
       ]
     },
     {
