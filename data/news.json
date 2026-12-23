@@ -1,7 +1,102 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T06:17:22Z",
+  "generated": "2026-12-23T14:04:22Z",
   "items": [
+    {
+      "id": "0289a907452682bf",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158779: Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credenti…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779",
+      "published": "2026-12-23T13:18:26Z",
+      "summary": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways cr…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158779",
+        "critical"
+      ]
+    },
+    {
+      "id": "3f79463dad31a39d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158533: A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerabilit…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158533",
+      "published": "2026-12-23T13:18:23Z",
+      "summary": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The ex…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158533",
+        "critical"
+      ]
+    },
+    {
+      "id": "286ba8017f6c5903",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-133008: Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133008",
+      "published": "2026-12-23T09:18:08Z",
+      "summary": "Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Upload a Web Shell to a Web Server. This issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V…",
+      "tags": [
+        "CVE",
+        "CVE-2026-133008",
+        "critical"
+      ]
+    },
+    {
+      "id": "cdfe5234e680065b",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "published": "2026-12-23T08:24:03Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "70ee183b931295ff",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-157122: EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157122",
+      "published": "2026-12-23T08:20:06Z",
+      "summary": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.",
+      "tags": [
+        "CVE",
+        "CVE-2026-157122",
+        "critical"
+      ]
+    },
+    {
+      "id": "46d0f005983202d7",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-157121: EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157121",
+      "published": "2026-12-23T08:20:06Z",
+      "summary": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.",
+      "tags": [
+        "CVE",
+        "CVE-2026-157121",
+        "critical"
+      ]
+    },
+    {
+      "id": "423c6ea5ef79539b",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-144413: The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144413",
+      "published": "2026-12-23T07:18:06Z",
+      "summary": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` paramet…",
+      "tags": [
+        "CVE",
+        "CVE-2026-144413",
+        "critical"
+      ]
+    },
     {
       "id": "8a406f80b9da595f",
       "source": "nvd-recent",
@@ -335,90 +430,6 @@
       "tags": [
         "CVE",
         "CVE-2026-157311",
-        "critical"
-      ]
-    },
-    {
-      "id": "cdc33e7ca7fc0e10",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157310: Proxmox VE vncterm before 1.9.3 contains an out-of-bounds write vulnerability in its CSI e…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157310",
-      "published": "2026-12-22T14:20:24Z",
-      "summary": "Proxmox VE vncterm before 1.9.3 contains an out-of-bounds write vulnerability in its CSI escape sequence parser that allows guest or console users to corrupt heap memory by sending unbounded parameters. Attackers can print crafted DCH or ICH escape sequences to a VM or container…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157310",
-        "critical"
-      ]
-    },
-    {
-      "id": "2d5410cabfc84f28",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157277: mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in _hand…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157277",
-      "published": "2026-12-22T14:20:18Z",
-      "summary": "mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in _handle_client_credentials_grant() that issues read-write tokens to any registered confidential client without the owner's API key. Unauthenticated attackers can register a client_credentials cli…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157277",
-        "critical"
-      ]
-    },
-    {
-      "id": "55f78a07e1dedc94",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157276: mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in the S…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157276",
-      "published": "2026-12-22T14:20:18Z",
-      "summary": "mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in the SSE transport started by run_sse() that serves /sse and /messages/ without API key or OAuth checks. When MCP_SSE_HOST binds to a non-loopback address, unauthenticated network attackers can ca…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157276",
-        "critical"
-      ]
-    },
-    {
-      "id": "c23841b747504fbb",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157278: mcp-memory-service 5.0.4 before 13.0.0 contains a use of default credentials vulnerability…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157278",
-      "published": "2026-12-22T14:20:18Z",
-      "summary": "mcp-memory-service 5.0.4 before 13.0.0 contains a use of default credentials vulnerability in tools/docker/docker-compose.http.yml that sets MCP_API_KEY to a documented placeholder value. Unauthenticated network attackers can present the documented key to the HTTP API exposed on…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157278",
-        "critical"
-      ]
-    },
-    {
-      "id": "d23fa0daa3c4483e",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157279: mcp-memory-service before 11.15.0 contains a missing authentication vulnerability in the m…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157279",
-      "published": "2026-12-22T14:20:18Z",
-      "summary": "mcp-memory-service before 11.15.0 contains a missing authentication vulnerability in the mcp-memory-server streamable HTTP entry point that ignores configured API key or OAuth settings. When bound to a non-loopback address via MCP_HTTP_HOST, unauthenticated network attackers can…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157279",
-        "critical"
-      ]
-    },
-    {
-      "id": "5171e450241c4824",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157272: CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in the EC…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157272",
-      "published": "2026-12-22T14:20:17Z",
-      "summary": "CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in the ECAL CondDB web application's plot.php via the run parameter. Unauthenticated attackers can inject shell metacharacters that reach popen() through get_rootplot_handle() unquoted, executing com…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157272",
         "critical"
       ]
     },
@@ -1602,17 +1613,6 @@
         "CVE-2026-145693",
         "FR",
         "alert"
-      ]
-    },
-    {
-      "id": "dbaedacd105c9553",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-      "url": "https://isc.sans.edu/diary/rss/33578",
-      "published": "2026-12-06T21:21:01Z",
-      "tags": [
-        "research"
       ]
     },
     {
