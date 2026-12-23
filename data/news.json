@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T23:20:22Z",
+  "generated": "2026-12-23T06:17:22Z",
   "items": [
+    {
+      "id": "8a406f80b9da595f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158145: A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158145",
+      "published": "2026-12-23T05:19:59Z",
+      "summary": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158145",
+        "critical"
+      ]
+    },
+    {
+      "id": "da2978b794f75ef8",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158339: NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158339",
+      "published": "2026-12-23T00:19:04Z",
+      "summary": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination filenames. Attackers able to send CFDP PDUs on the uplink can in…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158339",
+        "critical"
+      ]
+    },
     {
       "id": "b8c0946c06133c6a",
       "source": "nvd-recent",
@@ -129,20 +157,6 @@
       ]
     },
     {
-      "id": "c4d065da54e7a431",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156340: A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected i…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156340",
-      "published": "2026-12-22T19:18:39Z",
-      "summary": "A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected is the function setWiFiWdsAddConfig of the file wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack can be launched remotely. The…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156340",
-        "critical"
-      ]
-    },
-    {
       "id": "b168515f552b85cd",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -153,6 +167,20 @@
       "tags": [
         "CVE",
         "CVE-2026-156337",
+        "critical"
+      ]
+    },
+    {
+      "id": "c4d065da54e7a431",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-156340: A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected i…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156340",
+      "published": "2026-12-22T19:18:39Z",
+      "summary": "A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected is the function setWiFiWdsAddConfig of the file wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack can be launched remotely. The…",
+      "tags": [
+        "CVE",
+        "CVE-2026-156340",
         "critical"
       ]
     },
@@ -391,34 +419,6 @@
       "tags": [
         "CVE",
         "CVE-2026-157272",
-        "critical"
-      ]
-    },
-    {
-      "id": "a2ed583aff32d0a0",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157275: mcp-memory-service 10.20.0 before 11.8.2 contains an incorrect authorization vulnerability…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157275",
-      "published": "2026-12-22T14:20:17Z",
-      "summary": "mcp-memory-service 10.20.0 before 11.8.2 contains an incorrect authorization vulnerability in _handle_client_credentials_grant() that issues read write tokens without validating client grant types. Unauthenticated attackers can register a client via open Dynamic Client Registrati…",
-      "tags": [
-        "CVE",
-        "CVE-2026-157275",
-        "critical"
-      ]
-    },
-    {
-      "id": "4554200df058a519",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-156254: A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the func…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156254",
-      "published": "2026-12-22T14:20:02Z",
-      "summary": "A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the function ExecSysCommand of the component JNAP Diagnostics. This manipulation of the argument cmd/param causes os command injection. It is possible to initiate the attack remotely. The exploit ha…",
-      "tags": [
-        "CVE",
-        "CVE-2026-156254",
         "critical"
       ]
     },
