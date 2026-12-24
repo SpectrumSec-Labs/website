@@ -1,7 +1,91 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T23:16:09Z",
+  "generated": "2026-12-24T06:25:17Z",
   "items": [
+    {
+      "id": "08d4774a11e012ab",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159174: Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159174",
+      "published": "2026-12-24T00:19:25Z",
+      "summary": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences that filepath.Join resolves outside data/ to read, overwrite…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159174",
+        "critical"
+      ]
+    },
+    {
+      "id": "e16aec3530440501",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159160: Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability t…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160",
+      "published": "2026-12-24T00:19:22Z",
+      "summary": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatib…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159160",
+        "critical"
+      ]
+    },
+    {
+      "id": "db0486044bc05b58",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159159: libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in Vali…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159159",
+      "published": "2026-12-24T00:19:22Z",
+      "summary": "libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159159",
+        "critical"
+      ]
+    },
+    {
+      "id": "9de8897a9ddc8b7a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159153: Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159153",
+      "published": "2026-12-24T00:19:21Z",
+      "summary": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/ route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send ..%2f sequences to read config.yaml and main.db, then replay plainte…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159153",
+        "critical"
+      ]
+    },
+    {
+      "id": "b29683866a9f7ac8",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159152: facileManager before 6.0.11 contains a missing authentication vulnerability in the client…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152",
+      "published": "2026-12-24T00:19:20Z",
+      "summary": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159152",
+        "critical"
+      ]
+    },
+    {
+      "id": "a5027aa12e6d5213",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159138: Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnera…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159138",
+      "published": "2026-12-24T00:19:17Z",
+      "summary": "Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows attackers to inject SQL by supplying a crafted aggregation argument to orderByPowerJoins(). Attackers controlling a forwarded sort aggregation value can inject SQL into th…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159138",
+        "critical"
+      ]
+    },
     {
       "id": "511affffbd4d324e",
       "source": "nvd-recent",
@@ -213,20 +297,6 @@
       ]
     },
     {
-      "id": "af4754bcbf497e83",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158535: A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535",
-      "published": "2026-12-23T14:19:43Z",
-      "summary": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attac…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158535",
-        "critical"
-      ]
-    },
-    {
       "id": "5d2307d19e64cd33",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -237,6 +307,20 @@
       "tags": [
         "CVE",
         "CVE-2026-158534",
+        "critical"
+      ]
+    },
+    {
+      "id": "af4754bcbf497e83",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-158535: A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158535",
+      "published": "2026-12-23T14:19:43Z",
+      "summary": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attac…",
+      "tags": [
+        "CVE",
+        "CVE-2026-158535",
         "critical"
       ]
     },
@@ -364,20 +448,6 @@
       ]
     },
     {
-      "id": "da2978b794f75ef8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158339: NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158339",
-      "published": "2026-12-23T00:19:04Z",
-      "summary": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination filenames. Attackers able to send CFDP PDUs on the uplink can in…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158339",
-        "critical"
-      ]
-    },
-    {
       "id": "025bbad29178c3f7",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -427,76 +497,6 @@
       "tags": [
         "KEV",
         "CVE-2026-144980"
-      ]
-    },
-    {
-      "id": "b8c0946c06133c6a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158298: ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in C…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158298",
-      "published": "2026-12-22T23:18:41Z",
-      "summary": "ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the text to synthesize into a shell command run with subprocess.call(shell=True). Attackers who control spoken text, such as unauthenticated ovos…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158298",
-        "critical"
-      ]
-    },
-    {
-      "id": "06c4b3ba15fbb7d5",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158278: Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158278",
-      "published": "2026-12-22T23:18:37Z",
-      "summary": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers. Attackers can send signed-in editors a media link to attacker-hosted HTML or SVG files, ex…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158278",
-        "critical"
-      ]
-    },
-    {
-      "id": "baef3708061b9a32",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158271: rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site s…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158271",
-      "published": "2026-12-22T23:18:36Z",
-      "summary": "rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site scripting vulnerability via client-side Vue template injection on sign-in pages, allowing attackers to execute script in victims' browsers. Authenticated users can store Vue expressions in th…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158271",
-        "critical"
-      ]
-    },
-    {
-      "id": "fcf4154c445aa43d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158251: Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerab…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158251",
-      "published": "2026-12-22T23:18:32Z",
-      "summary": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacha…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158251",
-        "critical"
-      ]
-    },
-    {
-      "id": "9e10c05182969efd",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158243: Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToke…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158243",
-      "published": "2026-12-22T23:18:30Z",
-      "summary": "Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken() that allows unauthenticated attackers to forge identities by spoofing the Host header. Attackers can point the Host, X-Forwarded-Host, or X-Forwarded-Server header at a controlled server…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158243",
-        "critical"
       ]
     },
     {
