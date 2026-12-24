@@ -1,7 +1,49 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T06:25:17Z",
+  "generated": "2026-12-24T18:58:17Z",
   "items": [
+    {
+      "id": "a9601494a96c28eb",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159443: facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenti…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443",
+      "published": "2026-12-24T14:19:41Z",
+      "summary": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read p…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159443",
+        "critical"
+      ]
+    },
+    {
+      "id": "f653c71dcb29d5d3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159417: Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerif…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159417",
+      "published": "2026-12-24T14:19:36Z",
+      "summary": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone n…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159417",
+        "critical"
+      ]
+    },
+    {
+      "id": "55a632081e40e3eb",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2020-37295: node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() fun…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295",
+      "published": "2026-12-24T14:19:32Z",
+      "summary": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute ope…",
+      "tags": [
+        "CVE",
+        "CVE-2020-37295",
+        "critical"
+      ]
+    },
     {
       "id": "08d4774a11e012ab",
       "source": "nvd-recent",
@@ -17,20 +59,6 @@
       ]
     },
     {
-      "id": "e16aec3530440501",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-159160: Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability t…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160",
-      "published": "2026-12-24T00:19:22Z",
-      "summary": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatib…",
-      "tags": [
-        "CVE",
-        "CVE-2026-159160",
-        "critical"
-      ]
-    },
-    {
       "id": "db0486044bc05b58",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -41,6 +69,20 @@
       "tags": [
         "CVE",
         "CVE-2026-159159",
+        "critical"
+      ]
+    },
+    {
+      "id": "e16aec3530440501",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159160: Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability t…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160",
+      "published": "2026-12-24T00:19:22Z",
+      "summary": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatib…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159160",
         "critical"
       ]
     },
@@ -84,6 +126,19 @@
         "CVE",
         "CVE-2026-159138",
         "critical"
+      ]
+    },
+    {
+      "id": "95037c3794663a6d",
+      "source": "cert-fr-alerte",
+      "source_name": "CERT-FR Alertes",
+      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "published": "2026-12-24T00:00:00Z",
+      "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publiés a…",
+      "tags": [
+        "FR",
+        "alert"
       ]
     },
     {
@@ -402,48 +457,6 @@
       "tags": [
         "CVE",
         "CVE-2026-157121",
-        "critical"
-      ]
-    },
-    {
-      "id": "70ee183b931295ff",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157122: EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157122",
-      "published": "2026-12-23T08:20:06Z",
-      "summary": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.",
-      "tags": [
-        "CVE",
-        "CVE-2026-157122",
-        "critical"
-      ]
-    },
-    {
-      "id": "423c6ea5ef79539b",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-144413: The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144413",
-      "published": "2026-12-23T07:18:06Z",
-      "summary": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` paramet…",
-      "tags": [
-        "CVE",
-        "CVE-2026-144413",
-        "critical"
-      ]
-    },
-    {
-      "id": "8a406f80b9da595f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158145: A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158145",
-      "published": "2026-12-23T05:19:59Z",
-      "summary": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158145",
         "critical"
       ]
     },
