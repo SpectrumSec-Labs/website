@@ -1,7 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T06:30:57Z",
+  "generated": "2026-12-25T18:51:29Z",
   "items": [
+    {
+      "id": "4405d05f7496296b",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "published": "2026-12-25T10:15:10Z",
+      "tags": [
+        "research"
+      ]
+    },
     {
       "id": "e4f8964d6288b9a2",
       "source": "nvd-recent",
@@ -1600,17 +1611,6 @@
       "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
       "url": "https://isc.sans.edu/diary/rss/33584",
       "published": "2026-12-07T21:49:52Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "5f020e52b9dbd762",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33582",
-      "published": "2026-12-07T20:05:35Z",
       "tags": [
         "research"
       ]
