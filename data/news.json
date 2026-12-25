@@ -1,7 +1,63 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T18:58:17Z",
+  "generated": "2026-12-25T06:30:57Z",
   "items": [
+    {
+      "id": "e4f8964d6288b9a2",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159640: Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerabi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640",
+      "published": "2026-12-25T03:18:14Z",
+      "summary": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch v…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159640",
+        "critical"
+      ]
+    },
+    {
+      "id": "bfcf04acfc94e05a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159629: The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in Files…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159629",
+      "published": "2026-12-25T03:18:12Z",
+      "summary": "The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore root. Attackers can send Metadata PDUs or filestore requests with '../' or '..\\…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159629",
+        "critical"
+      ]
+    },
+    {
+      "id": "4abf78e832c2a295",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159564: Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnera…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564",
+      "published": "2026-12-24T21:18:05Z",
+      "summary": "Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload a Kustomization throug…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159564",
+        "critical"
+      ]
+    },
+    {
+      "id": "cb2c8356149e5538",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-159562: Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-ser…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
+      "published": "2026-12-24T21:18:05Z",
+      "summary": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. A…",
+      "tags": [
+        "CVE",
+        "CVE-2026-159562",
+        "critical"
+      ]
+    },
     {
       "id": "a9601494a96c28eb",
       "source": "nvd-recent",
@@ -380,34 +436,6 @@
       ]
     },
     {
-      "id": "0289a907452682bf",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158779: Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credenti…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158779",
-      "published": "2026-12-23T13:18:26Z",
-      "summary": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways cr…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158779",
-        "critical"
-      ]
-    },
-    {
-      "id": "3f79463dad31a39d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158533: A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerabilit…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158533",
-      "published": "2026-12-23T13:18:23Z",
-      "summary": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The ex…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158533",
-        "critical"
-      ]
-    },
-    {
       "id": "c231f62fa3408ae2",
       "source": "cisa-advisories",
       "source_name": "CISA Cybersecurity Advisories",
@@ -422,20 +450,6 @@
       ]
     },
     {
-      "id": "286ba8017f6c5903",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-133008: Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133008",
-      "published": "2026-12-23T09:18:08Z",
-      "summary": "Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Medya Arşiv Yönetim Otomasyonu allows Upload a Web Shell to a Web Server. This issue affects Yordam Medya Arşiv Yönetim Otomasyonu: before V…",
-      "tags": [
-        "CVE",
-        "CVE-2026-133008",
-        "critical"
-      ]
-    },
-    {
       "id": "cdfe5234e680065b",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -444,20 +458,6 @@
       "published": "2026-12-23T08:24:03Z",
       "tags": [
         "research"
-      ]
-    },
-    {
-      "id": "46d0f005983202d7",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-157121: EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157121",
-      "published": "2026-12-23T08:20:06Z",
-      "summary": "EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote attackers to inject arbitrary SQL commands to read, modify, and delete database contents.",
-      "tags": [
-        "CVE",
-        "CVE-2026-157121",
-        "critical"
       ]
     },
     {
