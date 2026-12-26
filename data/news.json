@@ -1,7 +1,63 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T06:17:00Z",
+  "generated": "2026-12-26T13:28:25Z",
   "items": [
+    {
+      "id": "31dc4c13803926a0",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160205: dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205",
+      "published": "2026-12-26T13:18:02Z",
+      "summary": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path cla…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160205",
+        "critical"
+      ]
+    },
+    {
+      "id": "aea3ca76129ff2b6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160191: Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Auth…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
+      "published": "2026-12-26T12:18:31Z",
+      "summary": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+      "tags": [
+        "CVE",
+        "CVE-2026-160191",
+        "critical"
+      ]
+    },
+    {
+      "id": "05afc3faa8a27f84",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160190: Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW al…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190",
+      "published": "2026-12-26T12:18:31Z",
+      "summary": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+      "tags": [
+        "CVE",
+        "CVE-2026-160190",
+        "critical"
+      ]
+    },
+    {
+      "id": "243aeed6026cb28e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160189: Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API G…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160189",
+      "published": "2026-12-26T12:18:30Z",
+      "summary": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+      "tags": [
+        "CVE",
+        "CVE-2026-160189",
+        "critical"
+      ]
+    },
     {
       "id": "e8cb731681c6090f",
       "source": "nvd-recent",
@@ -17,20 +73,6 @@
       ]
     },
     {
-      "id": "5393f30e3d0e3366",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160093: OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class de…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160093",
-      "published": "2026-12-26T02:18:55Z",
-      "summary": "OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST A…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160093",
-        "critical"
-      ]
-    },
-    {
       "id": "0731ac0bfba6c211",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -41,6 +83,20 @@
       "tags": [
         "CVE",
         "CVE-2026-160090",
+        "critical"
+      ]
+    },
+    {
+      "id": "5393f30e3d0e3366",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160093: OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class de…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160093",
+      "published": "2026-12-26T02:18:55Z",
+      "summary": "OpenSign before 3.3.1 contains a missing authorization vulnerability in the Parse class defaultdata_Otp that allows unauthenticated attackers to forge email login codes for any account. Attackers holding the public Parse application ID can write a chosen code via the Parse REST A…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160093",
         "critical"
       ]
     },
@@ -387,62 +443,6 @@
       "tags": [
         "CVE",
         "CVE-2026-16995",
-        "critical"
-      ]
-    },
-    {
-      "id": "878e2c511168d6ab",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158537: A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the fu…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158537",
-      "published": "2026-12-23T16:19:49Z",
-      "summary": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158537",
-        "critical"
-      ]
-    },
-    {
-      "id": "56140462b4e08bac",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-13261: IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity A…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13261",
-      "published": "2026-12-23T16:19:45Z",
-      "summary": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
-      "tags": [
-        "CVE",
-        "CVE-2026-13261",
-        "critical"
-      ]
-    },
-    {
-      "id": "18c856e7089b4e83",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-125351: IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify A…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125351",
-      "published": "2026-12-23T16:19:38Z",
-      "summary": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands due to an improper neutralization of special elements used in…",
-      "tags": [
-        "CVE",
-        "CVE-2026-125351",
-        "critical"
-      ]
-    },
-    {
-      "id": "89cd2490147dd8a3",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158897: tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthe…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158897",
-      "published": "2026-12-23T15:18:57Z",
-      "summary": "tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers to bypass strategy code safety checks by sending a client-controlled strict flag set to false. Attackers can save Python strategies through POST /api/strategies/code/save…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158897",
         "critical"
       ]
     },
