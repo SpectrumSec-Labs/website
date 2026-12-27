@@ -1,7 +1,32 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T06:03:11Z",
+  "generated": "2026-12-27T13:40:25Z",
   "items": [
+    {
+      "id": "644339edbaf991e6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160176: A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160176",
+      "published": "2026-12-27T13:18:01Z",
+      "summary": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160176",
+        "critical"
+      ]
+    },
+    {
+      "id": "a92b9aedac3d6773",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "published": "2026-12-27T09:37:43Z",
+      "tags": [
+        "research"
+      ]
+    },
     {
       "id": "be55a984de66a26e",
       "source": "nvd-recent",
@@ -429,20 +454,6 @@
       "tags": [
         "CVE",
         "CVE-2026-155818",
-        "critical"
-      ]
-    },
-    {
-      "id": "2d2a13ae4aa28f7c",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158987: goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() st…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987",
-      "published": "2026-12-23T18:19:26Z",
-      "summary": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158987",
         "critical"
       ]
     },
@@ -1605,17 +1616,6 @@
       ]
     },
     {
-      "id": "b822830290cda4ce",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-      "url": "https://isc.sans.edu/diary/rss/33584",
-      "published": "2026-12-07T21:49:52Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
       "id": "6f43a8dc7afefce6",
       "source": "cert-fr-alerte",
       "source_name": "CERT-FR Alertes",
@@ -2218,18 +2218,6 @@
       "summary": "Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any i…",
       "tags": [
         "threat-intel"
-      ]
-    },
-    {
-      "id": "7b1e1e501b33f733",
-      "source": "ncsc-uk",
-      "source_name": "NCSC UK",
-      "title": "Exploitation of vulnerabilities affecting Citrix NetScaler ADC and Citrix NetScaler Gateway",
-      "url": "https://www.ncsc.gov.uk/news/exploitation-of-vulnerabilities-affecting-citrix-netscaler-adc-and-citrix-netscaler-gateway",
-      "published": "2026-09-28T12:00:00Z",
-      "summary": "The NCSC is urging UK organisations to promptly mitigate vulnerabilities affecting Citrix NetScaler ADC and Gateway, two of which are being actively exploited.",
-      "tags": [
-        "guidance"
       ]
     }
   ]
