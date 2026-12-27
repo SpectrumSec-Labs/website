@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T22:05:55Z",
+  "generated": "2026-12-27T06:03:11Z",
   "items": [
+    {
+      "id": "be55a984de66a26e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160415: Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenti…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160415",
+      "published": "2026-12-26T22:18:40Z",
+      "summary": "Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160415",
+        "critical"
+      ]
+    },
+    {
+      "id": "e2f7b8a2728390c7",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160414: OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthe…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160414",
+      "published": "2026-12-26T22:18:40Z",
+      "summary": "OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160414",
+        "critical"
+      ]
+    },
     {
       "id": "f940e6b57477857b",
       "source": "nvd-recent",
@@ -415,34 +443,6 @@
       "tags": [
         "CVE",
         "CVE-2026-158987",
-        "critical"
-      ]
-    },
-    {
-      "id": "0f0b9dbbb0556293",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158545: A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affec…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545",
-      "published": "2026-12-23T18:19:24Z",
-      "summary": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exp…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158545",
-        "critical"
-      ]
-    },
-    {
-      "id": "7448b65176c57e0d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-158540: A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158540",
-      "published": "2026-12-23T17:18:16Z",
-      "summary": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit h…",
-      "tags": [
-        "CVE",
-        "CVE-2026-158540",
         "critical"
       ]
     },
@@ -2230,34 +2230,6 @@
       "summary": "The NCSC is urging UK organisations to promptly mitigate vulnerabilities affecting Citrix NetScaler ADC and Gateway, two of which are being actively exploited.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "4387a3e52203cc93",
-      "source": "cert-fr-alerte",
-      "source_name": "CERT-FR Alertes",
-      "title": "Multiples vulnérabilités dans Citrix NetScaler ADC et Gateway (28 septembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-011/",
-      "published": "2026-09-28T00:00:00Z",
-      "summary": "**[Mise à jour du 05 octobre 2026]** Le 4 octobre 2026, Citrix a publié un avis concernant une nouvelle vulnérabilité (CVE-2026-88779) permettant un déni de service à distance. La CISA indique que cette vulnérabilité est activement exploitée. **[Mise à jour du 30 septembre 2026]*…",
-      "tags": [
-        "CVE-2026-88779",
-        "FR",
-        "alert"
-      ]
-    },
-    {
-      "id": "52369fa32b06599e",
-      "source": "cert-fr-alerte",
-      "source_name": "CERT-FR Alertes",
-      "title": "Multiples vulnérabilités dans Citrix NetScaler ADC et Gateway (28 septembre 2026)",
-      "url": "https://www.cert.ssi.gouv.fr/alerte/CERTFR-2026-ALE-011/",
-      "published": "2026-09-28T00:00:00Z",
-      "summary": "**[Mise à jour du 05 octobre 2026]** Le 4 octobre 2026, Citrix a publié un avis concernant une nouvelle vulnérabilité (CVE-2026-88779) permettant un déni de service à distance. La CISA indique que cette vulnérabilité est activement exploitée. **[Mise à jour du 30 septembre 2026]*…",
-      "tags": [
-        "CVE-2026-88779",
-        "FR",
-        "alert"
       ]
     }
   ]
