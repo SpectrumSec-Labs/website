@@ -1,7 +1,189 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T13:40:25Z",
+  "generated": "2026-12-27T22:28:53Z",
   "items": [
+    {
+      "id": "c15a975e995caf45",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160317: A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affecte…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317",
+      "published": "2026-12-27T22:19:00Z",
+      "summary": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to ver…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160317",
+        "critical"
+      ]
+    },
+    {
+      "id": "c5e9eea9aa834195",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160310: A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160310",
+      "published": "2026-12-27T21:18:01Z",
+      "summary": "A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument serviceName can lead to path traversal. It is possible to launch the a…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160310",
+        "critical"
+      ]
+    },
+    {
+      "id": "211398a01b8074ae",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160309: A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown proce…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160309",
+      "published": "2026-12-27T21:18:01Z",
+      "summary": "A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown processing of the file /ws/serviceLogs of the component serviceLogs WebSocket Endpoint. Performing a manipulation of the argument composeInternalService results in os command injection. It is pos…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160309",
+        "critical"
+      ]
+    },
+    {
+      "id": "64a1145d3d8a72a9",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160308: A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the f…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160308",
+      "published": "2026-12-27T20:19:40Z",
+      "summary": "A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing authorization. The attack may be performed from remote. The exploit has been disclosed…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160308",
+        "critical"
+      ]
+    },
+    {
+      "id": "01ce0d4731357384",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160307: A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160307",
+      "published": "2026-12-27T20:19:40Z",
+      "summary": "A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to be carried out remotely. The exploit has been published and may…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160307",
+        "critical"
+      ]
+    },
+    {
+      "id": "50c83a316f041ed1",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160242: A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected i…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160242",
+      "published": "2026-12-27T18:19:23Z",
+      "summary": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit ha…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160242",
+        "critical"
+      ]
+    },
+    {
+      "id": "030f0d49c321ba5c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160196: A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160196",
+      "published": "2026-12-27T17:18:00Z",
+      "summary": "A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminal_mux.go of the component Terminal Mux WebSocket. Performing a manipulation results in missing authorization. The a…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160196",
+        "critical"
+      ]
+    },
+    {
+      "id": "3b4ae36abf3508d3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160185: A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some un…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160185",
+      "published": "2026-12-27T15:18:08Z",
+      "summary": "A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the file /bin/v-change-web-domain-ftp-path. This manipulation of the argument ftp_path causes os command injection. It is possible to initiate the attack remotely. The…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160185",
+        "critical"
+      ]
+    },
+    {
+      "id": "81bfde5c42a09097",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160567: OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160567",
+      "published": "2026-12-27T14:19:44Z",
+      "summary": "OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_f…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160567",
+        "critical"
+      ]
+    },
+    {
+      "id": "7ba06d59b9bfa880",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160556: omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160556",
+      "published": "2026-12-27T14:19:41Z",
+      "summary": "omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST request to /remove with a crafted file parameter passed to o…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160556",
+        "critical"
+      ]
+    },
+    {
+      "id": "82046677722da99a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160555: brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resour…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160555",
+      "published": "2026-12-27T14:19:41Z",
+      "summary": "brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into the username or password parameter, which start_service() concat…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160555",
+        "critical"
+      ]
+    },
+    {
+      "id": "d3b54a774a237d7f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160551: SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in fun…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160551",
+      "published": "2026-12-27T14:19:40Z",
+      "summary": "SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. Attackers can send requests to function/api.php and function/…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160551",
+        "critical"
+      ]
+    },
+    {
+      "id": "3c37ae0246e0abc3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160180: A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160180",
+      "published": "2026-12-27T14:19:39Z",
+      "summary": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160180",
+        "critical"
+      ]
+    },
     {
       "id": "644339edbaf991e6",
       "source": "nvd-recent",
@@ -263,146 +445,6 @@
       ]
     },
     {
-      "id": "cb2c8356149e5538",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-159562: Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-ser…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159562",
-      "published": "2026-12-24T21:18:05Z",
-      "summary": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. A…",
-      "tags": [
-        "CVE",
-        "CVE-2026-159562",
-        "critical"
-      ]
-    },
-    {
-      "id": "a9601494a96c28eb",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-159443: facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenti…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443",
-      "published": "2026-12-24T14:19:41Z",
-      "summary": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read p…",
-      "tags": [
-        "CVE",
-        "CVE-2026-159443",
-        "critical"
-      ]
-    },
-    {
-      "id": "f653c71dcb29d5d3",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-159417: Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerif…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159417",
-      "published": "2026-12-24T14:19:36Z",
-      "summary": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone n…",
-      "tags": [
-        "CVE",
-        "CVE-2026-159417",
-        "critical"
-      ]
-    },
-    {
-      "id": "55a632081e40e3eb",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2020-37295: node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() fun…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-37295",
-      "published": "2026-12-24T14:19:32Z",
-      "summary": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute ope…",
-      "tags": [
-        "CVE",
-        "CVE-2020-37295",
-        "critical"
-      ]
-    },
-    {
-      "id": "08d4774a11e012ab",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-159174: Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159174",
-      "published": "2026-12-24T00:19:25Z",
-      "summary": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences that filepath.Join resolves outside data/ to read, overwrite…",
-      "tags": [
-        "CVE",
-        "CVE-2026-159174",
-        "critical"
-      ]
-    },
-    {
-      "id": "db0486044bc05b58",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-159159: libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in Vali…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159159",
-      "published": "2026-12-24T00:19:22Z",
-      "summary": "libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that…",
-      "tags": [
-        "CVE",
-        "CVE-2026-159159",
-        "critical"
-      ]
-    },
-    {
-      "id": "e16aec3530440501",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-159160: Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability t…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159160",
-      "published": "2026-12-24T00:19:22Z",
-      "summary": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatib…",
-      "tags": [
-        "CVE",
-        "CVE-2026-159160",
-        "critical"
-      ]
-    },
-    {
-      "id": "9de8897a9ddc8b7a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-159153: Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159153",
-      "published": "2026-12-24T00:19:21Z",
-      "summary": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/ route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send ..%2f sequences to read config.yaml and main.db, then replay plainte…",
-      "tags": [
-        "CVE",
-        "CVE-2026-159153",
-        "critical"
-      ]
-    },
-    {
-      "id": "b29683866a9f7ac8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-159152: facileManager before 6.0.11 contains a missing authentication vulnerability in the client…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152",
-      "published": "2026-12-24T00:19:20Z",
-      "summary": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain…",
-      "tags": [
-        "CVE",
-        "CVE-2026-159152",
-        "critical"
-      ]
-    },
-    {
-      "id": "a5027aa12e6d5213",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-159138: Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnera…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159138",
-      "published": "2026-12-24T00:19:17Z",
-      "summary": "Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows attackers to inject SQL by supplying a crafted aggregation argument to orderByPowerJoins(). Attackers controlling a forwarded sort aggregation value can inject SQL into th…",
-      "tags": [
-        "CVE",
-        "CVE-2026-159138",
-        "critical"
-      ]
-    },
-    {
       "id": "95037c3794663a6d",
       "source": "cert-fr-alerte",
       "source_name": "CERT-FR Alertes",
@@ -413,48 +455,6 @@
       "tags": [
         "FR",
         "alert"
-      ]
-    },
-    {
-      "id": "511affffbd4d324e",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155723: IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155723",
-      "published": "2026-12-23T22:19:19Z",
-      "summary": "IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin privilege to achieve complete compromise of the Cloud Pak for Data platform through multiple attack vectors.",
-      "tags": [
-        "CVE",
-        "CVE-2026-155723",
-        "critical"
-      ]
-    },
-    {
-      "id": "3149b3f6756f2bdb",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155832: NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege e…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155832",
-      "published": "2026-12-23T21:18:40Z",
-      "summary": "NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155832",
-        "critical"
-      ]
-    },
-    {
-      "id": "7afad9c012c57306",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-155818: Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthen…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155818",
-      "published": "2026-12-23T19:18:10Z",
-      "summary": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitizati…",
-      "tags": [
-        "CVE",
-        "CVE-2026-155818",
-        "critical"
       ]
     },
     {
