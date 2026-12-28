@@ -1,7 +1,63 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T06:59:52Z",
+  "generated": "2026-12-28T22:44:53Z",
   "items": [
+    {
+      "id": "c9bd038d74e8c2c5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160777: HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication b…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "published": "2026-12-28T22:19:27Z",
+      "summary": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unaut…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160777",
+        "critical"
+      ]
+    },
+    {
+      "id": "66284359a71a199f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160960: TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointM…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160960",
+      "published": "2026-12-28T17:25:13Z",
+      "summary": "TranslateBooksWithLLMs before 1.8.2 contains a path traversal vulnerability in CheckpointManager.delete_checkpoint() that allows remote attackers to delete directories via the translation_id URL segment. Attackers using the API token embedded in the unauthenticated index page can…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160960",
+        "critical"
+      ]
+    },
+    {
+      "id": "c454a44285190b25",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-160954: SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160954",
+      "published": "2026-12-28T17:25:11Z",
+      "summary": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key. Attackers can send a crafted authentication cookie processed by SOGoSession valu…",
+      "tags": [
+        "CVE",
+        "CVE-2026-160954",
+        "critical"
+      ]
+    },
+    {
+      "id": "253932536ab08d33",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "published": "2026-12-28T12:00:00Z",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using a…",
+      "tags": [
+        "CVE-2026-139968",
+        "CVE-2026-152654",
+        "advisory"
+      ]
+    },
     {
       "id": "f9841c244722fe3b",
       "source": "nvd-recent",
@@ -98,6 +154,45 @@
         "CVE",
         "CVE-2026-160464",
         "critical"
+      ]
+    },
+    {
+      "id": "674d14e64a2fc050",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-139968 — Six Apart Movable Type: Six Apart Movable Type Code Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "published": "2026-12-28T00:00:00Z",
+      "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "tags": [
+        "KEV",
+        "CVE-2026-139968"
+      ]
+    },
+    {
+      "id": "a2fa8fbec07ef3e3",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-152654 — SonicWall SMA1000 Appliances: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "published": "2026-12-28T00:00:00Z",
+      "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-releva…",
+      "tags": [
+        "KEV",
+        "CVE-2026-152654"
+      ]
+    },
+    {
+      "id": "dbc8f9f48ba4e725",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-155261 — Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+      "published": "2026-12-28T00:00:00Z",
+      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any…",
+      "tags": [
+        "KEV",
+        "CVE-2026-155261"
       ]
     },
     {
@@ -388,48 +483,6 @@
       "tags": [
         "CVE",
         "CVE-2026-160222",
-        "critical"
-      ]
-    },
-    {
-      "id": "31dc4c13803926a0",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160205: dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205",
-      "published": "2026-12-26T13:18:02Z",
-      "summary": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path cla…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160205",
-        "critical"
-      ]
-    },
-    {
-      "id": "05afc3faa8a27f84",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160190: Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW al…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190",
-      "published": "2026-12-26T12:18:31Z",
-      "summary": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
-      "tags": [
-        "CVE",
-        "CVE-2026-160190",
-        "critical"
-      ]
-    },
-    {
-      "id": "aea3ca76129ff2b6",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160191: Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Auth…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
-      "published": "2026-12-26T12:18:31Z",
-      "summary": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
-      "tags": [
-        "CVE",
-        "CVE-2026-160191",
         "critical"
       ]
     },
@@ -1274,45 +1327,6 @@
       ]
     },
     {
-      "id": "d1d98cca492d2caa",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2024-37152 — Argo Project Argo CD: Argo Project Argo CD Improper Authentication Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "tags": [
-        "KEV",
-        "CVE-2024-37152"
-      ]
-    },
-    {
-      "id": "dc2817241c43ad6c",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-142383 — Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-      "tags": [
-        "KEV",
-        "CVE-2026-142383"
-      ]
-    },
-    {
-      "id": "dcb86b2af9799a50",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2025-4388 — Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "tags": [
-        "KEV",
-        "CVE-2025-4388"
-      ]
-    },
-    {
       "id": "536d5ce90f24c674",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -1418,18 +1432,6 @@
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
       "published": "2026-12-15T12:00:00Z",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE…",
-      "tags": [
-        "advisory"
-      ]
-    },
-    {
-      "id": "81575871d4695b36",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens Polarion",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-      "published": "2026-12-15T12:00:00Z",
-      "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The…",
       "tags": [
         "advisory"
       ]
