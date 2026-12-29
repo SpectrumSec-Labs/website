@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T22:44:53Z",
+  "generated": "2026-12-29T07:26:16Z",
   "items": [
+    {
+      "id": "fab1ca6789f959c0",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-161356: DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability i…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356",
+      "published": "2026-12-29T02:25:34Z",
+      "summary": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticat…",
+      "tags": [
+        "CVE",
+        "CVE-2026-161356",
+        "critical"
+      ]
+    },
+    {
+      "id": "6c5c0ce58bed10d6",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-161347: Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserI…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347",
+      "published": "2026-12-29T02:25:32Z",
+      "summary": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and u…",
+      "tags": [
+        "CVE",
+        "CVE-2026-161347",
+        "critical"
+      ]
+    },
     {
       "id": "c9bd038d74e8c2c5",
       "source": "nvd-recent",
@@ -455,34 +483,6 @@
       "tags": [
         "CVE",
         "CVE-2026-160235",
-        "critical"
-      ]
-    },
-    {
-      "id": "62850428e0dee148",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160227: PGYER CodeFever before commit 21078db contains an improper restriction of excessive authen…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160227",
-      "published": "2026-12-26T14:19:11Z",
-      "summary": "PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowing an account email can brute-force weak TOTP reset codes, w…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160227",
-        "critical"
-      ]
-    },
-    {
-      "id": "1270f887d40cf2f4",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160222: Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that all…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160222",
-      "published": "2026-12-26T14:19:10Z",
-      "summary": "Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date from or to query parameters. Attackers can send crafted values to the HTTP export data endpoint, or the PNG plot theme p…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160222",
         "critical"
       ]
     },
