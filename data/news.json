@@ -1,7 +1,105 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T20:11:16Z",
+  "generated": "2026-12-30T06:52:05Z",
   "items": [
+    {
+      "id": "95a0aafc9a7f6a02",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-161581: A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted i…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+      "published": "2026-12-30T00:19:15Z",
+      "summary": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is…",
+      "tags": [
+        "CVE",
+        "CVE-2026-161581",
+        "critical"
+      ]
+    },
+    {
+      "id": "5f8d4674c97975e0",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-161538: A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is s…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
+      "published": "2026-12-30T00:19:14Z",
+      "summary": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has bee…",
+      "tags": [
+        "CVE",
+        "CVE-2026-161538",
+        "critical"
+      ]
+    },
+    {
+      "id": "a3c3a5f73a03202e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2023-54432: PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54432",
+      "published": "2026-12-30T00:19:13Z",
+      "summary": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Attackers can compute a valid code offline from an account e-ma…",
+      "tags": [
+        "CVE",
+        "CVE-2023-54432",
+        "critical"
+      ]
+    },
+    {
+      "id": "7cf1c13b8e15fc7f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-161531: A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161531",
+      "published": "2026-12-29T23:18:09Z",
+      "summary": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed a…",
+      "tags": [
+        "CVE",
+        "CVE-2026-161531",
+        "critical"
+      ]
+    },
+    {
+      "id": "0ae127de10dff461",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162163: Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162163",
+      "published": "2026-12-29T22:19:36Z",
+      "summary": "Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution vulnerability in the EJSON $escape decoder that bypasses the restricted collection ID selector check. Unauthenticated DDP clients can send __proto__ selectors to /users/updateAsync and use…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162163",
+        "critical"
+      ]
+    },
+    {
+      "id": "1093bb631f1309b1",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-89014: DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauth…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89014",
+      "published": "2026-12-29T21:18:50Z",
+      "summary": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the json_proc handler of the libseeds.so web-management library. The handler builds a cp shell command from the pid request field without quot…",
+      "tags": [
+        "CVE",
+        "CVE-2026-89014",
+        "critical"
+      ]
+    },
+    {
+      "id": "5235b2375401ff75",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-61522: cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-base…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61522",
+      "published": "2026-12-29T21:18:49Z",
+      "summary": "cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution to run arbitrary code on the host. The ctypes module is not blocked, so sandboxed code can call ctypes.CDLL(None) to…",
+      "tags": [
+        "CVE",
+        "CVE-2026-61522",
+        "critical"
+      ]
+    },
     {
       "id": "30869a422a8c146a",
       "source": "nvd-recent",
@@ -451,104 +549,6 @@
       "tags": [
         "CVE",
         "CVE-2026-160309",
-        "critical"
-      ]
-    },
-    {
-      "id": "c5e9eea9aa834195",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160310: A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160310",
-      "published": "2026-12-27T21:18:01Z",
-      "summary": "A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument serviceName can lead to path traversal. It is possible to launch the a…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160310",
-        "critical"
-      ]
-    },
-    {
-      "id": "01ce0d4731357384",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160307: A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160307",
-      "published": "2026-12-27T20:19:40Z",
-      "summary": "A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to be carried out remotely. The exploit has been published and may…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160307",
-        "critical"
-      ]
-    },
-    {
-      "id": "64a1145d3d8a72a9",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160308: A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the f…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160308",
-      "published": "2026-12-27T20:19:40Z",
-      "summary": "A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing authorization. The attack may be performed from remote. The exploit has been disclosed…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160308",
-        "critical"
-      ]
-    },
-    {
-      "id": "50c83a316f041ed1",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160242: A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected i…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160242",
-      "published": "2026-12-27T18:19:23Z",
-      "summary": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit ha…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160242",
-        "critical"
-      ]
-    },
-    {
-      "id": "030f0d49c321ba5c",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160196: A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160196",
-      "published": "2026-12-27T17:18:00Z",
-      "summary": "A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminal_mux.go of the component Terminal Mux WebSocket. Performing a manipulation results in missing authorization. The a…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160196",
-        "critical"
-      ]
-    },
-    {
-      "id": "3b4ae36abf3508d3",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160185: A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some un…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160185",
-      "published": "2026-12-27T15:18:08Z",
-      "summary": "A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the file /bin/v-change-web-domain-ftp-path. This manipulation of the argument ftp_path causes os command injection. It is possible to initiate the attack remotely. The…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160185",
-        "critical"
-      ]
-    },
-    {
-      "id": "81bfde5c42a09097",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160567: OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160567",
-      "published": "2026-12-27T14:19:44Z",
-      "summary": "OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_f…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160567",
         "critical"
       ]
     },
