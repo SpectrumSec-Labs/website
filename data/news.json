@@ -1,7 +1,156 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T06:52:05Z",
+  "generated": "2026-12-30T23:42:21Z",
   "items": [
+    {
+      "id": "3c6c0001936ed89d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162192: A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the func…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162192",
+      "published": "2026-12-30T18:19:24Z",
+      "summary": "A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the function GetUrlValue in the library /lib/libCfm.so. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been made available to…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162192",
+        "critical"
+      ]
+    },
+    {
+      "id": "8df286a1d65a036f",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-71999: Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71999",
+      "published": "2026-12-30T17:18:20Z",
+      "summary": "Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to execute arbitrary commands as root. When username validation or authentication fails, weblogin.lua concatenates the origin…",
+      "tags": [
+        "CVE",
+        "CVE-2026-71999",
+        "critical"
+      ]
+    },
+    {
+      "id": "1fe7c35cab31bd35",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162577: Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS com…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162577",
+      "published": "2026-12-30T16:19:24Z",
+      "summary": "Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because locale validation is commented out. Unauthenticated remote attackers can submit a locale value with a single quote and…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162577",
+        "critical"
+      ]
+    },
+    {
+      "id": "90c8a838fb2e76ef",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162574: Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allow…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162574",
+      "published": "2026-12-30T16:19:23Z",
+      "summary": "Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplying an unconstrained role argument during registration. Attackers can submit user[role]=admin in a POST to /auth/user/pa…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162574",
+        "critical"
+      ]
+    },
+    {
+      "id": "8affa7c3651f93d8",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162566: openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162566",
+      "published": "2026-12-30T16:19:22Z",
+      "summary": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential regardless of configured authentication mode. Unauthenticated attackers can POST username dcim and password dcimadmin on…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162566",
+        "critical"
+      ]
+    },
+    {
+      "id": "f3efc8febe5fe725",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162178: A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the func…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162178",
+      "published": "2026-12-30T16:19:16Z",
+      "summary": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the file /www/cgi-bin/cstecgi.cgi of the component VPN Lease Parser. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162178",
+        "critical"
+      ]
+    },
+    {
+      "id": "abab90d6b6bc08e7",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "url": "https://isc.sans.edu/diary/rss/33662",
+      "published": "2026-12-30T15:45:03Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "7a6fc91346725b66",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "published": "2026-12-30T12:00:00Z",
+      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CV…",
+      "tags": [
+        "CVE-2026-13403",
+        "CVE-2026-94182",
+        "advisory"
+      ]
+    },
+    {
+      "id": "ac57e892eaacadb2",
+      "source": "ncsc-uk",
+      "source_name": "NCSC UK",
+      "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+      "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+      "published": "2026-12-30T12:00:00Z",
+      "summary": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.",
+      "tags": [
+        "guidance"
+      ]
+    },
+    {
+      "id": "bbc220ffd18823b5",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162399: A flaw was found in the redis resource agent in resource-agents, which is used to manage R…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399",
+      "published": "2026-12-30T10:18:10Z",
+      "summary": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands a…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162399",
+        "critical"
+      ]
+    },
+    {
+      "id": "5c4e9c99a48f044b",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162122: A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162122",
+      "published": "2026-12-30T10:18:09Z",
+      "summary": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads to os command injection. The attack can b…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162122",
+        "critical"
+      ]
+    },
     {
       "id": "95a0aafc9a7f6a02",
       "source": "nvd-recent",
@@ -42,6 +191,112 @@
         "CVE",
         "CVE-2023-54432",
         "critical"
+      ]
+    },
+    {
+      "id": "43d2b2de997f08ea",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-160619 — PaperCut MF: PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+      "published": "2026-12-30T00:00:00Z",
+      "summary": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the applicati…",
+      "tags": [
+        "KEV",
+        "CVE",
+        "CVE-2026-160619",
+        "critical"
+      ]
+    },
+    {
+      "id": "697dbf8bfd304b7f",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-13403 — Trellix Trellix HX Console: Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+      "published": "2026-12-30T00:00:00Z",
+      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vu…",
+      "tags": [
+        "KEV",
+        "CVE-2026-13403"
+      ]
+    },
+    {
+      "id": "6c834feafd509d8c",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-160618 — PaperCut NG/MF: PaperCut MF External Control of File Name or Path Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+      "published": "2026-12-30T00:00:00Z",
+      "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "tags": [
+        "KEV",
+        "CVE-2026-160618"
+      ]
+    },
+    {
+      "id": "7e0abb59b574196a",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-107105 — Trellix Trellix HX Console: Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "published": "2026-12-30T00:00:00Z",
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrar…",
+      "tags": [
+        "KEV",
+        "CVE-2026-107105"
+      ]
+    },
+    {
+      "id": "82bdac7633f5c727",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-149566 — Broadcom VMware vCenter: Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "published": "2026-12-30T00:00:00Z",
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "tags": [
+        "KEV",
+        "CVE-2026-149566"
+      ]
+    },
+    {
+      "id": "abca5fbc7f4634af",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-94182 — PaperCut PaperCut NG/MF: PaperCut NG/MF Weak Authentication Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+      "published": "2026-12-30T00:00:00Z",
+      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "tags": [
+        "KEV",
+        "CVE-2026-94182"
+      ]
+    },
+    {
+      "id": "b09ed4e31694000d",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-160616 — PaperCut PaperCut NG/MF: PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+      "published": "2026-12-30T00:00:00Z",
+      "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "tags": [
+        "KEV",
+        "CVE-2026-160616"
+      ]
+    },
+    {
+      "id": "e204b304c0501dd8",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-107101 — Trellix Trellix HX Console: Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+      "published": "2026-12-30T00:00:00Z",
+      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can…",
+      "tags": [
+        "KEV",
+        "CVE-2026-107101"
       ]
     },
     {
@@ -213,6 +468,34 @@
       ]
     },
     {
+      "id": "ddf9fc0e9c11dab8",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-157840: In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP erro…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
+      "published": "2026-12-29T12:19:22Z",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can find an IPv6 socket that never sends IP…",
+      "tags": [
+        "CVE",
+        "CVE-2026-157840",
+        "critical"
+      ]
+    },
+    {
+      "id": "d72733e41f1f1293",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-157741: In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy sk…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157741",
+      "published": "2026-12-29T12:19:10Z",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the skb head the frame size of the XSk buffer, with the skb shared info at its end. Only multi-buffer pools reserve tailroo…",
+      "tags": [
+        "CVE",
+        "CVE-2026-157741",
+        "critical"
+      ]
+    },
+    {
       "id": "9a277e787e171c8d",
       "source": "cisa-advisories",
       "source_name": "CISA Cybersecurity Advisories",
@@ -374,104 +657,6 @@
       ]
     },
     {
-      "id": "f9841c244722fe3b",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160487: A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160487",
-      "published": "2026-12-28T03:18:03Z",
-      "summary": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It is possible to launch the attack remotely. The exploit has be…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160487",
-        "critical"
-      ]
-    },
-    {
-      "id": "7125f92a2ea35fc2",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160675: Magic before 24.5.19 contains an unverified password change vulnerability in the magic.aut…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160675",
-      "published": "2026-12-28T02:19:24Z",
-      "summary": "Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without the old password or role verification. Attackers can register as root through a self-registration flow issuing server…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160675",
-        "critical"
-      ]
-    },
-    {
-      "id": "0368e322a6970089",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160657: Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PU…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160657",
-      "published": "2026-12-28T02:19:20Z",
-      "summary": "Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules. Attackers can set ProcessToRun and ProcessCommandLine values, then send one SMTP message to execute…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160657",
-        "critical"
-      ]
-    },
-    {
-      "id": "466848849b1a2e53",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160651: sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes an…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
-      "published": "2026-12-28T02:19:19Z",
-      "summary": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in wit…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160651",
-        "critical"
-      ]
-    },
-    {
-      "id": "4860f26333c9256a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160639: Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160639",
-      "published": "2026-12-28T00:19:12Z",
-      "summary": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious -kubeconfig Cluster API Secret whose exec plugin ru…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160639",
-        "critical"
-      ]
-    },
-    {
-      "id": "1f31d817c365ee6d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160465: A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.21…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160465",
-      "published": "2026-12-28T00:19:08Z",
-      "summary": "A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulation of the argument nextdns_id can lead to os command injecti…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160465",
-        "critical"
-      ]
-    },
-    {
-      "id": "945d98a49cf53214",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160464: A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160464",
-      "published": "2026-12-28T00:19:08Z",
-      "summary": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of the argument ping_addr/trace_addr results in os command inject…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160464",
-        "critical"
-      ]
-    },
-    {
       "id": "674d14e64a2fc050",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -508,48 +693,6 @@
       "tags": [
         "KEV",
         "CVE-2026-155261"
-      ]
-    },
-    {
-      "id": "182a4cd325f8e49c",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160325: A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the function…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160325",
-      "published": "2026-12-27T23:18:03Z",
-      "summary": "A vulnerability was identified in Easypanel up to 2.32.0. This issue affects the function services.wordpress.activatePlugin/services.wordpress.createUser/services.wordpress.optionAdd/services.wordpress.installPlugin of the component tRPC Procedures. Such manipulation of the argum…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160325",
-        "critical"
-      ]
-    },
-    {
-      "id": "c15a975e995caf45",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160317: A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affecte…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317",
-      "published": "2026-12-27T22:19:00Z",
-      "summary": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to ver…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160317",
-        "critical"
-      ]
-    },
-    {
-      "id": "211398a01b8074ae",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-160309: A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown proce…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160309",
-      "published": "2026-12-27T21:18:01Z",
-      "summary": "A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown processing of the file /ws/serviceLogs of the component serviceLogs WebSocket Endpoint. Performing a manipulation of the argument composeInternalService results in os command injection. It is pos…",
-      "tags": [
-        "CVE",
-        "CVE-2026-160309",
-        "critical"
       ]
     },
     {
@@ -1246,112 +1389,6 @@
       ]
     },
     {
-      "id": "6c15cad0f75b7fd5",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2025-29927 — Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-      "tags": [
-        "KEV",
-        "CVE-2025-29927"
-      ]
-    },
-    {
-      "id": "6e86541706454dec",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-58073 — Veeam Service Provider Console: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-      "tags": [
-        "KEV",
-        "CVE-2026-58073"
-      ]
-    },
-    {
-      "id": "7c6b3cddfcf2c37c",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2025-4123 — Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana…",
-      "tags": [
-        "KEV",
-        "CVE-2025-4123"
-      ]
-    },
-    {
-      "id": "7ce186e7f8a43256",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-145705 — Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "tags": [
-        "KEV",
-        "CVE-2026-145705"
-      ]
-    },
-    {
-      "id": "83140027f75ad8f0",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2024-38474 — Apache HTTP Server: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended…",
-      "tags": [
-        "KEV",
-        "CVE-2024-38474"
-      ]
-    },
-    {
-      "id": "852beccec0517d66",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-131524 — Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is…",
-      "tags": [
-        "KEV",
-        "CVE",
-        "CVE-2026-131524",
-        "critical"
-      ]
-    },
-    {
-      "id": "99acc76670700b9a",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2025-4576 — Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
-      "tags": [
-        "KEV",
-        "CVE-2025-4576"
-      ]
-    },
-    {
-      "id": "b0cbb9271c623002",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2024-3157 — Google Chromium: Google Chromium Out-of-Bounds Write Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers…",
-      "tags": [
-        "KEV",
-        "CVE-2024-3157"
-      ]
-    },
-    {
       "id": "536d5ce90f24c674",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -1433,18 +1470,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
       "published": "2026-12-15T12:00:00Z",
       "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages…",
-      "tags": [
-        "advisory"
-      ]
-    },
-    {
-      "id": "6825fd9bf9c77a4c",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens SIMATIC S7 PLCs Web Server",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-      "published": "2026-12-15T12:00:00Z",
-      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP…",
       "tags": [
         "advisory"
       ]
@@ -1550,17 +1575,6 @@
       "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
       "url": "https://isc.sans.edu/diary/rss/33592",
       "published": "2026-12-09T18:20:17Z",
-      "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "f012440ab6131411",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33594",
-      "published": "2026-12-09T18:12:08Z",
       "tags": [
         "research"
       ]
