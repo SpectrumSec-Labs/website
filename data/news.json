@@ -1,7 +1,171 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T06:53:58Z",
+  "generated": "2026-12-31T19:59:43Z",
   "items": [
+    {
+      "id": "eaad8afe2f81f80b",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163630: imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allow…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163630",
+      "published": "2026-12-31T19:18:38Z",
+      "summary": "imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt_secret value. Attackers can sign HS256 tokens for any user id to impersonate that user and read, mod…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163630",
+        "critical"
+      ]
+    },
+    {
+      "id": "fac958227416e4ae",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163527: MONAI Label 0.1.0 before 0.8.9 contains an insecure default initialization vulnerability t…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163527",
+      "published": "2026-12-31T13:18:07Z",
+      "summary": "MONAI Label 0.1.0 before 0.8.9 contains an insecure default initialization vulnerability that allows unauthenticated attackers to access the server because start_server binds to all interfaces while MONAI_LABEL_AUTH_ENABLE defaults to false. Attackers with network access can read…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163527",
+        "critical"
+      ]
+    },
+    {
+      "id": "59123617cda5b1e3",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163495: ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_lo…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163495",
+      "published": "2026-12-31T13:18:00Z",
+      "summary": "ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in password.py that skips login checks for paths ending in .js, .css, .css.map or .ico. Unauthenticated attackers can call /userdata/{file} routes with such suffixed fi…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163495",
+        "critical"
+      ]
+    },
+    {
+      "id": "f6021b7fc37383da",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163474: Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInb…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163474",
+      "published": "2026-12-31T13:17:56Z",
+      "summary": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers knowing a connected repository name can forge pull request pa…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163474",
+        "critical"
+      ]
+    },
+    {
+      "id": "e320b34b6941bcca",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163473: Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163473",
+      "published": "2026-12-31T13:17:56Z",
+      "summary": "Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /admin/git/github/callback handler that only validates a JWT state token also issued to anonymous visitors. Unauthenticated attackers can complete the manifest flow with their own GitHub App t…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163473",
+        "critical"
+      ]
+    },
+    {
+      "id": "fffd8c12480da0e1",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163465: Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163465",
+      "published": "2026-12-31T13:17:53Z",
+      "summary": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated remote attackers can start, stop, install and reconfigure plug…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163465",
+        "critical"
+      ]
+    },
+    {
+      "id": "e690f4a9e065bce4",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163464: Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauth…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163464",
+      "published": "2026-12-31T13:17:53Z",
+      "summary": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers can submit a plan that swarm coding agents execute with permis…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163464",
+        "critical"
+      ]
+    },
+    {
+      "id": "3c0e05e889b450ab",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+      "url": "https://isc.sans.edu/diary/rss/33664",
+      "published": "2026-12-31T12:39:55Z",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "c0218c2005577d25",
+      "source": "cisa-advisories",
+      "source_name": "CISA Cybersecurity Advisories",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "published": "2026-12-31T12:00:00Z",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability i…",
+      "tags": [
+        "CVE-2026-160777",
+        "advisory"
+      ]
+    },
+    {
+      "id": "45258415468554dc",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162750: A security flaw has been discovered in InHand Networks IR302 up to 3.5.119. Affected by th…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162750",
+      "published": "2026-12-31T11:18:11Z",
+      "summary": "A security flaw has been discovered in InHand Networks IR302 up to 3.5.119. Affected by this issue is some unknown functionality of the file tcpdump.cgi. Performing a manipulation of the argument iface results in os command injection. The attack is possible to be carried out remo…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162750",
+        "critical"
+      ]
+    },
+    {
+      "id": "b97dc8ed13bcf124",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162740: A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162740",
+      "published": "2026-12-31T08:19:17Z",
+      "summary": "A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component Web Server CGI Interface. Executing a manipulation of the argument ParameterArray ca…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162740",
+        "critical"
+      ]
+    },
+    {
+      "id": "590ce32f7a9316ac",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162739: A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerabili…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162739",
+      "published": "2026-12-31T08:19:17Z",
+      "summary": "A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerability is the function Lan1_SetIpv4StaticIp/Lan2_SetIpv4StaticIp of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component LAN IPv4 Static IP Command. Performing a manipulation o…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162739",
+        "critical"
+      ]
+    },
     {
       "id": "7c250a5382e98d7f",
       "source": "nvd-recent",
@@ -126,6 +290,19 @@
         "CVE",
         "CVE-2026-162819",
         "critical"
+      ]
+    },
+    {
+      "id": "c9bd038d74e8c2c5",
+      "source": "cisa-kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "title": "CVE-2026-160777 — Halo Service Solutions HaloPSA: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+      "published": "2026-12-31T00:00:00Z",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as t…",
+      "tags": [
+        "KEV",
+        "CVE-2026-160777"
       ]
     },
     {
@@ -423,146 +600,6 @@
       "tags": [
         "KEV",
         "CVE-2026-107101"
-      ]
-    },
-    {
-      "id": "7cf1c13b8e15fc7f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-161531: A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161531",
-      "published": "2026-12-29T23:18:09Z",
-      "summary": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed a…",
-      "tags": [
-        "CVE",
-        "CVE-2026-161531",
-        "critical"
-      ]
-    },
-    {
-      "id": "0ae127de10dff461",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162163: Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162163",
-      "published": "2026-12-29T22:19:36Z",
-      "summary": "Meteor before 3.3.4, 3.4 before 3.4.3, and 3.5 before 3.5.4 contains a prototype pollution vulnerability in the EJSON $escape decoder that bypasses the restricted collection ID selector check. Unauthenticated DDP clients can send __proto__ selectors to /users/updateAsync and use…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162163",
-        "critical"
-      ]
-    },
-    {
-      "id": "1093bb631f1309b1",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-89014: DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauth…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89014",
-      "published": "2026-12-29T21:18:50Z",
-      "summary": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the json_proc handler of the libseeds.so web-management library. The handler builds a cp shell command from the pid request field without quot…",
-      "tags": [
-        "CVE",
-        "CVE-2026-89014",
-        "critical"
-      ]
-    },
-    {
-      "id": "5235b2375401ff75",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-61522: cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-base…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61522",
-      "published": "2026-12-29T21:18:49Z",
-      "summary": "cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution to run arbitrary code on the host. The ctypes module is not blocked, so sandboxed code can call ctypes.CDLL(None) to…",
-      "tags": [
-        "CVE",
-        "CVE-2026-61522",
-        "critical"
-      ]
-    },
-    {
-      "id": "30869a422a8c146a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162078: UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketServi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162078",
-      "published": "2026-12-29T19:25:56Z",
-      "summary": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment names. Attackers can email a helpdesk mailbox with an attachm…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162078",
-        "critical"
-      ]
-    },
-    {
-      "id": "01ec693f483b63a9",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162065: jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBo…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162065",
-      "published": "2026-12-29T19:25:53Z",
-      "summary": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attackers can call the /api/v1/sandboxes routes to manage sandboxe…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162065",
-        "critical"
-      ]
-    },
-    {
-      "id": "bee38377ce975b58",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162051: NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerab…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162051",
-      "published": "2026-12-29T19:25:50Z",
-      "summary": "NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role can call aiWorkflowTasks:create with updateAssociationValues…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162051",
-        "critical"
-      ]
-    },
-    {
-      "id": "460ca20a897c086f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-161499: A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161499",
-      "published": "2026-12-29T18:19:19Z",
-      "summary": "A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_url results in os command injection. The attack can be launche…",
-      "tags": [
-        "CVE",
-        "CVE-2026-161499",
-        "critical"
-      ]
-    },
-    {
-      "id": "bf93b493c942026f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162003: HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162003",
-      "published": "2026-12-29T17:19:45Z",
-      "summary": "HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build API server because the onRequest hook in session.ts checks the undecoded request URL for the /api/v1/ prefix. Unauthenticated attackers can percent-encode path characters to reach any…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162003",
-        "critical"
-      ]
-    },
-    {
-      "id": "5c5ee85c06142ba1",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162000: upload-server-1 through 3.0.0 contains a missing authentication vulnerability in backend/a…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162000",
-      "published": "2026-12-29T17:19:44Z",
-      "summary": "upload-server-1 through 3.0.0 contains a missing authentication vulnerability in backend/application.ts that leaves the /api/command-executor and /api/log-watcher REST and WebSocket endpoints unprotected by express-basic-auth. Unauthenticated remote attackers can execute register…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162000",
-        "critical"
       ]
     },
     {
@@ -1376,19 +1413,6 @@
       ]
     },
     {
-      "id": "5aa907bf76de27a0",
-      "source": "cisa-kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "title": "CVE-2026-58072 — Veeam Service Provider Console: Veeam Service Provider Console Path Traversal Vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-      "published": "2026-12-16T00:00:00Z",
-      "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-      "tags": [
-        "KEV",
-        "CVE-2026-58072"
-      ]
-    },
-    {
       "id": "536d5ce90f24c674",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -1458,18 +1482,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
       "published": "2026-12-15T12:00:00Z",
       "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, inclu…",
-      "tags": [
-        "advisory"
-      ]
-    },
-    {
-      "id": "65a4b832b6a1c938",
-      "source": "cisa-advisories",
-      "source_name": "CISA Cybersecurity Advisories",
-      "title": "Siemens debsbom",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-      "published": "2026-12-15T12:00:00Z",
-      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages…",
       "tags": [
         "advisory"
       ]
@@ -1566,17 +1578,6 @@
         "CVE-2026-131530",
         "FR",
         "alert"
-      ]
-    },
-    {
-      "id": "73fb1886a0be06be",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33592",
-      "published": "2026-12-09T18:20:17Z",
-      "tags": [
-        "research"
       ]
     },
     {
@@ -2224,18 +2225,6 @@
       "summary": "ASOS has said it is investigating a cyber incident and that some customer personal information may have been accessed.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "bd07a402cf3632a2",
-      "source": "cert-eu",
-      "source_name": "CERT-EU",
-      "title": "Cyber Brief 26-10 - September 2026",
-      "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-10/",
-      "published": "2026-10-02T17:00:00Z",
-      "summary": "Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any i…",
-      "tags": [
-        "threat-intel"
       ]
     }
   ]
