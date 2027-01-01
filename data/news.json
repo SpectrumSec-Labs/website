@@ -1,7 +1,130 @@
 {
   "schema": 1,
-  "generated": "2027-01-01T07:17:45Z",
+  "generated": "2027-01-01T20:06:54Z",
   "items": [
+    {
+      "id": "a4254ba1364cc25c",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2027-26760: drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerabili…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26760",
+      "published": "2027-01-01T18:19:24Z",
+      "summary": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the sort-index and batch-update rout…",
+      "tags": [
+        "CVE",
+        "CVE-2027-26760",
+        "critical"
+      ]
+    },
+    {
+      "id": "1ec622a47b13bb8a",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163975: OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_logi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163975",
+      "published": "2027-01-01T18:19:22Z",
+      "summary": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauthenticated attackers can submit any wallet address with an arbitrary signature to…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163975",
+        "critical"
+      ]
+    },
+    {
+      "id": "9e0dea8416972444",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163973: Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnera…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163973",
+      "published": "2027-01-01T18:19:21Z",
+      "summary": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can register an allowlisted interpreter like python3 -m webbrowser w…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163973",
+        "critical"
+      ]
+    },
+    {
+      "id": "79caad18c46a95aa",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163951: HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163951",
+      "published": "2027-01-01T18:19:17Z",
+      "summary": "HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows unauthenticated remote attackers to control file paths by supplying unvalidated Video name input used as base_output. Attackers can enter ../ segments, absolute paths, or yt-dlp output templ…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163951",
+        "critical"
+      ]
+    },
+    {
+      "id": "2a6aa9fa6067f1ab",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2027-26756: Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnera…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26756",
+      "published": "2027-01-01T17:17:42Z",
+      "summary": "Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration and read files. Attackers can POST to /Plugins/JMSFusion/Conf…",
+      "tags": [
+        "CVE",
+        "CVE-2027-26756",
+        "critical"
+      ]
+    },
+    {
+      "id": "fc40754a9b62228d",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2027-26730: Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image a…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26730",
+      "published": "2027-01-01T17:17:41Z",
+      "summary": "Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attackers can send GET or DELETE requests to /cozy-nest/image to rea…",
+      "tags": [
+        "CVE",
+        "CVE-2027-26730",
+        "critical"
+      ]
+    },
+    {
+      "id": "63dd41b6c0035800",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163919: jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUploa…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163919",
+      "published": "2027-01-01T17:17:37Z",
+      "summary": "jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holding a folder share link to manipulate files via unvalidated chunked upload identifiers. Attackers can send crafted identifiers to POST /api/public/merge or /api/p…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163919",
+        "critical"
+      ]
+    },
+    {
+      "id": "ecd7a6ecadd08a8e",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163905: NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163905",
+      "published": "2027-01-01T15:17:32Z",
+      "summary": "NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts c…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163905",
+        "critical"
+      ]
+    },
+    {
+      "id": "4162a107dcbd7749",
+      "source": "sans-isc",
+      "source_name": "SANS Internet Storm Center",
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "url": "https://isc.sans.edu/diary/rss/33666",
+      "published": "2027-01-01T13:20:57Z",
+      "tags": [
+        "research"
+      ]
+    },
     {
       "id": "f2c76bb3232e52ed",
       "source": "nvd-recent",
@@ -13,20 +136,6 @@
       "tags": [
         "CVE",
         "CVE-2026-163768",
-        "critical"
-      ]
-    },
-    {
-      "id": "fc727e5fb142a728",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-163741: OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163741",
-      "published": "2027-01-01T03:17:37Z",
-      "summary": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respon…",
-      "tags": [
-        "CVE",
-        "CVE-2026-163741",
         "critical"
       ]
     },
@@ -45,6 +154,20 @@
       ]
     },
     {
+      "id": "fc727e5fb142a728",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163741: OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163741",
+      "published": "2027-01-01T03:17:37Z",
+      "summary": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respon…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163741",
+        "critical"
+      ]
+    },
+    {
       "id": "0038a8e1d5babcd0",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -59,20 +182,6 @@
       ]
     },
     {
-      "id": "cac2820bce04dbf8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162952: A vulnerability was detected in D-Link DIR-868L 2.03b01/2.05WWB02. This affects the functi…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162952",
-      "published": "2026-12-31T21:18:02Z",
-      "summary": "A vulnerability was detected in D-Link DIR-868L 2.03b01/2.05WWB02. This affects the function SetSysEmailSettings of the file /etc/events/SENDMAIL.php of the component HNAP1. Performing a manipulation of the argument SMTPServerAddress results in os command injection. The attack is…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162952",
-        "critical"
-      ]
-    },
-    {
       "id": "2a297a0fda9740bd",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -83,6 +192,20 @@
       "tags": [
         "CVE",
         "CVE-2026-162950",
+        "critical"
+      ]
+    },
+    {
+      "id": "cac2820bce04dbf8",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162952: A vulnerability was detected in D-Link DIR-868L 2.03b01/2.05WWB02. This affects the functi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162952",
+      "published": "2026-12-31T21:18:02Z",
+      "summary": "A vulnerability was detected in D-Link DIR-868L 2.03b01/2.05WWB02. This affects the function SetSysEmailSettings of the file /etc/events/SENDMAIL.php of the component HNAP1. Performing a manipulation of the argument SMTPServerAddress results in os command injection. The attack is…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162952",
         "critical"
       ]
     },
@@ -335,48 +458,6 @@
       ]
     },
     {
-      "id": "9e0284a610a92562",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2022-51038: Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerabili…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51038",
-      "published": "2026-12-31T03:18:06Z",
-      "summary": "Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge JWT access tokens using a hard-coded signing key. Attackers can sign tokens with the shipped virtocommerce.pfx key carrying the __administra…",
-      "tags": [
-        "CVE",
-        "CVE-2022-51038",
-        "critical"
-      ]
-    },
-    {
-      "id": "6f0daeda8c59b958",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162826: BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrow…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162826",
-      "published": "2026-12-31T01:18:22Z",
-      "summary": "BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can steer the agent into browser_network_request writing attacker…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162826",
-        "critical"
-      ]
-    },
-    {
-      "id": "1c291bf52b4e326a",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162819: BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162819",
-      "published": "2026-12-31T01:18:21Z",
-      "summary": "BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influenced target content can prompt-inject agents into calling brows…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162819",
-        "critical"
-      ]
-    },
-    {
       "id": "c9bd038d74e8c2c5",
       "source": "cisa-kev",
       "source_name": "CISA Known Exploited Vulnerabilities",
@@ -387,76 +468,6 @@
       "tags": [
         "KEV",
         "CVE-2026-160777"
-      ]
-    },
-    {
-      "id": "3c6c0001936ed89d",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162192: A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the func…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162192",
-      "published": "2026-12-30T18:19:24Z",
-      "summary": "A weakness has been identified in Tenda AC6 15.03.05.19/15.03.05.20. This affects the function GetUrlValue in the library /lib/libCfm.so. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been made available to…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162192",
-        "critical"
-      ]
-    },
-    {
-      "id": "8df286a1d65a036f",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-71999: Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71999",
-      "published": "2026-12-30T17:18:20Z",
-      "summary": "Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to execute arbitrary commands as root. When username validation or authentication fails, weblogin.lua concatenates the origin…",
-      "tags": [
-        "CVE",
-        "CVE-2026-71999",
-        "critical"
-      ]
-    },
-    {
-      "id": "1fe7c35cab31bd35",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162577: Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS com…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162577",
-      "published": "2026-12-30T16:19:24Z",
-      "summary": "Youtube-dl-REST through commit 77078080f2f8cfdcc046f172b6c5e40329b6d773 contains an OS command injection vulnerability in the POST /y2b/subtitle handler because locale validation is commented out. Unauthenticated remote attackers can submit a locale value with a single quote and…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162577",
-        "critical"
-      ]
-    },
-    {
-      "id": "90c8a838fb2e76ef",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162574: Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allow…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162574",
-      "published": "2026-12-30T16:19:23Z",
-      "summary": "Craftplan before 0.6.2 contains an incorrect privilege assignment vulnerability that allows unauthenticated attackers to create administrator accounts by supplying an unconstrained role argument during registration. Attackers can submit user[role]=admin in a POST to /auth/user/pa…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162574",
-        "critical"
-      ]
-    },
-    {
-      "id": "8affa7c3651f93d8",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162566: openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162566",
-      "published": "2026-12-30T16:19:22Z",
-      "summary": "openDCIM 20.01 before 26.02 contains an authentication bypass vulnerability in login_ldap.php that accepts the default LDAP_Debug_Password emergency credential regardless of configured authentication mode. Unauthenticated attackers can POST username dcim and password dcimadmin on…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162566",
-        "critical"
       ]
     },
     {
@@ -1550,19 +1561,6 @@
       "url": "https://isc.sans.edu/diary/rss/33602",
       "published": "2026-12-11T00:04:25Z",
       "tags": [
-        "research"
-      ]
-    },
-    {
-      "id": "bb433345cad3acdf",
-      "source": "sans-isc",
-      "source_name": "SANS Internet Storm Center",
-      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33600",
-      "published": "2026-12-10T20:25:34Z",
-      "tags": [
-        "CVE-2026-105519",
-        "CVE-2026-142748",
         "research"
       ]
     },
