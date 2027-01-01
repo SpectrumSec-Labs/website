@@ -1,7 +1,91 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T19:59:43Z",
+  "generated": "2027-01-01T07:17:45Z",
   "items": [
+    {
+      "id": "f2c76bb3232e52ed",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163768: WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authenticatio…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163768",
+      "published": "2027-01-01T03:17:42Z",
+      "summary": "WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset tokens. Attackers knowing a client's email can request a token, g…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163768",
+        "critical"
+      ]
+    },
+    {
+      "id": "fc727e5fb142a728",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163741: OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163741",
+      "published": "2027-01-01T03:17:37Z",
+      "summary": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respon…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163741",
+        "critical"
+      ]
+    },
+    {
+      "id": "81249b84b1be30ce",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163740: Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in c…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163740",
+      "published": "2027-01-01T03:17:37Z",
+      "summary": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit director…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163740",
+        "critical"
+      ]
+    },
+    {
+      "id": "0038a8e1d5babcd0",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162960: A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the f…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162960",
+      "published": "2026-12-31T23:18:16Z",
+      "summary": "A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipulation of the argument command/ping_times/ping_size leads to os command injection. Remote exploitation of the attack is…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162960",
+        "critical"
+      ]
+    },
+    {
+      "id": "cac2820bce04dbf8",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162952: A vulnerability was detected in D-Link DIR-868L 2.03b01/2.05WWB02. This affects the functi…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162952",
+      "published": "2026-12-31T21:18:02Z",
+      "summary": "A vulnerability was detected in D-Link DIR-868L 2.03b01/2.05WWB02. This affects the function SetSysEmailSettings of the file /etc/events/SENDMAIL.php of the component HNAP1. Performing a manipulation of the argument SMTPServerAddress results in os command injection. The attack is…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162952",
+        "critical"
+      ]
+    },
+    {
+      "id": "2a297a0fda9740bd",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162950: A weakness has been identified in Tenda AC15 15.03.05.19. Affected by this vulnerability i…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162950",
+      "published": "2026-12-31T21:18:02Z",
+      "summary": "A weakness has been identified in Tenda AC15 15.03.05.19. Affected by this vulnerability is the function fromSetWirelessRepeat of the file /goform/WifiExtraSet. This manipulation of the argument wpapsk_crypto causes buffer overflow. Remote exploitation of the attack is possible…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162950",
+        "critical"
+      ]
+    },
     {
       "id": "eaad8afe2f81f80b",
       "source": "nvd-recent",
@@ -45,20 +129,6 @@
       ]
     },
     {
-      "id": "f6021b7fc37383da",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-163474: Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInb…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163474",
-      "published": "2026-12-31T13:17:56Z",
-      "summary": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers knowing a connected repository name can forge pull request pa…",
-      "tags": [
-        "CVE",
-        "CVE-2026-163474",
-        "critical"
-      ]
-    },
-    {
       "id": "e320b34b6941bcca",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -73,16 +143,16 @@
       ]
     },
     {
-      "id": "fffd8c12480da0e1",
+      "id": "f6021b7fc37383da",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-163465: Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163465",
-      "published": "2026-12-31T13:17:53Z",
-      "summary": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated remote attackers can start, stop, install and reconfigure plug…",
+      "title": "CVE-2026-163474: Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInb…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163474",
+      "published": "2026-12-31T13:17:56Z",
+      "summary": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers knowing a connected repository name can forge pull request pa…",
       "tags": [
         "CVE",
-        "CVE-2026-163465",
+        "CVE-2026-163474",
         "critical"
       ]
     },
@@ -97,6 +167,20 @@
       "tags": [
         "CVE",
         "CVE-2026-163464",
+        "critical"
+      ]
+    },
+    {
+      "id": "fffd8c12480da0e1",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-163465: Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163465",
+      "published": "2026-12-31T13:17:53Z",
+      "summary": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated remote attackers can start, stop, install and reconfigure plug…",
+      "tags": [
+        "CVE",
+        "CVE-2026-163465",
         "critical"
       ]
     },
@@ -139,20 +223,6 @@
       ]
     },
     {
-      "id": "b97dc8ed13bcf124",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162740: A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162740",
-      "published": "2026-12-31T08:19:17Z",
-      "summary": "A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component Web Server CGI Interface. Executing a manipulation of the argument ParameterArray ca…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162740",
-        "critical"
-      ]
-    },
-    {
       "id": "590ce32f7a9316ac",
       "source": "nvd-recent",
       "source_name": "NVD Critical CVEs",
@@ -163,6 +233,20 @@
       "tags": [
         "CVE",
         "CVE-2026-162739",
+        "critical"
+      ]
+    },
+    {
+      "id": "b97dc8ed13bcf124",
+      "source": "nvd-recent",
+      "source_name": "NVD Critical CVEs",
+      "title": "CVE-2026-162740: A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue…",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162740",
+      "published": "2026-12-31T08:19:17Z",
+      "summary": "A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component Web Server CGI Interface. Executing a manipulation of the argument ParameterArray ca…",
+      "tags": [
+        "CVE",
+        "CVE-2026-162740",
         "critical"
       ]
     },
@@ -376,20 +460,6 @@
       ]
     },
     {
-      "id": "f3efc8febe5fe725",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162178: A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the func…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162178",
-      "published": "2026-12-30T16:19:16Z",
-      "summary": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the file /www/cgi-bin/cstecgi.cgi of the component VPN Lease Parser. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162178",
-        "critical"
-      ]
-    },
-    {
       "id": "abab90d6b6bc08e7",
       "source": "sans-isc",
       "source_name": "SANS Internet Storm Center",
@@ -424,76 +494,6 @@
       "summary": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.",
       "tags": [
         "guidance"
-      ]
-    },
-    {
-      "id": "bbc220ffd18823b5",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162399: A flaw was found in the redis resource agent in resource-agents, which is used to manage R…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399",
-      "published": "2026-12-30T10:18:10Z",
-      "summary": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands a…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162399",
-        "critical"
-      ]
-    },
-    {
-      "id": "5c4e9c99a48f044b",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-162122: A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162122",
-      "published": "2026-12-30T10:18:09Z",
-      "summary": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads to os command injection. The attack can b…",
-      "tags": [
-        "CVE",
-        "CVE-2026-162122",
-        "critical"
-      ]
-    },
-    {
-      "id": "95a0aafc9a7f6a02",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-161581: A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted i…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
-      "published": "2026-12-30T00:19:15Z",
-      "summary": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is…",
-      "tags": [
-        "CVE",
-        "CVE-2026-161581",
-        "critical"
-      ]
-    },
-    {
-      "id": "5f8d4674c97975e0",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2026-161538: A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is s…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
-      "published": "2026-12-30T00:19:14Z",
-      "summary": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has bee…",
-      "tags": [
-        "CVE",
-        "CVE-2026-161538",
-        "critical"
-      ]
-    },
-    {
-      "id": "a3c3a5f73a03202e",
-      "source": "nvd-recent",
-      "source_name": "NVD Critical CVEs",
-      "title": "CVE-2023-54432: PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that…",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54432",
-      "published": "2026-12-30T00:19:13Z",
-      "summary": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Attackers can compute a valid code offline from an account e-ma…",
-      "tags": [
-        "CVE",
-        "CVE-2023-54432",
-        "critical"
       ]
     },
     {
